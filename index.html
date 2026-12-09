@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UP TGT Science (Physics &amp; Chemistry) 2026 — Extreme Hard Mock Test | JobAlerT (@JobAlerT678)</title>
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+  },
+  svg: { fontCache: 'global' },
+  startup: {
+    typeset: false
+  }
+};
+</script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+  :root {
+    --primary: #0f172a;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #cbd5e1;
+    --success: #16a34a;
+    --danger: #dc2626;
+    --warn: #d97706;
+    --purple: #7c3aed;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg); color: var(--text); line-height: 1.55; }
+  .ja-container { max-width: 1220px; margin: 0 auto; padding: 16px; }
+
+  /* Header Banner */
+  .ja-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #fff;
+    padding: 18px 24px;
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.18);
+    margin-bottom: 18px;
+  }
+  .ja-brand h1 { font-size: 1.35rem; font-weight: 800; letter-spacing: 0.3px; }
+  .ja-brand p { font-size: 0.85rem; color: #cbd5e1; margin-top: 2px; }
+  .ja-badge {
+    background: rgba(255,255,255,0.14);
+    border: 1px solid rgba(255,255,255,0.28);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #fde047;
+  }
+
+  /* Start Screen */
+  .ja-start-card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 28px;
+    max-width: 780px;
+    margin: 24px auto;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+    border: 1px solid var(--border);
+  }
+  .ja-start-card h2 { font-size: 1.45rem; color: var(--primary); margin-bottom: 8px; }
+  .ja-rules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+    margin: 18px 0;
+  }
+  .ja-rule-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px;
+    text-align: center;
+  }
+  .ja-rule-box .val { font-size: 1.2rem; font-weight: 800; color: var(--accent); }
+  .ja-rule-box .lbl { font-size: 0.78rem; color: var(--muted); font-weight: 600; margin-top: 2px; }
+  .ja-instructions {
+    background: #eff6ff;
+    border-left: 4px solid var(--accent);
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+  }
+  .ja-instructions ul { padding-left: 20px; margin-top: 6px; }
+  .ja-instructions li { margin-bottom: 4px; }
+  .ja-input-group { margin-bottom: 18px; }
+  .ja-input-group label { display: block; font-weight: 700; margin-bottom: 6px; font-size: 0.95rem; }
+  .ja-input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  .ja-input-group input:focus { border-color: var(--accent); }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.92rem;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-primary:hover { background: var(--accent-hover); }
+  .btn-success { background: var(--success); color: #fff; }
+  .btn-success:hover { background: #15803d; }
+  .btn-warn { background: var(--warn); color: #fff; }
+  .btn-warn:hover { background: #b45309; }
+  .btn-outline { background: #fff; color: var(--text); border: 1.5px solid var(--border); }
+  .btn-outline:hover { background: #f8fafc; border-color: #94a3b8; }
+  .btn-danger { background: var(--danger); color: #fff; }
+  .btn-danger:hover { background: #b91c1c; }
+
+  /* Quiz Layout */
+  .ja-quiz-layout {
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 920px) {
+    .ja-quiz-layout { grid-template-columns: 1fr; }
+  }
+
+  /* Top Status Bar */
+  .ja-topbar {
+    background: var(--card);
+    padding: 12px 18px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .ja-candidate-tag { font-weight: 700; font-size: 0.92rem; color: var(--primary); }
+  .ja-timer {
+    font-family: 'Courier New', monospace;
+    font-size: 1.25rem;
+    font-weight: 800;
+    background: #fef2f2;
+    color: var(--danger);
+    padding: 6px 14px;
+    border-radius: 8px;
+    border: 1.5px solid #fecaca;
+  }
+  .ja-lang-toggle {
+    display: inline-flex;
+    border: 1.5px solid var(--accent);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .ja-lang-btn {
+    padding: 6px 12px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    background: #fff;
+    color: var(--accent);
+  }
+  .ja-lang-btn.active { background: var(--accent); color: #fff; }
+
+  /* Question Card */
+  .ja-q-card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 22px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  }
+  .ja-q-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 16px;
+  }
+  .ja-q-num { font-size: 1.05rem; font-weight: 800; color: var(--primary); }
+  .ja-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 6px;
+  }
+  .tag-subj { background: #dbeafe; color: #1e40af; }
+  .tag-type { background: #f3e8ff; color: #6b21a8; }
+  .tag-topic { background: #f1f5f9; color: #475569; }
+  .tag-marks { background: #dcfce7; color: #166534; }
+
+  .ja-q-text { font-size: 1.02rem; margin-bottom: 16px; white-space: pre-line; }
+  .ja-q-hi-sub {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px dashed #cbd5e1;
+    color: #1e293b;
+    font-size: 1rem;
+    white-space: pre-line;
+  }
+
+  /* Side-by-Side Match Table */
+  .ja-match-wrap {
+    overflow-x: auto;
+    margin: 14px 0 18px 0;
+  }
+  .ja-match-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    background: #f8fafc;
+  }
+  .ja-match-table th {
+    background: #1e3a8a;
+    color: #fff;
+    padding: 9px 12px;
+    text-align: left;
+    border: 1px solid #94a3b8;
+    width: 50%;
+  }
+  .ja-match-table td {
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    vertical-align: top;
+  }
+  .ja-match-table tr:nth-child(even) td { background: #ffffff; }
+
+  /* Options */
+  .ja-options { display: flex; flex-direction: column; gap: 10px; }
+  .ja-opt {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 15px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    background: #fff;
+  }
+  .ja-opt:hover { border-color: var(--accent); background: #f8fafc; }
+  .ja-opt.selected {
+    border-color: var(--accent);
+    background: #eff6ff;
+    box-shadow: 0 0 0 1px var(--accent);
+  }
+  .ja-opt-key {
+    min-width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .ja-opt.selected .ja-opt-key { background: var(--accent); color: #fff; }
+  .ja-opt-body { flex: 1; font-size: 0.96rem; }
+
+  .ja-nav-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+  }
+
+  /* Question Palette */
+  .ja-palette-card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    position: sticky;
+    top: 14px;
+  }
+  .ja-palette-title { font-weight: 800; font-size: 0.98rem; margin-bottom: 10px; color: var(--primary); }
+  .ja-legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.75rem;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .leg-item { display: flex; align-items: center; gap: 6px; }
+  .leg-dot { width: 14px; height: 14px; border-radius: 4px; flex-shrink: 0; }
+  .ja-palette-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+    max-height: 410px;
+    overflow-y: auto;
+    padding-right: 2px;
+  }
+  .pal-btn {
+    padding: 7px 0;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    border: 1px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    cursor: pointer;
+    text-align: center;
+  }
+  .pal-btn.current { outline: 2.5px solid #0f172a; }
+  .pal-btn.answered { background: var(--success); color: #fff; border-color: var(--success); }
+  .pal-btn.not-answered { background: var(--danger); color: #fff; border-color: var(--danger); }
+  .pal-btn.marked { background: var(--purple); color: #fff; border-color: var(--purple); }
+  .pal-btn.marked-ans { background: var(--purple); color: #fff; border-color: var(--purple); position: relative; }
+  .pal-btn.marked-ans::after {
+    content: '✓';
+    position: absolute;
+    bottom: -2px;
+    right: 2px;
+    font-size: 0.65rem;
+    color: #fde047;
+  }
+
+  /* Result Screen */
+  .ja-result-wrap {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 26px;
+    border: 1px solid var(--border);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+  }
+  .ja-res-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+  }
+  .ja-score-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .sc-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+  }
+  .sc-card.highlight {
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    border-color: #93c5fd;
+  }
+  .sc-card.percentile {
+    background: linear-gradient(135deg, #fefce8 0%, #fef08a 100%);
+    border-color: #facc15;
+  }
+  .sc-val { font-size: 1.55rem; font-weight: 800; color: var(--primary); }
+  .sc-lbl { font-size: 0.8rem; font-weight: 700; color: var(--muted); margin-top: 4px; }
+
+  /* Review Solutions */
+  .ja-review-item {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 16px;
+    background: #fff;
+    page-break-inside: avoid;
+  }
+  .ja-review-item.correct-card { border-left: 5px solid var(--success); }
+  .ja-review-item.wrong-card { border-left: 5px solid var(--danger); }
+  .ja-review-item.unattempted-card { border-left: 5px solid #94a3b8; }
+  .rev-opt {
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-top: 6px;
+    font-size: 0.92rem;
+    border: 1px solid #e2e8f0;
+  }
+  .rev-opt.is-correct { background: #dcfce7; border-color: #16a34a; font-weight: 700; color: #14532d; }
+  .rev-opt.is-wrong { background: #fee2e2; border-color: #dc2626; font-weight: 700; color: #7f1d1d; }
+  .ja-exp-box {
+    margin-top: 12px;
+    background: #f8fafc;
+    border-left: 3.5px solid var(--accent);
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+  }
+
+  .hidden { display: none !important; }
+
+  /* Print Watermark (45 deg, 25% opacity) */
+  .print-watermark {
+    display: none;
+  }
+  @media print {
+    body { background: #fff; }
+    .no-print { display: none !important; }
+    .ja-container { max-width: 100%; padding: 0; }
+    .ja-result-wrap { border: none; box-shadow: none; padding: 10px; }
+    .print-watermark {
+      display: flex !important;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-45deg);
+      font-size: 4.5rem;
+      font-weight: 900;
+      color: rgba(15, 23, 42, 0.25);
+      opacity: 0.25;
+      pointer-events: none;
+      z-index: 9999;
+      white-space: nowrap;
+      user-select: none;
+      letter-spacing: 3px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="print-watermark">JobAlerT (@JobAlerT678)</div>
+
+<div class="ja-container">
+  <!-- Header -->
+  <div class="ja-header no-print">
+    <div class="ja-brand">
+      <h1>UP TGT SCIENCE (PHYSICS &amp; CHEMISTRY) 2026 — EXTREME HARD MOCK</h1>
+      <p>Official 2026 Syllabus Coverage • Mixed Pattern (One-Liner, Statement &amp; Match) • JobAlerT (@JobAlerT678)</p>
+    </div>
+    <div class="ja-badge">90 Qs | 270 Marks | +3 / -1 | 90 Min</div>
+  </div>
+
+  <!-- START SCREEN -->
+  <div id="startScreen" class="ja-start-card">
+    <h2>Candidate Registration &amp; Test Instructions</h2>
+    <p style="color: var(--muted); font-size: 0.92rem;">UPESSC UP TGT Science (Physics &amp; Chemistry) Official 2026 Syllabus — Extreme Hard Mock Test</p>
+
+    <div class="ja-rules-grid">
+      <div class="ja-rule-box"><div class="val">90</div><div class="lbl">Total Questions</div></div>
+      <div class="ja-rule-box"><div class="val">270</div><div class="lbl">Maximum Marks</div></div>
+      <div class="ja-rule-box"><div class="val">+3 / -1</div><div class="lbl">Negative Marking</div></div>
+      <div class="ja-rule-box"><div class="val">90 Min</div><div class="lbl">Countdown Timer</div></div>
+    </div>
+
+    <div class="ja-instructions">
+      <strong>Paper Structure &amp; Rules (परीक्षा निर्देश):</strong>
+      <ul>
+        <li><strong>Complete 2026 Syllabus Mix:</strong> 45 Physics + 45 Chemistry questions shuffled together across all units (38 One-Liners, 11 Four-Statement, 12 Five-Statement, and 29 Side-by-Side Match-the-Following).</li>
+        <li><strong>Bilingual Interface:</strong> View questions in <strong>Both (English + Hindi)</strong> simultaneously or switch between English and Hindi anytime during the test.</li>
+        <li><strong>Marking Scheme:</strong> Each correct answer awards <strong>+3 marks</strong>; each wrong answer deducts <strong>-1 mark</strong>; unattempted questions carry <strong>0 marks</strong>.</li>
+        <li><strong>Scorecard &amp; PDF Report:</strong> Instant Expected Percentile calculation and downloadable/printable PDF result report with solutions.</li>
+      </ul>
+    </div>
+
+    <div class="ja-input-group">
+      <label for="candidateNameInput">Enter Candidate Full Name / अभ्यर्थी का पूरा नाम दर्ज करें <span style="color:var(--danger)">*</span></label>
+      <input type="text" id="candidateNameInput" placeholder="e.g., Rahul Sharma / राहुल शर्मा" autocomplete="off" />
+    </div>
+
+    <div class="ja-input-group">
+      <label for="startLangSelect">Preferred Display Mode / भाषा मोड चुनें</label>
+      <select id="startLangSelect" style="width:100%; padding:10px 12px; border:2px solid var(--border); border-radius:8px; font-size:0.95rem; font-weight:600;">
+        <option value="both" selected>Bilingual (English + हिन्दी दोनों एक साथ)</option>
+        <option value="en">English Only</option>
+        <option value="hi">केवल हिन्दी (Hindi Only)</option>
+      </select>
+    </div>
+
+    <button class="btn btn-primary" style="width:100%; padding:13px; font-size:1.05rem;" onclick="startTest()">
+      Start Mock Test / परीक्षा प्रारंभ करें &rarr;
+    </button>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="quizScreen" class="hidden">
+    <div class="ja-topbar no-print">
+      <div class="ja-candidate-tag" id="dispCandidate">Candidate: —</div>
+      <div class="ja-lang-toggle">
+        <button class="ja-lang-btn active" id="btnLangBoth" onclick="setLang('both')">EN + हिं</button>
+        <button class="ja-lang-btn" id="btnLangEn" onclick="setLang('en')">English</button>
+        <button class="ja-lang-btn" id="btnLangHi" onclick="setLang('hi')">हिन्दी</button>
+      </div>
+      <div class="ja-timer" id="timerDisplay">90:00</div>
+      <button class="btn btn-danger" onclick="confirmSubmit()">Submit Test</button>
+    </div>
+
+    <div class="ja-quiz-layout">
+      <!-- Left: Question Area -->
+      <div class="ja-q-card">
+        <div class="ja-q-meta">
+          <div class="ja-q-num" id="qNumberTitle">Question 1 of 90</div>
+          <div class="ja-tags" id="qTags"></div>
+        </div>
+
+        <div id="qBodyContainer"></div>
+        <div id="qOptionsContainer" class="ja-options"></div>
+
+        <div class="ja-nav-footer no-print">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-outline" onclick="prevQuestion()">&larr; Previous</button>
+            <button class="btn btn-outline" onclick="clearResponse()">Clear Response</button>
+            <button class="btn btn-warn" onclick="toggleMarkReview()">Mark for Review &amp; Next</button>
+          </div>
+          <button class="btn btn-primary" onclick="saveAndNext()">Save &amp; Next &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Right: Sequential Question Palette -->
+      <div class="ja-palette-card no-print">
+        <div class="ja-palette-title">Question Palette (1 – 90)</div>
+        <div class="ja-legend">
+          <div class="leg-item"><span class="leg-dot" style="background:var(--success)"></span> Answered (<span id="cntAns">0</span>)</div>
+          <div class="leg-item"><span class="leg-dot" style="background:var(--danger)"></span> Not Answered (<span id="cntNotAns">0</span>)</div>
+          <div class="leg-item"><span class="leg-dot" style="background:var(--purple)"></span> Marked (<span id="cntMarked">0</span>)</div>
+          <div class="leg-item"><span class="leg-dot" style="background:#f8fafc; border:1px solid #cbd5e1"></span> Not Visited (<span id="cntNotVis">90</span>)</div>
+        </div>
+        <div class="ja-palette-grid" id="paletteGrid"></div>
+        <button class="btn btn-success" style="width:100%; margin-top:14px;" onclick="confirmSubmit()">Final Submit Test</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULT SCREEN -->
+  <div id="resultScreen" class="hidden ja-result-wrap">
+    <div class="ja-res-header">
+      <div>
+        <h2 style="color:var(--primary); font-size:1.4rem;">UP TGT Science (Physics &amp; Chemistry) 2026 — Result Report</h2>
+        <p id="resMetaLine" style="color:var(--muted); font-size:0.92rem; margin-top:4px;"></p>
+      </div>
+      <div class="no-print" style="display:flex; gap:10px; flex-wrap:wrap;">
+        <button class="btn btn-primary" onclick="window.print()">Download / Print PDF Report</button>
+        <button class="btn btn-outline" onclick="location.reload()">Retake Test</button>
+      </div>
+    </div>
+
+    <!-- Primary Score Cards including Expected Percentile (NO bottom sliding bar) -->
+    <div class="ja-score-cards">
+      <div class="sc-card highlight">
+        <div class="sc-val" id="resTotalScore">0 / 270</div>
+        <div class="sc-lbl">Net Score (+3 / -1)</div>
+      </div>
+      <div class="sc-card percentile">
+        <div class="sc-val" id="resPercentile">0.00%</div>
+        <div class="sc-lbl">Expected Percentile</div>
+      </div>
+      <div class="sc-card">
+        <div class="sc-val" id="resAccuracy">0.00%</div>
+        <div class="sc-lbl">Accuracy</div>
+      </div>
+      <div class="sc-card">
+        <div class="sc-val" style="color:var(--success)" id="resCorrect">0</div>
+        <div class="sc-lbl">Correct (+3)</div>
+      </div>
+      <div class="sc-card">
+        <div class="sc-val" style="color:var(--danger)" id="resWrong">0</div>
+        <div class="sc-lbl">Incorrect (-1)</div>
+      </div>
+      <div class="sc-card">
+        <div class="sc-val" style="color:var(--muted)" id="resUnattempted">0</div>
+        <div class="sc-lbl">Unattempted (0)</div>
+      </div>
+    </div>
+
+    <!-- Subject-wise Breakdown Table -->
+    <div style="overflow-x:auto; margin-bottom:24px;">
+      <table class="ja-match-table" style="text-align:center;">
+        <thead>
+          <tr>
+            <th style="width:24%; text-align:left;">Section / विषय</th>
+            <th style="width:15%; text-align:center;">Total Qs</th>
+            <th style="width:15%; text-align:center;">Correct</th>
+            <th style="width:15%; text-align:center;">Incorrect</th>
+            <th style="width:15%; text-align:center;">Unattempted</th>
+            <th style="width:16%; text-align:center;">Section Score</th>
+          </tr>
+        </thead>
+        <tbody id="subjectBreakdownBody"></tbody>
+      </table>
+    </div>
+
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+      <h3 style="color:var(--primary);">Detailed Solutions &amp; Answer Key (1 – 90)</h3>
+      <div class="no-print" style="display:flex; gap:8px;">
+        <button class="btn btn-outline" onclick="filterSolutions('all')">All (90)</button>
+        <button class="btn btn-outline" onclick="filterSolutions('wrong')">Incorrect Only</button>
+        <button class="btn btn-outline" onclick="filterSolutions('unattempted')">Unattempted Only</button>
+      </div>
+    </div>
+
+    <div id="solutionsContainer"></div>
+  </div>
+</div>
+
+<script>
+const QUESTIONS = [{"subj": "Chemistry", "type": "stmt4", "topic_en": "Chemical Bonding & Exceptions to Octet Rule", "topic_hi": "रासायनिक आबंधन एवं अष्टक नियम के अपवाद", "q_en": "Examine the following statements on chemical bonding and molecular structure:\n1. $\\text{BeCl}_2$, $\\text{BF}_3$, and $\\text{AlCl}_3$ are electron-deficient (hypovalent) molecules that violate the octet rule.\n2. $\\text{NO}$ and $\\text{NO}_2$ are odd-electron paramagnetic species that violate the octet rule.\n3. According to Valence Bond Theory for the $\\text{H}_2$ molecule, a stable covalent bond forms only when the two approaching $1s$ electrons have parallel spins.\n4. Coordinate (dative) covalent bonds, once formed, are indistinguishable in bond length and strength from normal covalent bonds of the same type (as in $\\text{NH}_4^+$).\nWhich of the statements given above are INCORRECT?", "q_hi": "रासायनिक आबंधन और आणविक संरचना पर निम्नलिखित कथनों का परीक्षण कीजिए:\n1. $\\text{BeCl}_2$, $\\text{BF}_3$, और $\\text{AlCl}_3$ इलेक्ट्रॉन-न्यून (hypovalent) अणु हैं जो अष्टक नियम का उल्लंघन करते हैं।\n2. $\\text{NO}$ और $\\text{NO}_2$ विषम-इलेक्ट्रॉन अनुचुम्बकीय स्पीशीज हैं जो अष्टक नियम का उल्लंघन करती हैं।\n3. $\\text{H}_2$ अणु के संयोजकता आबंध सिद्धांत (VBT) के अनुसार, एक स्थायी सहसंयोजक आबंध तभी बनता है जब पास आते हुए दोनों $1s$ इलेक्ट्रॉनों के चक्रण समांतर (parallel) हों।\n4. उपसहसंयोजी आबंध एक बार बन जाने के बाद, आबंध लंबाई और सामर्थ्य में समान प्रकार के सामान्य सहसंयोजक आबंधों से अविभेद्य होते हैं (जैसे $\\text{NH}_4^+$ में)।\nऊपर दिए गए कथनों में से कौन-से गलत (INCORRECT) हैं?", "opts_en": ["3 only", "2 and 4 only", "1 and 3 only", "3 and 4 only"], "opts_hi": ["केवल 3", "केवल 2 और 4", "केवल 1 और 3", "केवल 3 और 4"], "ans": 0, "exp_en": "Statement 3 is INCORRECT: VBT requires anti-parallel (paired) spins.", "exp_hi": "कथन 3 गलत है क्योंकि VBT के अनुसार चक्रण प्रति-समांतर (anti-parallel) होने चाहिए।", "id": 1}, {"subj": "Physics", "type": "stmt5", "topic_en": "Electrostatics & Current Conduction", "topic_hi": "स्थिरवैद्युतिकी एवं धारा चालन", "q_en": "Consider the following five statements regarding electrostatics and metallic conduction:\n1. Inside a hollow charged conductor in electrostatic equilibrium, the electric field is zero everywhere, even if an asymmetric charge distribution is placed outside.\n2. The drift velocity of free electrons in a metallic conductor is typically of the order of $10^{-4}\\text{ m/s}$, whereas the thermal speed of electrons at room temperature is of the order of $10^{5}\\text{ m/s}$.\n3. With an increase in temperature, the relaxation time ($\\tau$) of free electrons in a pure metal increases, causing its resistivity to decrease.\n4. Equipotential surfaces are always orthogonal to electric field lines and no work is done in moving a test charge along an equipotential surface.\n5. For an electric dipole placed in a uniform electric field, the net translational force is always zero, though the torque may be non-zero.\nHow many of the above statements are CORRECT?", "q_hi": "स्थिरवैद्युतिकी और धात्विक चालन के संदर्भ में निम्नलिखित पाँच कथनों पर विचार कीजिए:\n1. स्थिरवैद्युत साम्यावस्था में एक खोखले आवेशित चालक के भीतर प्रत्येक स्थान पर विद्युत क्षेत्र शून्य होता है, भले ही बाहर कोई असममित आवेश वितरण रखा हो।\n2. एक धात्विक चालक में मुक्त इलेक्ट्रॉनों का अनुगमन वेग सामान्यतः $10^{-4}\\text{ m/s}$ की कोटि का होता है, जबकि कमरे के ताप पर इलेक्ट्रॉनों की ऊष्मीय चाल $10^{5}\\text{ m/s}$ की कोटि की होती है।\n3. तापमान में वृद्धि के साथ, शुद्ध धातु में मुक्त इलेक्ट्रॉनों का विश्रांति काल ($\\tau$) बढ़ता है, जिससे इसकी प्रतिरोधकता घटती है।\n4. समविभव पृष्ठ सदैव विद्युत क्षेत्र रेखाओं के लंबवत होते हैं और समविभव पृष्ठ पर किसी परीक्षण आवेश को ले जाने में कोई कार्य नहीं किया जाता।\n5. एकसमान विद्युत क्षेत्र में रखे विद्युत द्विध्रुव पर परिणामी स्थानांतरीय बल सदैव शून्य होता है, यद्यपि बल आघूर्ण अशून्य हो सकता है।\nउपर्युक्त कथनों में से कितने सही (CORRECT) हैं?", "opts_en": ["Four", "Three", "Two", "All five"], "opts_hi": ["चार", "तीन", "दो", "सभी पाँच"], "ans": 0, "exp_en": "Statements 1, 2, 4, and 5 are correct. Statement 3 is INCORRECT: increasing temperature decreases relaxation time $\\tau$ and increases resistivity.", "exp_hi": "कथन 1, 2, 4 और 5 सही हैं। कथन 3 गलत है क्योंकि ताप बढ़ाने पर विश्रांति काल $\\tau$ घटता है।", "id": 2}, {"subj": "Physics", "type": "oneliner", "topic_en": "Ray Optics & Optical Instruments", "topic_hi": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र", "q_en": "An equiconvex lens of refractive index $\\mu_1 = 1.5$ and focal length $20\\text{ cm}$ in air is placed in contact with a plano-concave lens of refractive index $\\mu_2 = 1.6$ having the same radius of curvature for its curved face. What is the effective focal length of the combination in air?", "q_hi": "वायु में अपवर्तनांक $\\mu_1 = 1.5$ तथा $20\\text{ cm}$ फोकस दूरी वाले एक समोत्तल लेंस को समान वक्रता त्रिज्या वाले अपवर्तनांक $\\mu_2 = 1.6$ के एक समतलावतल लेंस के संपर्क में रखा गया है। वायु में इस संयोजन की प्रभावी फोकस दूरी क्या होगी?", "opts_en": ["$-50\\text{ cm}$", "$+50\\text{ cm}$", "$+100\\text{ cm}$", "$-100\\text{ cm}$"], "opts_hi": ["$-50\\text{ cm}$", "$+50\\text{ cm}$", "$+100\\text{ cm}$", "$-100\\text{ cm}$"], "ans": 1, "exp_en": "For equiconvex: $\\frac{1}{f_1} = (1.5 - 1)(2/R) = 1/20 \\implies R = 20\\text{ cm}$. For plano-concave: $\\frac{1}{f_2} = (1.6 - 1)(-1/20) = -3/100$. Combined: $\\frac{1}{F} = \\frac{1}{20} - \\frac{3}{100} = \\frac{2}{100} \\implies F = +50\\text{ cm}$.", "exp_hi": "समोत्तल लेंस से $R = 20\\text{ cm}$। समतलावतल के लिए $1/f_2 = -3/100$। संयोजन की फोकस दूरी $\\frac{1}{F} = \\frac{1}{20} - \\frac{3}{100} = \\frac{1}{50} \\implies F = +50\\text{ cm}$।", "id": 3}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Laws of Chemical Combinations & Isomorphism", "topic_hi": "रासायनिक संयोग के नियम एवं समाकृतित्व", "q_en": "According to Mitscherlich's law of isomorphism, a crystalline metal selenate is isomorphous with $\\text{ZnSO}_4\\cdot 7\\text{H}_2\\text{O}$. If the metal selenate contains $24.7\\%$ by mass of the metal $M$, what is the approximate atomic mass of $M$? ($\\text{Se} = 79, \\text{O} = 16, \\text{H} = 1$)", "q_hi": "मिशरलिक के समाकृतित्व के नियम के अनुसार, एक क्रिस्टलीय धातु सेलेनेट $\\text{ZnSO}_4\\cdot 7\\text{H}_2\\text{O}$ के साथ समाकृतिक (isomorphous) है। यदि धातु सेलेनेट में द्रव्यमान के अनुसार $24.7\\%$ धातु $M$ है, तो $M$ का लगभग परमाणु द्रव्यमान क्या होगा? ($\\text{Se} = 79, \\text{O} = 16, \\text{H} = 1$)", "opts_en": ["$65.4$", "$88.2$", "$112.4$", "$56.0$"], "opts_hi": ["$65.4$", "$88.2$", "$112.4$", "$56.0$"], "ans": 1, "exp_en": "Formula is $M\\text{SeO}_4\\cdot 7\\text{H}_2\\text{O}$. Molar mass of $\\text{SeO}_4\\cdot 7\\text{H}_2\\text{O} = 79 + 64 + 126 = 269$. $\\frac{A}{A + 269} = 0.247 \\implies A = \\frac{0.247 \\times 269}{0.753} \\approx 88.2$.", "exp_hi": "सूत्र $M\\text{SeO}_4\\cdot 7\\text{H}_2\\text{O}$ होगा। $\\frac{A}{A + 269} = 0.247 \\implies A \\approx 88.2$।", "id": 4}, {"subj": "Chemistry", "type": "match", "topic_en": "Reactive Intermediates in Organic Chemistry", "topic_hi": "कार्बनिक रसायन में अभिक्रियाशील मध्यवर्ती", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Singlet Carbene ($:\\text{CH}_2$)", "B. Triplet Carbene ($:\\text{CH}_2$)", "C. Methyl Carbocation ($\\text{CH}_3^+$)", "D. Methyl Carbanion ($:\\text{CH}_3^-$)"], "list1_hi": ["A. एकक कार्बीन ($:\\text{CH}_2$)", "B. त्रिक कार्बीन ($:\\text{CH}_2$)", "C. मेथिल कार्बधनायन ($\\text{CH}_3^+$)", "D. मेथिल कार्बऋणायन ($:\\text{CH}_3^-$)"], "list2_en": ["1. $sp^2$ hybridized, trigonal planar, $6$ valence electrons", "2. $sp^3$ hybridized, pyramidal, $8$ valence electrons", "3. $sp^2$ hybridized, bent, paired spins (diamagnetic)", "4. $sp$ (or near-linear $sp^2$), two unpaired electrons (diradical, paramagnetic)"], "list2_hi": ["1. $sp^2$ संकरित, त्रिकोणीय समतलीय, $6$ संयोजी इलेक्ट्रॉन", "2. $sp^3$ संकरित, पिरैमिडीय, $8$ संयोजी इलेक्ट्रॉन", "3. $sp^2$ संकरित, मुड़ा हुआ, युग्मित चक्रण (प्रतिचुम्बकीय)", "4. $sp$ (लगभग रेखीय), दो अयुग्मित इलेक्ट्रॉन (अनुचुम्बकीय)"], "opts_en": ["A-3, B-4, C-1, D-2", "A-1, B-3, C-2, D-4", "A-1, B-4, C-3, D-2", "A-3, B-1, C-2, D-4"], "opts_hi": ["A-3, B-4, C-1, D-2", "A-1, B-3, C-2, D-4", "A-1, B-4, C-3, D-2", "A-3, B-1, C-2, D-4"], "ans": 0, "exp_en": "A-3, B-4, C-1, D-2.", "exp_hi": "A-3, B-4, C-1, D-2।", "id": 5}, {"subj": "Chemistry", "type": "match", "topic_en": "Periodic Classification & Anomalous Elements", "topic_hi": "आवर्ती वर्गीकरण एवं असंगत तत्व", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Highest electronegativity on Pauling scale ($4.0$)", "B. Highest negative electron gain enthalpy", "C. Liquid non-metal at room temperature", "D. Highest density among all elements ($22.59\\text{ g/cm}^3$)"], "list1_hi": ["A. पॉलिंग पैमाने पर सर्वाधिक विद्युत-ऋणात्मकता ($4.0$)", "B. सर्वाधिक ऋणात्मक इलेक्ट्रॉन लब्धि एन्थैल्पी", "C. कमरे के ताप पर द्रव अधातु", "D. सभी तत्वों में सर्वाधिक घनत्व ($22.59\\text{ g/cm}^3$)"], "list2_en": ["1. Chlorine ($\\text{Cl}$)", "2. Osmium ($\\text{Os}$)", "3. Fluorine ($\\text{F}$)", "4. Bromine ($\\text{Br}_2$)"], "list2_hi": ["1. क्लोरीन ($\\text{Cl}$)", "2. ऑस्मियम ($\\text{Os}$)", "3. फ्लोरीन ($\\text{F}$)", "4. ब्रोमीन ($\\text{Br}_2$)"], "opts_en": ["A-3, B-1, C-4, D-2", "A-4, B-2, C-3, D-1", "A-4, B-2, C-1, D-3", "A-1, B-4, C-3, D-2"], "opts_hi": ["A-3, B-1, C-4, D-2", "A-4, B-2, C-3, D-1", "A-4, B-2, C-1, D-3", "A-1, B-4, C-3, D-2"], "ans": 0, "exp_en": "A-3, B-1, C-4, D-2.", "exp_hi": "A-3, B-1, C-4, D-2।", "id": 6}, {"subj": "Chemistry", "type": "match", "topic_en": "Quantum Numbers & Physical Significance", "topic_hi": "क्वांटम संख्याएँ एवं भौतिक सार्थकता", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Principal Quantum Number ($n$)", "B. Azimuthal Quantum Number ($l$)", "C. Magnetic Quantum Number ($m_l$)", "D. Spin Quantum Number ($m_s$)"], "list1_hi": ["A. मुख्य क्वांटम संख्या ($n$)", "B. दिगंशी क्वांटम संख्या ($l$)", "C. चुम्बकीय क्वांटम संख्या ($m_l$)", "D. चक्रण क्वांटम संख्या ($m_s$)"], "list2_en": ["1. Spatial orientation of atomic orbital", "2. Size and energy of principal shell", "3. Spin angular momentum orientation of electron", "4. Shape of subshell and orbital angular momentum $\\sqrt{l(l+1)}\\hbar$"], "list2_hi": ["1. परमाणु कक्षक का त्रिविम अभिविन्यास", "2. मुख्य कोश का आकार एवं ऊर्जा", "3. इलेक्ट्रॉन के चक्रण कोणीय संवेग का अभिविन्यास", "4. उपकोश की आकृति एवं कक्षीय कोणीय संवेग $\\sqrt{l(l+1)}\\hbar$"], "opts_en": ["A-2, B-4, C-1, D-3", "A-4, B-3, C-2, D-1", "A-3, B-4, C-2, D-1", "A-2, B-3, C-4, D-1"], "opts_hi": ["A-2, B-4, C-1, D-3", "A-4, B-3, C-2, D-1", "A-3, B-4, C-2, D-1", "A-2, B-3, C-4, D-1"], "ans": 0, "exp_en": "A-2, B-4, C-1, D-3.", "exp_hi": "A-2, B-4, C-1, D-3।", "id": 7}, {"subj": "Physics", "type": "match", "topic_en": "DC Circuits & Cells", "topic_hi": "दिष्ट धारा परिपथ एवं सेल", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Terminal voltage during discharging of a cell", "B. Terminal voltage during charging of a cell", "C. Condition for maximum power transfer to external load $R$", "D. Internal resistance of a cell via Potentiometer ($l_1, l_2$)"], "list1_hi": ["A. सेल के विसर्जन (discharging) के दौरान टर्मिनल वोल्टता", "B. सेल के आवेशन (charging) के दौरान टर्मिनल वोल्टता", "C. बाह्य लोड $R$ को अधिकतम शक्ति स्थानांतरण की शर्त", "D. विभवमापी ($l_1, l_2$) द्वारा सेल का आंतरिक प्रतिरोध"], "list2_en": ["1. $R = r$", "2. $r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)$", "3. $V = E + Ir$", "4. $V = E - Ir$"], "list2_hi": ["1. $R = r$", "2. $r = R\\left(\\frac{l_1 - l_2}{l_2}\\right)$", "3. $V = E + Ir$", "4. $V = E - Ir$"], "opts_en": ["A-4, B-2, C-1, D-3", "A-3, B-1, C-4, D-2", "A-4, B-3, C-1, D-2", "A-3, B-1, C-2, D-4"], "opts_hi": ["A-4, B-2, C-1, D-3", "A-3, B-1, C-4, D-2", "A-4, B-3, C-1, D-2", "A-3, B-1, C-2, D-4"], "ans": 2, "exp_en": "A-4, B-3, C-1, D-2.", "exp_hi": "A-4, B-3, C-1, D-2।", "id": 8}, {"subj": "Physics", "type": "oneliner", "topic_en": "Electrostatics & Dielectrics", "topic_hi": "स्थिरवैद्युतिकी एवं परावैद्युत", "q_en": "A parallel-plate capacitor with plate separation $d$ is charged to a potential $V_0$ and then disconnected from the battery. A dielectric slab of thickness $d/2$ and dielectric constant $K = 4$ is then inserted parallel to the plates. What is the ratio of the final electrostatic energy stored to the initial energy stored?", "q_hi": "$d$ प्लेट अंतराल वाले एक समांतर-प्लेट संधारित्र को $V_0$ विभव तक आवेशित करके बैटरी से अलग कर दिया जाता है। इसके बाद प्लेटों के समांतर $d/2$ मोटाई और $K = 4$ परावैद्युतांक की एक परावैद्युत पट्टिका प्रवेश कराई जाती है। संचित अंतिम स्थिरवैद्युत ऊर्जा और प्रारंभिक संचित ऊर्जा का अनुपात क्या होगा?", "opts_en": ["$8 : 5$", "$1 : 4$", "$5 : 8$", "$3 : 4$"], "opts_hi": ["$8 : 5$", "$1 : 4$", "$5 : 8$", "$3 : 4$"], "ans": 2, "exp_en": "$C = \\frac{\\varepsilon_0 A}{d - d/2 + d/8} = \\frac{8}{5}C_0$. With battery disconnected, $Q$ is constant, so $U \\propto 1/C \\implies \\frac{U_f}{U_i} = \\frac{5}{8}$.", "exp_hi": "पट्टिका रखने पर $C = \\frac{8}{5}C_0$। आवेश $Q$ नियत रहने पर $U \\propto 1/C \\implies \\frac{U_f}{U_i} = 5 : 8$।", "id": 9}, {"subj": "Physics", "type": "stmt4", "topic_en": "Electricity & Measuring Instruments", "topic_hi": "विद्युत एवं मापक यंत्र", "q_en": "Consider the following statements regarding electrical bridges and DC/AC circuits:\n1. A Post Office Box operates on the principle of a balanced Wheatstone bridge and is most sensitive when all four arms have resistances of the same order of magnitude.\n2. In a Meter Bridge experiment, the end-error caused by resistance of copper strips and solder contacts can be eliminated by interchanging the resistances in the two gaps and taking the mean.\n3. A choke coil used to control current in an AC circuit consumes zero average power in an ideal zero-resistance inductance.\n4. In a Carey Foster's bridge, the difference between two nearly equal resistances is directly proportional to the shift in the balance point.\nWhich of the above statements are CORRECT?", "q_hi": "विद्युत सेतुओं और AC/DC परिपथों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. पोस्ट ऑफिस बॉक्स संतुलित व्हीटस्टोन सेतु के सिद्धांत पर कार्य करता है और यह तब सर्वाधिक सुग्राही होता है जब चारों भुजाओं के प्रतिरोध समान कोटि के हों।\n2. मीटर सेतु प्रयोग में, ताँबे की पत्तियों और सोल्डर संपर्कों के प्रतिरोध के कारण होने वाली अंत्य-त्रुटि (end-error) को दोनों रिक्त स्थानों में प्रतिरोधों को आपस में बदलकर तथा माध्य लेकर समाप्त किया जा सकता है।\n3. AC परिपथ में धारा नियंत्रित करने के लिए प्रयुक्त चोक कुंडली में आदर्श शून्य-प्रतिरोध प्रेरकत्व होने पर औसत शक्ति क्षय शून्य होता है।\n4. कैरी फोस्टर सेतु में, दो लगभग समान प्रतिरोधों का अंतर संतुलन बिंदु के विस्थापन के सीधे समानुपाती होता है।\nउपर्युक्त में से कौन-से कथन सही (CORRECT) हैं?", "opts_en": ["1, 3 and 4 only", "1 and 2 only", "1, 2, 3 and 4", "2 and 3 only"], "opts_hi": ["केवल 1, 3 और 4", "केवल 1 और 2", "1, 2, 3 और 4", "केवल 2 और 3"], "ans": 2, "exp_en": "All four statements (1, 2, 3, and 4) are exact principles from the UP TGT Physics syllabus.", "exp_hi": "सभी चारों कथन (1, 2, 3 और 4) पूर्णतः सत्य हैं।", "id": 10}, {"subj": "Chemistry", "type": "stmt4", "topic_en": "Benzene & Electrophilic Aromatic Substitution", "topic_hi": "बेंजीन एवं इलेक्ट्रॉनस्नेही एरोमैटिक प्रतिस्थापन", "q_en": "Evaluate the following statements regarding benzene and its substitution reactions:\n1. In benzene, all six $\\text{C-C}$ bond lengths are identical ($1.39\\text{ \\AA}$), intermediate between a single bond ($1.54\\text{ \\AA}$) and a double bond ($1.34\\text{ \\AA}$).\n2. During the nitration of benzene using concentrated $\\text{HNO}_3$ and concentrated $\\text{H}_2\\text{SO}_4$, the active electrophile generated is the nitronium ion ($\\text{NO}_2^+$).\n3. Halogens ($-\\text{Cl}, -\\text{Br}$) attached to a benzene ring are ring-deactivating yet $ortho/para$-directing.\n4. Friedel-Crafts acylation of nitrobenzene proceeds rapidly in high yield using anhydrous $\\text{AlCl}_3$.\nHow many of the above statements are INCORRECT?", "q_hi": "बेंजीन और इसकी प्रतिस्थापन अभिक्रियाओं के संदर्भ में निम्नलिखित कथनों का मूल्यांकन कीजिए:\n1. बेंजीन में सभी छह $\\text{C-C}$ आबंध लंबाइयाँ समान ($1.39\\text{ \\AA}$) होती हैं, जो एकल आबंध ($1.54\\text{ \\AA}$) और द्वि-आबंध ($1.34\\text{ \\AA}$) के मध्यवर्ती होती हैं।\n2. सांद्र $\\text{HNO}_3$ और सांद्र $\\text{H}_2\\text{SO}_4$ का उपयोग करके बेंजीन के नाइट्रीकरण के दौरान, उत्पन्न सक्रिय इलेक्ट्रॉनस्नेही नाइट्रोनियम आयन ($\\text{NO}_2^+$) होता है।\n3. बेंजीन वलय से जुड़े हैलोजन ($-\\text{Cl}, -\\text{Br}$) वलय-विष्क्रियक (deactivating) होते हुए भी $ortho/para$-निर्देशी होते हैं।\n4. निर्जल $\\text{AlCl}_3$ का उपयोग करके नाइट्रोबेंजीन का फ्रीडेल-क्राफ्ट्स एसिलीकरण उच्च लब्धि के साथ तीव्रता से होता है।\nउपर्युक्त कथनों में से कितने गलत (INCORRECT) हैं?", "opts_en": ["Only two", "Only one", "Only three", "None"], "opts_hi": ["केवल दो", "केवल एक", "केवल तीन", "कोई नहीं"], "ans": 1, "exp_en": "Statement 4 is INCORRECT: nitrobenzene does not undergo Friedel-Crafts reactions.", "exp_hi": "कथन 4 गलत है क्योंकि नाइट्रोबेंजीन फ्रीडेल-क्राफ्ट्स अभिक्रिया नहीं देता।", "id": 11}, {"subj": "Chemistry", "type": "stmt4", "topic_en": "Laws of Chemical Combinations & Matter", "topic_hi": "रासायनिक संयोग के नियम एवं द्रव्य", "q_en": "Consider the following statements regarding the fundamental laws of chemical combination:\n1. The pair of oxides $\\text{CO}$ and $\\text{CO}_2$ illustrates the Law of Multiple Proportions.\n2. In $\\text{CH}_4$, $\\text{CO}_2$, and $\\text{H}_2\\text{O}$, the mass ratios of hydrogen and oxygen combining separately with a fixed mass of carbon bear a simple whole-number ratio to the ratio in which they combine with each other, illustrating the Law of Reciprocal Proportions.\n3. Gay-Lussac's law of gaseous volumes applies strictly to both gaseous and solid reactants under identical conditions of temperature and pressure.\n4. According to Dalton's atomic theory, atoms of the same element can possess different atomic masses (isotopes).\nHow many of the above statements are CORRECT?", "q_hi": "रासायनिक संयोग के मूल नियमों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. ऑक्साइडों का युग्म $\\text{CO}$ और $\\text{CO}_2$ गुणित अनुपात के नियम (Law of Multiple Proportions) की पुष्टि करता है।\n2. $\\text{CH}_4$, $\\text{CO}_2$, और $\\text{H}_2\\text{O}$ में, कार्बन के निश्चित द्रव्यमान से पृथक-पृथक संयोग करने वाले हाइड्रोजन और ऑक्सीजन के द्रव्यमानों का अनुपात, उस अनुपात का सरल गुणित होता है जिसमें वे आपस में संयोग करते हैं; यह व्युत्क्रम अनुपात के नियम को दर्शाता है।\n3. गैलुसक का गैसीय आयतन संबंधी नियम समान ताप और दाब पर गैसीय तथा ठोस दोनों अभिकारकों पर कठोरता से लागू होता है।\n4. डाल्टन के परमाणु सिद्धांत के अनुसार, एक ही तत्व के परमाणुओं के परमाणु द्रव्यमान भिन्न-भिन्न (समस्थानिक) हो सकते हैं।\nउपर्युक्त कथनों में से कितने सही (CORRECT) हैं?", "opts_en": ["Only one", "Only three", "Only two", "All four"], "opts_hi": ["केवल एक", "केवल तीन", "केवल दो", "सभी चार"], "ans": 2, "exp_en": "1 and 2 are correct. 3 (gases only) and 4 (Dalton assumed identical atoms) are incorrect. Only two are correct.", "exp_hi": "कथन 1 और 2 सही हैं; कथन 3 और 4 गलत हैं। अतः केवल दो सही हैं।", "id": 12}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Sommerfeld Atomic Model", "topic_hi": "सोमरफील्ड का परमाणु मॉडल", "q_en": "In Sommerfeld's relativistic extension of Bohr's atomic model, for the principal quantum number $n = 4$, what is the ratio of the semi-minor axis ($b$) to the semi-major axis ($a$) of the elliptical orbit corresponding to azimuthal quantum number $k = 2$?", "q_hi": "बोर के परमाणु मॉडल के सोमरफील्ड सापेक्षिक विस्तार में, मुख्य क्वांटम संख्या $n = 4$ के लिए, दिगंशी क्वांटम संख्या $k = 2$ के संगत दीर्घवृत्ताकार कक्षा के अर्ध-लघु अक्ष ($b$) तथा अर्ध-दीर्घ अक्ष ($a$) का अनुपात क्या होगा?", "opts_en": ["$2 : 3$", "$1 : 2$", "$3 : 4$", "$1 : 4$"], "opts_hi": ["$2 : 3$", "$1 : 2$", "$3 : 4$", "$1 : 4$"], "ans": 1, "exp_en": "In Sommerfeld's model, $\\frac{b}{a} = \\frac{k}{n} = \\frac{2}{4} = 1 : 2$.", "exp_hi": "$\\frac{b}{a} = \\frac{k}{n} = \\frac{2}{4} = 1 : 2$।", "id": 13}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Organic Reaction Mechanisms (Substitution & Elimination)", "topic_hi": "कार्बनिक अभिक्रियाओं की क्रियाविधि", "q_en": "When optically pure $(R)$-2-bromobutane undergoes solvolysis in aqueous ethanol predominantly via the $S_N1$ pathway, what is the stereochemical outcome of the resulting 2-butanol?", "q_hi": "जब प्रकाशिक शुद्ध $(R)$-2-ब्रोमोब्यूटेन का जलीय एथेनॉल में मुख्यतः $S_N1$ क्रियाविधि द्वारा विलायक-अपघटन (solvolysis) किया जाता है, तो प्राप्त 2-ब्यूटेनॉल का त्रिविमरासायनिक परिणाम क्या होता है?", "opts_en": ["Exclusive formation of $(E)$-but-2-ene via E1 elimination", "Partial racemization with slight excess of inverted $(S)$-2-butanol", "$100\\%$ Walden inversion to pure $(S)$-2-butanol", "$100\\%$ retention of configuration to pure $(R)$-2-butanol"], "opts_hi": ["E1 विलोपन द्वारा केवल $(E)$-ब्यूट-2-ईन का निर्माण", "आंशिक रेसिमीकरण, जिसमें प्रतिलोमित $(S)$-2-ब्यूटेनॉल की थोड़ी अधिकता होती है", "शुद्ध $(S)$-2-ब्यूटेनॉल में $100\\%$ वाल्डेन प्रतिलोमन", "शुद्ध $(R)$-2-ब्यूटेनॉल में विन्यास का $100\\%$ धारण"], "ans": 1, "exp_en": "Intimate ion-pair shielding causes partial racemization with net slight excess of inversion.", "exp_hi": "आंशिक रेसिमीकरण, जिसमें प्रतिलोमित उत्पाद की थोड़ी अधिकता होती है।", "id": 14}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Fajans' Rule & Polarization", "topic_hi": "फजान का नियम एवं ध्रुवण", "q_en": "Which of the following sequences correctly represents the increasing order of covalent character according to Fajans' rules?", "q_hi": "निम्नलिखित में से कौन-सा क्रम फजान के नियमों के अनुसार सहसंयोजक लक्षण के बढ़ते क्रम को सही ढंग से दर्शाता है?", "opts_en": ["$\\text{NaCl} < \\text{AlCl}_3 < \\text{MgCl}_2 < \\text{SiCl}_4$", "$\\text{MgCl}_2 < \\text{NaCl} < \\text{AlCl}_3 < \\text{SiCl}_4$", "$\\text{NaCl} < \\text{MgCl}_2 < \\text{AlCl}_3 < \\text{SiCl}_4$", "$\\text{SiCl}_4 < \\text{AlCl}_3 < \\text{MgCl}_2 < \\text{NaCl}$"], "opts_hi": ["$\\text{NaCl} < \\text{AlCl}_3 < \\text{MgCl}_2 < \\text{SiCl}_4$", "$\\text{MgCl}_2 < \\text{NaCl} < \\text{AlCl}_3 < \\text{SiCl}_4$", "$\\text{NaCl} < \\text{MgCl}_2 < \\text{AlCl}_3 < \\text{SiCl}_4$", "$\\text{SiCl}_4 < \\text{AlCl}_3 < \\text{MgCl}_2 < \\text{NaCl}$"], "ans": 2, "exp_en": "Higher cationic charge and smaller size increase polarizing power: $\\text{Na}^+ < \\text{Mg}^{2+} < \\text{Al}^{3+} < \\text{Si}^{4+}$.", "exp_hi": "धनायन पर आवेश बढ़ने और आकार घटने से सहसंयोजक लक्षण बढ़ता है: $\\text{NaCl} < \\text{MgCl}_2 < \\text{AlCl}_3 < \\text{SiCl}_4$।", "id": 15}, {"subj": "Physics", "type": "match", "topic_en": "Optical Instruments & Resolving Power", "topic_hi": "प्रकाशिक यंत्र एवं विभेदन क्षमता", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Resolving Power of a Microscope", "B. Resolving Power of a Telescope", "C. Resolving Power of a Plane Diffraction Grating", "D. Dispersive Power of a Prism"], "list1_hi": ["A. सूक्ष्मदर्शी की विभेदन क्षमता", "B. दूरदर्शी की विभेदन क्षमता", "C. समतल विवर्तन ग्रेटिंग की विभेदन क्षमता", "D. प्रिज्म की वर्ण विक्षेपण क्षमता"], "list2_en": ["1. $\\frac{D}{1.22\\lambda}$", "2. $n N$", "3. $\\frac{\\mu_v - \\mu_r}{\\mu_y - 1}$", "4. $\\frac{2\\mu\\sin\\theta}{1.22\\lambda}$"], "list2_hi": ["1. $\\frac{D}{1.22\\lambda}$", "2. $n N$", "3. $\\frac{\\mu_v - \\mu_r}{\\mu_y - 1}$", "4. $\\frac{2\\mu\\sin\\theta}{1.22\\lambda}$"], "opts_en": ["A-4, B-1, C-3, D-2", "A-4, B-1, C-2, D-3", "A-2, B-1, C-4, D-3", "A-1, B-4, C-2, D-3"], "opts_hi": ["A-4, B-1, C-3, D-2", "A-4, B-1, C-2, D-3", "A-2, B-1, C-4, D-3", "A-1, B-4, C-2, D-3"], "ans": 1, "exp_en": "A-4, B-1, C-2, D-3.", "exp_hi": "A-4, B-1, C-2, D-3।", "id": 16}, {"subj": "Chemistry", "type": "match", "topic_en": "Preparation of Alkanes, Alkenes & Alkynes", "topic_hi": "एल्केन, एल्कीन एवं एल्काइन के निर्माण की विधियाँ", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Kolbe's electrolytic synthesis of ethane", "B. Sabatier-Senderens reduction", "C. Dehydrohalogenation of alkyl halides (alc. $\\text{KOH}$)", "D. Hydrolysis of calcium carbide ($\\text{CaC}_2$)"], "list1_hi": ["A. एथेन का कोल्बे विद्युत-अपघटनी संश्लेषण", "B. सैबेटियर-सेंडरेन्स अपचयन", "C. एल्किल हैलाइडों का विहाइड्रोहैलोजनीकरण (ऐल्को. $\\text{KOH}$)", "D. कैल्शियम कार्बाइड ($\\text{CaC}_2$) का जल-अपघटन"], "list2_en": ["1. Follows Zaitsev's (Saytzeff) rule to yield more substituted alkene", "2. Yields ethyne (acetylene) gas", "3. Anodic decarboxylative dimerization of $\\text{CH}_3\\text{COO}^-$", "4. Catalytic hydrogenation of alkenes/alkynes over Raney Ni"], "list2_hi": ["1. अधिक प्रतिस्थापित एल्कीन देने हेतु जैत्सेफ नियम का पालन", "2. एथाइन (एसिटिलीन) गैस देता है", "3. $\\text{CH}_3\\text{COO}^-$ का एनोडिक विकार्बोक्सिली द्विलकीकरण", "4. रेनी निकिल पर एल्कीन/एल्काइन का उत्प्रेरकी हाइड्रोजनीकरण"], "opts_en": ["A-4, B-2, C-3, D-1", "A-3, B-1, C-4, D-2", "A-2, B-3, C-1, D-4", "A-3, B-4, C-1, D-2"], "opts_hi": ["A-4, B-2, C-3, D-1", "A-3, B-1, C-4, D-2", "A-2, B-3, C-1, D-4", "A-3, B-4, C-1, D-2"], "ans": 3, "exp_en": "A-3, B-4, C-1, D-2.", "exp_hi": "A-3, B-4, C-1, D-2।", "id": 17}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Inert Pair Effect & Oxidation States", "topic_hi": "अक्रिय युग्म प्रभाव एवं ऑक्सीकरण अवस्थाएँ", "q_en": "Which of the following correctly arranges Group 14 dichlorides in the increasing order of their thermal stability?", "q_hi": "निम्नलिखित में से कौन-सा क्रम वर्ग 14 के डाइक्लोराइडों को उनके तापीय स्थायित्व के बढ़ते क्रम में सही व्यवस्थित करता है?", "opts_en": ["$\\text{GeCl}_2 < \\text{SnCl}_2 < \\text{PbCl}_2$", "$\\text{PbCl}_2 < \\text{SnCl}_2 < \\text{GeCl}_2$", "$\\text{GeCl}_2 < \\text{PbCl}_2 < \\text{SnCl}_2$", "$\\text{SnCl}_2 < \\text{GeCl}_2 < \\text{PbCl}_2$"], "opts_hi": ["$\\text{GeCl}_2 < \\text{SnCl}_2 < \\text{PbCl}_2$", "$\\text{PbCl}_2 < \\text{SnCl}_2 < \\text{GeCl}_2$", "$\\text{GeCl}_2 < \\text{PbCl}_2 < \\text{SnCl}_2$", "$\\text{SnCl}_2 < \\text{GeCl}_2 < \\text{PbCl}_2$"], "ans": 0, "exp_en": "Inert pair effect stabilizes the $+2$ oxidation state down Group 14: $\\text{GeCl}_2 < \\text{SnCl}_2 < \\text{PbCl}_2$.", "exp_hi": "अक्रिय युग्म प्रभाव के कारण $\\text{GeCl}_2 < \\text{SnCl}_2 < \\text{PbCl}_2$।", "id": 18}, {"subj": "Physics", "type": "oneliner", "topic_en": "Current Electricity & Bridge Circuits", "topic_hi": "विद्युत धारा एवं सेतु परिपथ", "q_en": "A galvanometer of coil resistance $100\\,\\Omega$ gives full-scale deflection for a current of $1\\text{ mA}$. To convert it into a voltmeter capable of reading up to $10\\text{ V}$, what resistance must be connected in series, and what is the effective resistance of the resulting voltmeter?", "q_hi": "$100\\,\\Omega$ कुंडली प्रतिरोध वाला एक धारामापी $1\\text{ mA}$ धारा के लिए पूर्ण-स्केल विक्षेप देता है। इसे $10\\text{ V}$ तक मापने योग्य वोल्टमीटर में परिवर्तित करने के लिए श्रेणीक्रम में कितना प्रतिरोध जोड़ना होगा, तथा परिणामी वोल्टमीटर का प्रभावी प्रतिरोध कितना होगा?", "opts_en": ["$990\\,\\Omega$ and $1000\\,\\Omega$", "$10000\\,\\Omega$ and $9900\\,\\Omega$", "$9990\\,\\Omega$ and $10000\\,\\Omega$", "$9900\\,\\Omega$ and $10000\\,\\Omega$"], "opts_hi": ["$990\\,\\Omega$ तथा $1000\\,\\Omega$", "$10000\\,\\Omega$ तथा $9900\\,\\Omega$", "$9990\\,\\Omega$ तथा $10000\\,\\Omega$", "$9900\\,\\Omega$ तथा $10000\\,\\Omega$"], "ans": 3, "exp_en": "$R_s = \\frac{10}{10^{-3}} - 100 = 9900\\,\\Omega$. Effective voltmeter resistance $R_V = 100 + 9900 = 10000\\,\\Omega$.", "exp_hi": "श्रेणी प्रतिरोध $R_s = 9900\\,\\Omega$ तथा कुल वोल्टमीटर प्रतिरोध $R_V = 10000\\,\\Omega$।", "id": 19}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Ketones & Carbonyl Chemistry", "topic_hi": "कीटोन एवं कार्बोनिल रसायन", "q_en": "Which of the following ketones will NOT give a positive haloform test when warmed with $\\text{I}_2$ and aqueous $\\text{NaOH}$?", "q_hi": "निम्नलिखित में से कौन-सा कीटोन $\\text{I}_2$ और जलीय $\\text{NaOH}$ के साथ गर्म करने पर धनात्मक हैलोफॉर्म परीक्षण नहीं देगा?", "opts_en": ["Butan-2-one", "Pentan-3-one", "Pentan-2-one", "Acetophenone"], "opts_hi": ["ब्यूटेन-2-ओन", "पेंटेन-3-ओन", "पेंटेन-2-ओन", "एसीटोफिनोन"], "ans": 1, "exp_en": "Pentan-3-one lacks a $\\text{CH}_3\\text{CO}-$ group.", "exp_hi": "पेंटेन-3-ओन में $\\text{CH}_3\\text{CO}-$ समूह अनुपस्थित है।", "id": 20}, {"subj": "Physics", "type": "oneliner", "topic_en": "Wave Optics (Interference, Diffraction, Polarization)", "topic_hi": "तरंग प्रकाशिकी (व्यतिकरण, विवर्तन, ध्रुवण)", "q_en": "In Young's double-slit experiment using monochromatic light of wavelength $\\lambda$, the intensity at a point on the screen where the path difference is $\\lambda$ is $K$ units. What is the intensity at a point where the path difference is $\\lambda/3$?", "q_hi": "$\\lambda$ तरंगदैर्ध्य के एकवर्णी प्रकाश का उपयोग करने वाले यंग के द्वि-स्लिट प्रयोग में, पर्दे के उस बिंदु पर तीव्रता $K$ इकाई है जहाँ पथांतर $\\lambda$ है। उस बिंदु पर तीव्रता क्या होगी जहाँ पथांतर $\\lambda/3$ है?", "opts_en": ["$K/2$", "$K/3$", "$K/4$", "$3K/4$"], "opts_hi": ["$K/2$", "$K/3$", "$K/4$", "$3K/4$"], "ans": 2, "exp_en": "For $\\Delta x = \\lambda$, $\\phi = 2\\pi \\implies I_{\\max} = 4I_0 = K$. For $\\Delta x = \\lambda/3$, $\\phi = 2\\pi/3 \\implies I = K\\cos^2(\\pi/3) = K/4$.", "exp_hi": "$\\Delta x = \\lambda$ पर $I = K$। $\\Delta x = \\lambda/3$ पर $\\phi = 2\\pi/3$, अतः $I = K\\cos^2(\\pi/3) = K/4$।", "id": 21}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Atomic Structure & Quantum Numbers", "topic_hi": "परमाणु संरचना एवं क्वांटम संख्याएँ", "q_en": "What is the total number of radial nodes and angular nodes, respectively, present in a $4d_{z^2}$ atomic orbital?", "q_hi": "एक $4d_{z^2}$ परमाणु कक्षक में उपस्थित त्रिज्यीय नोडों (radial nodes) तथा कोणीय नोडों (angular nodes) की कुल संख्या क्रमशः कितनी होती है?", "opts_en": ["$3$ and $0$", "$1$ and $2$", "$2$ and $2$", "$2$ and $1$"], "opts_hi": ["$3$ तथा $0$", "$1$ तथा $2$", "$2$ तथा $2$", "$2$ तथा $1$"], "ans": 1, "exp_en": "For $4d_{z^2}$, $n = 4, l = 2$. Radial nodes $= n - l - 1 = 1$; Angular nodes $= l = 2$.", "exp_hi": "त्रिज्यीय नोड $= 4 - 2 - 1 = 1$ तथा कोणीय नोड $= 2$।", "id": 22}, {"subj": "Physics", "type": "oneliner", "topic_en": "Dimensions & Measurement", "topic_hi": "विमा एवं मापन", "q_en": "If Planck's constant ($h$), speed of light in vacuum ($c$), and frequency ($\\nu$) are taken as fundamental units, what are the dimensions of electromagnetic radiation energy density ($u$) in this system?", "q_hi": "यदि निर्वात में प्लांक नियतांक ($h$), प्रकाश की चाल ($c$), तथा आवृत्ति ($\\nu$) को मूल मात्रक मान लिया जाए, तो इस पद्धति में विद्युत-चुम्बकीय विकिरण के ऊर्जा घनत्व ($u$) की विमाएँ क्या होंगी?", "opts_en": ["$[h^{1} c^{-3} \\nu^{4}]$", "$[h^{2} c^{-3} \\nu^{2}]$", "$[h^{1} c^{-2} \\nu^{3}]$", "$[h^{1} c^{-5} \\nu^{4}]$"], "opts_hi": ["$[h^{1} c^{-3} \\nu^{4}]$", "$[h^{2} c^{-3} \\nu^{2}]$", "$[h^{1} c^{-2} \\nu^{3}]$", "$[h^{1} c^{-5} \\nu^{4}]$"], "ans": 0, "exp_en": "Energy density $u = \\text{Energy}/\\text{Volume} \\implies [u] = [ML^{-1}T^{-2}]$. Checking $[h^1 c^{-3} \\nu^4] = [ML^2T^{-1}][L^{-3}T^3][T^{-4}] = [ML^{-1}T^{-2}]$.", "exp_hi": "ऊर्जा घनत्व $u = \\text{ऊर्जा}/\\text{आयतन} \\implies [u] = [ML^{-1}T^{-2}]$। $[h^1 c^{-3} \\nu^4] = [ML^2T^{-1}][L^{-3}T^3][T^{-4}] = [ML^{-1}T^{-2}]$।", "id": 23}, {"subj": "Physics", "type": "match", "topic_en": "Thermodynamic Laws & Radiation", "topic_hi": "ऊष्मागतिकी नियम एवं विकिरण", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Planck's Radiation Law", "B. Wien's Distribution Law (short $\\lambda$)", "C. Rayleigh-Jeans Law (long $\\lambda$)", "D. Mayer's Relation"], "list1_hi": ["A. प्लांक का विकिरण नियम", "B. वीन का वितरण नियम (लघु $\\lambda$)", "C. रेले-जीन्स नियम (दीर्घ $\\lambda$)", "D. मेयर का संबंध"], "list2_en": ["1. $E_\\lambda d\\lambda = \\frac{8\\pi k_B T}{\\lambda^4} d\\lambda$", "2. $C_P - C_V = R$", "3. $E_\\lambda d\\lambda = \\frac{8\\pi h c}{\\lambda^5} \\frac{1}{e^{hc/(\\lambda k_B T)} - 1} d\\lambda$", "4. $E_\\lambda d\\lambda = \\frac{A}{\\lambda^5} e^{-B/(\\lambda T)} d\\lambda$"], "list2_hi": ["1. $E_\\lambda d\\lambda = \\frac{8\\pi k_B T}{\\lambda^4} d\\lambda$", "2. $C_P - C_V = R$", "3. $E_\\lambda d\\lambda = \\frac{8\\pi h c}{\\lambda^5} \\frac{1}{e^{hc/(\\lambda k_B T)} - 1} d\\lambda$", "4. $E_\\lambda d\\lambda = \\frac{A}{\\lambda^5} e^{-B/(\\lambda T)} d\\lambda$"], "opts_en": ["A-2, B-1, C-3, D-4", "A-3, B-2, C-4, D-1", "A-3, B-4, C-1, D-2", "A-3, B-1, C-2, D-4"], "opts_hi": ["A-2, B-1, C-3, D-4", "A-3, B-2, C-4, D-1", "A-3, B-4, C-1, D-2", "A-3, B-1, C-2, D-4"], "ans": 2, "exp_en": "A-3 (Planck), B-4 (Wien), C-1 (Rayleigh-Jeans), D-2 (Mayer).", "exp_hi": "A-3 (प्लांक), B-4 (वीन), C-1 (रेले-जीन्स), D-2 (मेयर)।", "id": 24}, {"subj": "Chemistry", "type": "match", "topic_en": "Intermolecular Forces & Bond Types", "topic_hi": "अंतर-आणविक बल एवं आबंध प्रकार", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Ice ($\\text{H}_2\\text{O}(s)$) cage-like open structure", "B. $\\text{NH}_3\\cdot\\text{BF}_3$ adduct bond", "C. Solid $\\text{I}_2$ crystal lattice", "D. Aqueous $\\text{NaCl}$ solution"], "list1_hi": ["A. बर्फ ($\\text{H}_2\\text{O}(s)$) की पिंजरानुमा खुली संरचना", "B. $\\text{NH}_3\\cdot\\text{BF}_3$ योगोत्पाद आबंध", "C. ठोस $\\text{I}_2$ क्रिस्टल जालक", "D. जलीय $\\text{NaCl}$ विलयन"], "list2_en": ["1. Coordinate (dative) bond", "2. London dispersion forces", "3. Ion-dipole interactions", "4. Intermolecular hydrogen bonding"], "list2_hi": ["1. उपसहसंयोजी आबंध", "2. लंदन परिक्षेपण बल", "3. आयन-द्विध्रुव अन्योन्यक्रिया", "4. अंतर-अणुक हाइड्रोजन आबंधन"], "opts_en": ["A-3, B-1, C-4, D-2", "A-1, B-2, C-3, D-4", "A-4, B-1, C-2, D-3", "A-1, B-3, C-4, D-2"], "opts_hi": ["A-3, B-1, C-4, D-2", "A-1, B-2, C-3, D-4", "A-4, B-1, C-2, D-3", "A-1, B-3, C-4, D-2"], "ans": 2, "exp_en": "A-4, B-1, C-2, D-3.", "exp_hi": "A-4, B-1, C-2, D-3।", "id": 25}, {"subj": "Chemistry", "type": "stmt4", "topic_en": "General Organic Chemistry & Hydrogen Bonding", "topic_hi": "सामान्य कार्बनिक रसायन एवं हाइड्रोजन आबंधन", "q_en": "Consider the following statements regarding electronic effects and hydrogen bonding in organic compounds:\n1. $o$-Nitrophenol is steam volatile due to intramolecular hydrogen bonding, whereas $p$-nitrophenol has a higher boiling point due to intermolecular hydrogen bonding.\n2. Hyperconjugation (Baker-Nathan effect) involves delocalization of $\\sigma$-electrons of a $\\text{C-H}$ bond into an adjacent empty $p$-orbital or $\\pi^*$-orbital.\n3. The electromeric effect ($E$-effect) is a permanent polarization effect operating in the ground state of unsaturated molecules.\n4. Chloroacetic acid ($\\text{ClCH}_2\\text{COOH}$) is a stronger acid than acetic acid due to the $-I$ inductive effect of chlorine stabilizing the conjugate base.\nWhich of the above statements are CORRECT?", "q_hi": "कार्बनिक यौगिकों में इलेक्ट्रॉनिक प्रभावों और हाइड्रोजन आबंधन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. अंतरा-अणुक हाइड्रोजन आबंधन के कारण $o$-नाइट्रोफिनॉल भाप वाष्पशील होता है, जबकि अंतर-अणुक हाइड्रोजन आबंधन के कारण $p$-नाइट्रोफिनॉल का क्वथनांक अधिक होता है।\n2. अतिसंयुग्मन (बेकर-नाथन प्रभाव) में $\\text{C-H}$ आबंध के $\\sigma$-इलेक्ट्रॉनों का निकटवर्ती रिक्त $p$-कक्षक या $\\pi^*$-कक्षक में विस्थानीकरण शामिल होता है।\n3. इलेक्ट्रोमेरिक प्रभाव ($E$-प्रभाव) असंतृप्त अणुओं की मूल अवस्था में कार्य करने वाला एक स्थायी ध्रुवण प्रभाव है।\n4. क्लोरीन के $-I$ प्रेरणिक प्रभाव द्वारा संयुग्मी क्षार को स्थायी करने के कारण क्लोरोएसीटिक अम्ल ($\\text{ClCH}_2\\text{COOH}$) एसीटिक अम्ल से प्रबल अम्ल है।\nउपर्युक्त में से कौन-से कथन सही (CORRECT) हैं?", "opts_en": ["1 and 4 only", "2 and 3 only", "1, 2, 3 and 4", "1, 2 and 4 only"], "opts_hi": ["केवल 1 और 4", "केवल 2 और 3", "1, 2, 3 और 4", "केवल 1, 2 और 4"], "ans": 3, "exp_en": "1, 2, and 4 are correct. Statement 3 is INCORRECT: electromeric effect is a temporary effect.", "exp_hi": "कथन 1, 2 और 4 सही हैं; कथन 3 गलत है क्योंकि इलेक्ट्रोमेरिक प्रभाव अस्थायी होता है।", "id": 26}, {"subj": "Physics", "type": "stmt5", "topic_en": "Quantum Mechanics & Modern Physics", "topic_hi": "क्वांटम यांत्रिकी एवं आधुनिक भौतिकी", "q_en": "Consider the following five statements on Quantum Mechanics and X-rays:\n1. In the photoelectric effect, the stopping potential varies linearly with the frequency of incident light, and the slope of the $V_0$ vs $\\nu$ graph is $h/e$, independent of the emitter metal.\n2. The de Broglie wavelength of an electron accelerated through $100\\text{ V}$ is approximately $1.227\\text{ \\AA}$.\n3. In the Raman effect, Stokes lines have frequencies higher than the Rayleigh scattered line.\n4. The continuous X-ray spectrum exhibits a sharp short-wavelength cutoff $\\lambda_{\\min} = \\frac{hc}{eV}$ which depends only on the accelerating voltage $V$ and not on the target material.\n5. According to Heisenberg's uncertainty principle, the product of uncertainties in simultaneous measurement of energy and time satisfies $\\Delta E \\cdot \\Delta t \\ge \\frac{\\hbar}{2}$.\nWhich of the above statements are CORRECT?", "q_hi": "क्वांटम यांत्रिकी और X-किरणों पर निम्नलिखित पाँच कथनों पर विचार कीजिए:\n1. प्रकाश वैद्युत प्रभाव में, निरोधी विभव आपतित प्रकाश की आवृत्ति के साथ रेखीय रूप से बदलता है, और $V_0$ बनाम $\\nu$ ग्राफ की ढाल $h/e$ होती है, जो उत्सर्जक धातु से स्वतंत्र होती है।\n2. $100\\text{ V}$ से त्वरित इलेक्ट्रॉन की डी-ब्रोग्ली तरंगदैर्ध्य लगभग $1.227\\text{ \\AA}$ होती है।\n3. रमन प्रभाव में, स्टोक्स रेखाओं (Stokes lines) की आवृत्ति रेले प्रकीर्णित रेखा से अधिक होती है।\n4. सतत X-किरण स्पेक्ट्रम एक तीक्ष्ण लघु-तरंगदैर्ध्य अंतक $\\lambda_{\\min} = \\frac{hc}{eV}$ प्रदर्शित करता है जो केवल त्वरक वोल्टता $V$ पर निर्भर करता है, लक्ष्य पदार्थ पर नहीं।\n5. हाइजेनबर्ग के अनिश्चितता सिद्धांत के अनुसार, ऊर्जा और समय के एक साथ मापन में अनिश्चितताओं का गुणनफल $\\Delta E \\cdot \\Delta t \\ge \\frac{\\hbar}{2}$ को संतुष्ट करता है।\nउपर्युक्त में से कौन-से कथन सही (CORRECT) हैं?", "opts_en": ["1, 4 and 5 only", "2, 3 and 5 only", "1, 2, 3 and 4 only", "1, 2, 4 and 5 only"], "opts_hi": ["केवल 1, 4 और 5", "केवल 2, 3 और 5", "केवल 1, 2, 3 और 4", "केवल 1, 2, 4 और 5"], "ans": 3, "exp_en": "1, 2, 4, and 5 are correct. Statement 3 is INCORRECT: Stokes lines have LOWER frequency than the Rayleigh line.", "exp_hi": "कथन 1, 2, 4 और 5 सही हैं। कथन 3 गलत है क्योंकि स्टोक्स रेखाओं की आवृत्ति रेले रेखा से कम होती है।", "id": 27}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Alkanes, Alkenes & Alkynes", "topic_hi": "एल्केन, एल्कीन एवं एल्काइन", "q_en": "When propyne ($\\text{CH}_3\\text{-C}\\equiv\\text{CH}$) is treated with $1\\%\\,\\text{HgSO}_4$ in $40\\%\\,\\text{H}_2\\text{SO}_4$ at $333\\text{ K}$, what is the major isolated product?", "q_hi": "जब प्रोपाइन ($\\text{CH}_3\\text{-C}\\equiv\\text{CH}$) की अभिक्रिया $333\\text{ K}$ पर $40\\%\\,\\text{H}_2\\text{SO}_4$ में $1\\%\\,\\text{HgSO}_4$ के साथ कराई जाती है, तो मुख्य उत्पाद क्या प्राप्त होता है?", "opts_en": ["Prop-1-en-2-ol", "Propanone (Acetone)", "Propanoic acid", "Propanal"], "opts_hi": ["प्रॉप-1-ईन-2-ऑल", "प्रोपेनोन (एसीटोन)", "प्रोपेनोइक अम्ल", "प्रोपेनल"], "ans": 1, "exp_en": "Kucherov hydration followed by keto-enol tautomerism yields propanone (acetone).", "exp_hi": "कुचेरोव जलयोजन और चलावयवता से प्रोपेनोन (एसीटोन) प्राप्त होता है।", "id": 28}, {"subj": "Physics", "type": "match", "topic_en": "Wave Phenomena & Acoustics", "topic_hi": "तरंग परिघटनाएँ एवं ध्वनिकी", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Sabine's Formula for Reverberation Time", "B. Laplace's Correction for Speed of Sound", "C. Newton's Formula for Speed of Sound", "D. Transverse Wave Speed on a Stretched String"], "list1_hi": ["A. अनुरणन काल के लिए सेबिन का सूत्र", "B. ध्वनि की चाल के लिए लाप्लास का संशोधन", "C. ध्वनि की चाल के लिए न्यूटन का सूत्र", "D. तनी हुई डोरी पर अनुप्रस्थ तरंग की चाल"], "list2_en": ["1. $v = \\sqrt{P/\\rho}$", "2. $v = \\sqrt{T/\\mu}$", "3. $T = \\frac{0.161 V}{\\sum a S}$", "4. $v = \\sqrt{\\gamma P/\\rho}$"], "list2_hi": ["1. $v = \\sqrt{P/\\rho}$", "2. $v = \\sqrt{T/\\mu}$", "3. $T = \\frac{0.161 V}{\\sum a S}$", "4. $v = \\sqrt{\\gamma P/\\rho}$"], "opts_en": ["A-3, B-4, C-1, D-2", "A-4, B-2, C-3, D-1", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4"], "opts_hi": ["A-3, B-4, C-1, D-2", "A-4, B-2, C-3, D-1", "A-3, B-2, C-1, D-4", "A-1, B-3, C-2, D-4"], "ans": 0, "exp_en": "A-3 (Sabine), B-4 (Laplace), C-1 (Newton), D-2 (String).", "exp_hi": "A-3, B-4, C-1, D-2।", "id": 29}, {"subj": "Physics", "type": "match", "topic_en": "Thermometry & Scales", "topic_hi": "तापमिति एवं पैमाने", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Triple point of water", "B. Normal boiling point of liquid Nitrogen", "C. Ice point on Rankine scale", "D. Absolute zero on Fahrenheit scale"], "list1_hi": ["A. जल का त्रिक बिंदु", "B. द्रव नाइट्रोजन का सामान्य क्वथनांक", "C. रैंकिन पैमाने पर हिमांक", "D. फारेनहाइट पैमाने पर परम शून्य"], "list2_en": ["1. $-459.67^\\circ\\text{F}$", "2. $273.16\\text{ K}$", "3. $491.67^\\circ\\text{R}$", "4. $77.36\\text{ K}$"], "list2_hi": ["1. $-459.67^\\circ\\text{F}$", "2. $273.16\\text{ K}$", "3. $491.67^\\circ\\text{R}$", "4. $77.36\\text{ K}$"], "opts_en": ["A-2, B-1, C-4, D-3", "A-1, B-4, C-2, D-3", "A-1, B-2, C-3, D-4", "A-2, B-4, C-3, D-1"], "opts_hi": ["A-2, B-1, C-4, D-3", "A-1, B-4, C-2, D-3", "A-1, B-2, C-3, D-4", "A-2, B-4, C-3, D-1"], "ans": 3, "exp_en": "A-2 ($273.16\\text{ K}$), B-4 ($77.36\\text{ K}$), C-3 ($491.67^\\circ\\text{R}$), D-1 ($-459.67^\\circ\\text{F}$).", "exp_hi": "A-2, B-4, C-3, D-1।", "id": 30}, {"subj": "Physics", "type": "oneliner", "topic_en": "Waves, Doppler Effect & Organ Pipes", "topic_hi": "तरंग गति, डॉपलर प्रभाव एवं ऑर्गन पाइप", "q_en": "An open organ pipe of length $L$ vibrates in its fundamental mode. If one end is suddenly closed and the pipe is excited in its first overtone, what is the ratio of the new frequency to the initial fundamental frequency?", "q_hi": "$L$ लंबाई का एक खुला ऑर्गन पाइप अपनी मूल विधा में कंपन कर रहा है। यदि इसके एक सिरे को अचानक बंद कर दिया जाए और पाइप को इसके प्रथम अधिस्वरक (first overtone) में उत्तेजित किया जाए, तो नई आवृत्ति और प्रारंभिक मूल आवृत्ति का अनुपात क्या होगा?", "opts_en": ["$3 : 2$", "$2 : 1$", "$3 : 4$", "$1 : 2$"], "opts_hi": ["$3 : 2$", "$2 : 1$", "$3 : 4$", "$1 : 2$"], "ans": 0, "exp_en": "Fundamental frequency of open pipe $f_{\\text{open}} = \\frac{v}{2L}$. Closed pipe first overtone is $f'_{\\text{closed}} = \\frac{3v}{4L}$. Ratio $= \\frac{3v/4L}{v/2L} = 3 : 2$.", "exp_hi": "खुले पाइप की मूल आवृत्ति $\\frac{v}{2L}$ और बंद पाइप का प्रथम अधिस्वरक $\\frac{3v}{4L}$। अनुपात $= 3 : 2$।", "id": 31}, {"subj": "Physics", "type": "match", "topic_en": "Semiconductor Devices & Amplifiers", "topic_hi": "अर्धचालक युक्तियाँ एवं प्रवर्धक", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Common-Base (CB) current gain $\\alpha$ in terms of $\\beta$", "B. Common-Emitter (CE) current gain $\\beta$ in terms of $\\alpha$", "C. Built-in barrier potential of Silicon p-n junction at $300\\text{ K}$", "D. Ripple frequency of a Full-Wave Rectifier with $50\\text{ Hz}$ mains"], "list1_hi": ["A. $\\beta$ के पदों में उभयनिष्ठ-आधार (CB) धारा लाभ $\\alpha$", "B. $\\alpha$ के पदों में उभयनिष्ठ-उत्सर्जक (CE) धारा लाभ $\\beta$", "C. $300\\text{ K}$ पर सिलिकॉन p-n संधि का रोधिका विभव", "D. $50\\text{ Hz}$ मेन्स के साथ पूर्ण-तरंग दिष्टकारी की उर्मिका आवृत्ति"], "list2_en": ["1. $\\approx 0.7\\text{ V}$", "2. $\\frac{\\alpha}{1 - \\alpha}$", "3. $100\\text{ Hz}$", "4. $\\frac{\\beta}{1 + \\beta}$"], "list2_hi": ["1. $\\approx 0.7\\text{ V}$", "2. $\\frac{\\alpha}{1 - \\alpha}$", "3. $100\\text{ Hz}$", "4. $\\frac{\\beta}{1 + \\beta}$"], "opts_en": ["A-4, B-3, C-2, D-1", "A-4, B-2, C-3, D-1", "A-2, B-1, C-4, D-3", "A-4, B-2, C-1, D-3"], "opts_hi": ["A-4, B-3, C-2, D-1", "A-4, B-2, C-3, D-1", "A-2, B-1, C-4, D-3", "A-4, B-2, C-1, D-3"], "ans": 3, "exp_en": "A-4, B-2, C-1, D-3.", "exp_hi": "A-4, B-2, C-1, D-3।", "id": 32}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "General Organic Chemistry: Electronic Effects", "topic_hi": "सामान्य कार्बनिक रसायन: इलेक्ट्रॉनिक प्रभाव", "q_en": "Arrange the following carbocations in the decreasing order of their stability: (I) $\\text{C}_6\\text{H}_5\\text{CH}_2^+$, (II) $p\\text{-}\\text{CH}_3\\text{O}\\text{-}\\text{C}_6\\text{H}_4\\text{CH}_2^+$, (III) $p\\text{-}\\text{NO}_2\\text{-}\\text{C}_6\\text{H}_4\\text{CH}_2^+$, (IV) $p\\text{-}\\text{CH}_3\\text{-}\\text{C}_6\\text{H}_4\\text{CH}_2^+$.", "q_hi": "निम्नलिखित कार्बधनायनों को उनके स्थायित्व के घटते क्रम में व्यवस्थित कीजिए: (I) $\\text{C}_6\\text{H}_5\\text{CH}_2^+$, (II) $p\\text{-}\\text{CH}_3\\text{O}\\text{-}\\text{C}_6\\text{H}_4\\text{CH}_2^+$, (III) $p\\text{-}\\text{NO}_2\\text{-}\\text{C}_6\\text{H}_4\\text{CH}_2^+$, (IV) $p\\text{-}\\text{CH}_3\\text{-}\\text{C}_6\\text{H}_4\\text{CH}_2^+$।", "opts_en": ["$\\text{II} > \\text{I} > \\text{IV} > \\text{III}$", "$\\text{III} > \\text{I} > \\text{IV} > \\text{II}$", "$\\text{II} > \\text{IV} > \\text{I} > \\text{III}$", "$\\text{IV} > \\text{II} > \\text{I} > \\text{III}$"], "opts_hi": ["$\\text{II} > \\text{I} > \\text{IV} > \\text{III}$", "$\\text{III} > \\text{I} > \\text{IV} > \\text{II}$", "$\\text{II} > \\text{IV} > \\text{I} > \\text{III}$", "$\\text{IV} > \\text{II} > \\text{I} > \\text{III}$"], "ans": 2, "exp_en": "$+M$ ($-\\text{OCH}_3$) $> +H$ ($-\\text{CH}_3$) $>$ unsubstituted $> -M/-I$ ($-\\text{NO}_2$): $\\text{II} > \\text{IV} > \\text{I} > \\text{III}$.", "exp_hi": "$\\text{II} > \\text{IV} > \\text{I} > \\text{III}$।", "id": 33}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Stereoisomerism & Optical Activity", "topic_hi": "त्रिविम समावयवता एवं प्रकाशिक सक्रियता", "q_en": "How many total stereoisomers exist for 2,3-dichlorobutane ($\\text{CH}_3\\text{-}\\text{CHCl}\\text{-}\\text{CHCl}\\text{-}\\text{CH}_3$)?", "q_hi": "2,3-डाइक्लोरोब्यूटेन ($\\text{CH}_3\\text{-}\\text{CHCl}\\text{-}\\text{CHCl}\\text{-}\\text{CH}_3$) के कुल कितने त्रिविम समावयवी (stereoisomers) संभव हैं?", "opts_en": ["$3$ (all optically active)", "$3$ (one $dl$-pair and one meso form)", "$2$ (one enantiomeric pair)", "$4$ (two $dl$-pairs)"], "opts_hi": ["$3$ (सभी प्रकाशिक सक्रिय)", "$3$ (एक $dl$-युग्म तथा एक मेसो रूप)", "$2$ (एक प्रतिबिंब रूपी युग्म)", "$4$ (दो $dl$-युग्म)"], "ans": 1, "exp_en": "2 optically active ($d, l$) + 1 meso form $= 3$ stereoisomers.", "exp_hi": "2 प्रकाशिक सक्रिय रूप + 1 मेसो रूप $= 3$ त्रिविम समावयवी।", "id": 34}, {"subj": "Physics", "type": "match", "topic_en": "Fluid Mechanics & Surface Tension", "topic_hi": "तरल यांत्रिकी एवं पृष्ठ तनाव", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Excess pressure inside a soap bubble of radius $R$", "B. Excess pressure inside a liquid drop of radius $R$", "C. Terminal velocity of a sphere of radius $r$ in viscous medium", "D. Critical velocity in narrow tube (Reynolds number $N_R$)"], "list1_hi": ["A. $R$ त्रिज्या के साबुन के बुलबुले के भीतर दाब आधिक्य", "B. $R$ त्रिज्या की द्रव की बूँद के भीतर दाब आधिक्य", "C. श्यान माध्यम में $r$ त्रिज्या के गोले का सीमांत वेग", "D. संकीर्ण नली में क्रांतिक वेग (रेनॉल्ड संख्या $N_R$)"], "list2_en": ["1. $\\frac{2T}{R}$", "2. $\\frac{N_R \\eta}{\\rho D}$", "3. $\\frac{4T}{R}$", "4. $\\frac{2 r^2 (\\rho - \\sigma) g}{9\\eta}$"], "list2_hi": ["1. $\\frac{2T}{R}$", "2. $\\frac{N_R \\eta}{\\rho D}$", "3. $\\frac{4T}{R}$", "4. $\\frac{2 r^2 (\\rho - \\sigma) g}{9\\eta}$"], "opts_en": ["A-1, B-3, C-2, D-4", "A-1, B-2, C-4, D-3", "A-3, B-1, C-4, D-2", "A-3, B-2, C-4, D-1"], "opts_hi": ["A-1, B-3, C-2, D-4", "A-1, B-2, C-4, D-3", "A-3, B-1, C-4, D-2", "A-3, B-2, C-4, D-1"], "ans": 2, "exp_en": "A-3 ($4T/R$), B-1 ($2T/R$), C-4 (Stokes' terminal velocity), D-2 (Reynolds critical velocity).", "exp_hi": "A-3 ($4T/R$), B-1 ($2T/R$), C-4 (स्टोक्स सीमांत वेग), D-2 (क्रांतिक वेग)।", "id": 35}, {"subj": "Physics", "type": "stmt4", "topic_en": "Relativity & Mechanics", "topic_hi": "सापेक्षिकता एवं यांत्रिकी", "q_en": "Consider the following statements about special relativity and Newtonian mechanics:\n1. The Michelson-Morley experiment yielded a null result, disproving the existence of a stationary luminiferous ether frame.\n2. According to Lorentz transformations, the proper length of a rod measured in its rest frame is always shorter than its contracted length measured in a moving frame.\n3. Conservative forces have zero curl ($\\nabla \\times \\mathbf{F} = 0$) and the work done by them along any closed path is zero.\n4. Inside a freely falling satellite orbiting the Earth, a simple pendulum will not oscillate because its effective restoring torque vanishes.\nWhich of the statements given above are INCORRECT?", "q_hi": "विशिष्ट सापेक्षिकता और न्यूटनीय यांत्रिकी के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. माइकलसन-मॉर्ले प्रयोग ने शून्य परिणाम (null result) दिया, जिससे स्थिर प्रकाशवाही ईथर फ्रेम के अस्तित्व का खंडन हुआ।\n2. लोरेंत्ज़ रूपांतरणों के अनुसार, विराम फ्रेम में मापी गई छड़ की वास्तविक लंबाई (proper length) सदैव गतिमान फ्रेम में मापी गई संकुचित लंबाई से कम होती है।\n3. संरक्षी बलों का कर्ल शून्य ($\\nabla \\times \\mathbf{F} = 0$) होता है और किसी भी बंद पथ के अनुदिश उनके द्वारा किया गया कार्य शून्य होता है।\n4. पृथ्वी की परिक्रमा करते हुए स्वतंत्र रूप से गिरते उपग्रह के भीतर, एक सरल लोलक दोलन नहीं करेगा क्योंकि उसका प्रभावी प्रत्यानयन बल आघूर्ण शून्य हो जाता है।\nऊपर दिए गए कथनों में से कौन-से गलत (INCORRECT) हैं?", "opts_en": ["2 and 4 only", "2 only", "1 and 2 only", "3 and 4 only"], "opts_hi": ["केवल 2 और 4", "केवल 2", "केवल 1 और 2", "केवल 3 और 4"], "ans": 1, "exp_en": "Statement 2 is INCORRECT: $L = L_0\\sqrt{1 - v^2/c^2}$, so proper length $L_0$ is ALWAYS greater than contracted length $L$. Statements 1, 3, and 4 are correct.", "exp_hi": "कथन 2 गलत है क्योंकि वास्तविक लंबाई $L_0$ सदैव संकुचित लंबाई $L$ से अधिक होती है। कथन 1, 3 और 4 सही हैं।", "id": 36}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Chemical Bonding & Hybridization", "topic_hi": "रासायनिक आबंधन एवं संकरण", "q_en": "What are the hybridization state of the central atom and the molecular geometry of $\\text{XeOF}_4$, respectively?", "q_hi": "$\\text{XeOF}_4$ में केंद्रीय परमाणु की संकरण अवस्था तथा अणु की ज्यामिति क्रमशः क्या हैं?", "opts_en": ["$sp^3d^3$ and Pentagonal planar", "$sp^3d^2$ and Square pyramidal", "$sp^3d^2$ and Octahedral", "$sp^3d$ and Trigonal bipyramidal"], "opts_hi": ["$sp^3d^3$ तथा पंचकोणीय समतलीय", "$sp^3d^2$ तथा वर्ग पिरैमिडीय (Square pyramidal)", "$sp^3d^2$ तथा अष्टफलकीय", "$sp^3d$ तथा त्रिकोणीय द्विपिरैमिडीय"], "ans": 1, "exp_en": "Steric number $= 5\\,\\sigma + 1\\,\\text{LP} = 6 \\implies sp^3d^2$, geometry is square pyramidal.", "exp_hi": "स्टेरिक संख्या $6 \\implies sp^3d^2$ संकरण एवं वर्ग पिरैमिडीय ज्यामिति।", "id": 37}, {"subj": "Physics", "type": "match", "topic_en": "Magnetostatics & Magnetic Fields", "topic_hi": "स्थिरचुम्बकत्व एवं चुम्बकीय क्षेत्र", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Magnetic field at the center of a circular current loop", "B. Magnetic field inside a long ideal solenoid", "C. Magnetic field due to a long straight current-carrying wire", "D. Force per unit length between two parallel current-carrying wires"], "list1_hi": ["A. वृत्ताकार धारावाही लूप के केंद्र पर चुम्बकीय क्षेत्र", "B. लंबी आदर्श परिनालिका के भीतर चुम्बकीय क्षेत्र", "C. लंबे सीधे धारावाही तार के कारण चुम्बकीय क्षेत्र", "D. दो समांतर धारावाही तारों के बीच प्रति एकांक लंबाई बल"], "list2_en": ["1. $\\mu_0 n I$", "2. $\\frac{\\mu_0 I_1 I_2}{2\\pi d}$", "3. $\\frac{\\mu_0 I}{2R}$", "4. $\\frac{\\mu_0 I}{2\\pi r}$"], "list2_hi": ["1. $\\mu_0 n I$", "2. $\\frac{\\mu_0 I_1 I_2}{2\\pi d}$", "3. $\\frac{\\mu_0 I}{2R}$", "4. $\\frac{\\mu_0 I}{2\\pi r}$"], "opts_en": ["A-3, B-1, C-4, D-2", "A-1, B-3, C-4, D-2", "A-4, B-3, C-1, D-2", "A-2, B-4, C-3, D-1"], "opts_hi": ["A-3, B-1, C-4, D-2", "A-1, B-3, C-4, D-2", "A-4, B-3, C-1, D-2", "A-2, B-4, C-3, D-1"], "ans": 0, "exp_en": "A-3, B-1, C-4, D-2.", "exp_hi": "A-3, B-1, C-4, D-2।", "id": 38}, {"subj": "Physics", "type": "stmt4", "topic_en": "Nuclear Physics & Radioactivity", "topic_hi": "नाभिकीय भौतिकी एवं रेडियोसक्रियता", "q_en": "Consider the following statements regarding nuclear physics and radioactivity:\n1. The mean life ($\\tau$) of a radioactive substance is equal to $1.44$ times its half-life ($T_{1/2}$).\n2. In $\\beta^-$-decay, an antineutrino is emitted along with an electron to conserve energy, linear momentum, and angular momentum.\n3. Nuclear forces are charge-independent, spin-dependent, and saturate over short ranges of about $2\\text{–}3\\text{ fm}$.\n4. In a nuclear fission reactor, heavy water ($\\text{D}_2\\text{O}$) is primarily used as a control rod material to absorb excess thermal neutrons.\nHow many of the above statements are CORRECT?", "q_hi": "नाभिकीय भौतिकी और रेडियोसक्रियता के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. किसी रेडियोसक्रिय पदार्थ की औसत आयु ($\\tau$) उसकी अर्द्ध-आयु ($T_{1/2}$) के $1.44$ गुने के बराबर होती है।\n2. $\\beta^-$-क्षय में, ऊर्जा, रेखीय संवेग और कोणीय संवेग के संरक्षण के लिए इलेक्ट्रॉन के साथ एक प्रति-न्यूट्रिनो (antineutrino) उत्सर्जित होता है।\n3. नाभिकीय बल आवेश-अनाश्रित, चक्रण-आश्रित होते हैं और लगभग $2\\text{–}3\\text{ fm}$ की लघु परास पर संतृप्त हो जाते हैं।\n4. नाभिकीय विखंडन रिएक्टर में, भारी जल ($\\text{D}_2\\text{O}$) का उपयोग मुख्य रूप से अतिरिक्त तापीय न्यूट्रॉनों को अवशोषित करने के लिए नियंत्रक छड़ (control rod) के रूप में किया जाता है।\nउपर्युक्त कथनों में से कितने सही (CORRECT) हैं?", "opts_en": ["Only two", "All four", "Only one", "Only three"], "opts_hi": ["केवल दो", "सभी चार", "केवल एक", "केवल तीन"], "ans": 3, "exp_en": "1, 2, and 3 are correct. Statement 4 is INCORRECT: $\\text{D}_2\\text{O}$ is used as a MODERATOR, whereas Cadmium or Boron rods are used as control rods.", "exp_hi": "कथन 1, 2 और 3 सही हैं। कथन 4 गलत है क्योंकि $\\text{D}_2\\text{O}$ का उपयोग मंदक (moderator) के रूप में होता है।", "id": 39}, {"subj": "Physics", "type": "match", "topic_en": "Elastic Moduli Relations", "topic_hi": "प्रत्यास्थता गुणांकों में संबंध", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Relation between $Y, K, \\sigma$", "B. Relation between $Y, \\eta, \\sigma$", "C. Relation between $Y, K, \\eta$", "D. Poisson's ratio $\\sigma$ in terms of $K$ and $\\eta$"], "list1_hi": ["A. $Y, K, \\sigma$ के बीच संबंध", "B. $Y, \\eta, \\sigma$ के बीच संबंध", "C. $Y, K, \\eta$ के बीच संबंध", "D. $K$ और $\\eta$ के पदों में प्वासों अनुपात $\\sigma$"], "list2_en": ["1. $Y = 2\\eta(1 + \\sigma)$", "2. $\\sigma = \\frac{3K - 2\\eta}{6K + 2\\eta}$", "3. $Y = 3K(1 - 2\\sigma)$", "4. $\\frac{9}{Y} = \\frac{3}{\\eta} + \\frac{1}{K}$"], "list2_hi": ["1. $Y = 2\\eta(1 + \\sigma)$", "2. $\\sigma = \\frac{3K - 2\\eta}{6K + 2\\eta}$", "3. $Y = 3K(1 - 2\\sigma)$", "4. $\\frac{9}{Y} = \\frac{3}{\\eta} + \\frac{1}{K}$"], "opts_en": ["A-4, B-2, C-3, D-1", "A-3, B-1, C-4, D-2", "A-3, B-2, C-4, D-1", "A-1, B-2, C-4, D-3"], "opts_hi": ["A-4, B-2, C-3, D-1", "A-3, B-1, C-4, D-2", "A-3, B-2, C-4, D-1", "A-1, B-2, C-4, D-3"], "ans": 1, "exp_en": "A-3, B-1, C-4, D-2.", "exp_hi": "A-3, B-1, C-4, D-2।", "id": 40}, {"subj": "Physics", "type": "match", "topic_en": "Electromagnetic Induction & AC", "topic_hi": "विद्युत-चुम्बकीय प्रेरण एवं प्रत्यावर्ती धारा", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Self-inductance of a long solenoid", "B. Mutual inductance of two coaxial solenoids", "C. Resonant frequency of a series $LC$ circuit", "D. Average power in an AC circuit"], "list1_hi": ["A. एक लंबी परिनालिका का स्वप्रेरकत्व", "B. दो समाक्षीय परिनालिकाओं का अन्योन्य प्रेरकत्व", "C. श्रेणी $LC$ परिपथ की अनुनादी आवृत्ति", "D. प्रत्यावर्ती धारा परिपथ में औसत शक्ति"], "list2_en": ["1. $\\frac{1}{2\\pi\\sqrt{LC}}$", "2. $V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$", "3. $\\mu_0 n^2 A l$", "4. $\\frac{\\mu_0 N_1 N_2 A}{l}$"], "list2_hi": ["1. $\\frac{1}{2\\pi\\sqrt{LC}}$", "2. $V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$", "3. $\\mu_0 n^2 A l$", "4. $\\frac{\\mu_0 N_1 N_2 A}{l}$"], "opts_en": ["A-1, B-2, C-4, D-3", "A-1, B-4, C-3, D-2", "A-3, B-4, C-1, D-2", "A-4, B-1, C-3, D-2"], "opts_hi": ["A-1, B-2, C-4, D-3", "A-1, B-4, C-3, D-2", "A-3, B-4, C-1, D-2", "A-4, B-1, C-3, D-2"], "ans": 2, "exp_en": "A-3, B-4, C-1, D-2.", "exp_hi": "A-3, B-4, C-1, D-2।", "id": 41}, {"subj": "Chemistry", "type": "stmt5", "topic_en": "Types of Chemical Reactions & Catalysis", "topic_hi": "रासायनिक अभिक्रियाओं के प्रकार एवं उत्प्रेरण", "q_en": "Consider the following five statements regarding chemical reactions and catalysis:\n1. Thermal decomposition of $\\text{CaCO}_3(s) \\to \\text{CaO}(s) + \\text{CO}_2(g)$ is an endothermic decomposition reaction.\n2. Neutralization of a strong acid by a strong base in dilute aqueous solution has an enthalpy of neutralization nearly constant at $-57.1\\text{ kJ/mol}$ because it essentially represents $\\text{H}^+(aq) + \\text{OH}^-(aq) \\to \\text{H}_2\\text{O}(l)$.\n3. A positive catalyst increases the rate of a reversible reaction by lowering the activation energy of the forward reaction while raising the activation energy of the reverse reaction.\n4. Disproportionation is a special type of redox reaction in which an element in an intermediate oxidation state is simultaneously oxidized and reduced.\n5. Rusting of iron is a slow electrochemical oxidation process requiring both oxygen and moisture.\nWhich of the above statements are CORRECT?", "q_hi": "रासायनिक अभिक्रियाओं और उत्प्रेरण के संदर्भ में निम्नलिखित पाँच कथनों पर विचार कीजिए:\n1. $\\text{CaCO}_3(s) \\to \\text{CaO}(s) + \\text{CO}_2(g)$ का ऊष्मीय अपघटन एक ऊष्माशोषी अपघटन अभिक्रिया है।\n2. तनु जलीय विलयन में प्रबल क्षार द्वारा प्रबल अम्ल के उदासीनीकरण की एन्थैल्पी लगभग $-57.1\\text{ kJ/mol}$ पर स्थिर रहती है क्योंकि यह मूलतः $\\text{H}^+(aq) + \\text{OH}^-(aq) \\to \\text{H}_2\\text{O}(l)$ को दर्शाती है।\n3. एक धनात्मक उत्प्रेरक अग्र अभिक्रिया की सक्रियण ऊर्जा को कम करके और पश्च अभिक्रिया की सक्रियण ऊर्जा को बढ़ाकर उत्क्रमणीय अभिक्रिया की दर बढ़ाता है।\n4. असमानुपातन (Disproportionation) एक विशेष प्रकार की रेडॉक्स अभिक्रिया है जिसमें मध्यवर्ती ऑक्सीकरण अवस्था वाला एक तत्व एक साथ ऑक्सीकृत और अपचयित होता है।\n5. लोहे में जंग लगना एक मंद विद्युत-रासायनिक ऑक्सीकरण प्रक्रम है जिसके लिए ऑक्सीजन और नमी दोनों की आवश्यकता होती है।\nउपर्युक्त में से कौन-से कथन सही (CORRECT) हैं?", "opts_en": ["2, 3 and 5 only", "1, 2, 3 and 4 only", "1, 4 and 5 only", "1, 2, 4 and 5 only"], "opts_hi": ["केवल 2, 3 और 5", "केवल 1, 2, 3 और 4", "केवल 1, 4 और 5", "केवल 1, 2, 4 और 5"], "ans": 3, "exp_en": "Statement 3 is INCORRECT: a catalyst lowers activation energy of BOTH forward and reverse reactions equally.", "exp_hi": "कथन 3 गलत है क्योंकि उत्प्रेरक अग्र और पश्च दोनों अभिक्रियाओं की सक्रियण ऊर्जा समान रूप से कम करता है।", "id": 42}, {"subj": "Physics", "type": "stmt5", "topic_en": "Gravitation, Satellites & Rotational Motion", "topic_hi": "गुरुत्वाकर्षण, उपग्रह एवं घूर्णन गति", "q_en": "Analyze the following five statements regarding gravitation and orbital motion:\n1. A geostationary satellite orbits the Earth in the equatorial plane from West to East with an orbital speed of approximately $3.08\\text{ km/s}$.\n2. According to Kepler's second law, the areal velocity of a planet around the Sun is constant and is numerically equal to $L/(2m)$, where $L$ is its orbital angular momentum.\n3. The acceleration due to gravity $g$ at a depth $d = R/2$ below the Earth's surface is equal to $g$ at an altitude $h = R/2$ above the Earth's surface.\n4. The binding energy of a satellite of mass $m$ in a circular orbit of radius $r$ around Earth (mass $M$) is $+\\frac{GMm}{2r}$.\n5. At the poles, the effective value of $g$ is unaffected by the axial rotation of the Earth.\nHow many of the above statements are INCORRECT?", "q_hi": "गुरुत्वाकर्षण और कक्षीय गति के संदर्भ में निम्नलिखित पाँच कथनों का विश्लेषण कीजिए:\n1. एक भू-स्थिर उपग्रह भूमध्यरेखीय तल में पश्चिम से पूर्व की ओर लगभग $3.08\\text{ km/s}$ की कक्षीय चाल से पृथ्वी की परिक्रमा करता है।\n2. केप्लर के द्वितीय नियम के अनुसार, सूर्य के चारों ओर किसी ग्रह का क्षेत्रीय वेग नियत रहता है और संख्यात्मक रूप से $L/(2m)$ के बराबर होता है, जहाँ $L$ इसका कक्षीय कोणीय संवेग है।\n3. पृथ्वी की सतह से $d = R/2$ गहराई पर गुरुत्वीय त्वरण $g$ का मान पृथ्वी की सतह से $h = R/2$ ऊँचाई पर $g$ के मान के बराबर होता है।\n4. पृथ्वी (द्रव्यमान $M$) के चारों ओर $r$ त्रिज्या की वृत्ताकार कक्षा में $m$ द्रव्यमान के उपग्रह की बंधन ऊर्जा $+\\frac{GMm}{2r}$ होती है।\n5. ध्रुवों पर, पृथ्वी के अक्षीय घूर्णन से $g$ का प्रभावी मान अप्रभावित रहता है।\nउपर्युक्त कथनों में से कितने गलत (INCORRECT) हैं?", "opts_en": ["Only one", "Only three", "Only two", "None"], "opts_hi": ["केवल एक", "केवल तीन", "केवल दो", "कोई नहीं"], "ans": 0, "exp_en": "Statement 3 is INCORRECT: at depth $d=R/2$, $g_d = g/2$; at height $h=R/2$, $g_h = 4g/9 \\neq g/2$. All other 4 statements are correct.", "exp_hi": "कथन 3 गलत है क्योंकि $d = R/2$ गहराई पर $g_d = g/2$ तथा $h = R/2$ ऊँचाई पर $g_h = 4g/9$ होता है। अन्य सभी 4 कथन सही हैं।", "id": 43}, {"subj": "Chemistry", "type": "stmt4", "topic_en": "Electrochemistry & Batteries", "topic_hi": "विद्युत रसायन एवं बैटरियाँ", "q_en": "Consider the following statements regarding electrochemical cells:\n1. In a standard Leclanché dry cell, the zinc container acts as the anode and a graphite rod surrounded by $\\text{MnO}_2$ and carbon powder acts as the cathode.\n2. During the discharging of a lead storage battery, both the anode ($\\text{Pb}$) and cathode ($\\text{PbO}_2$) are converted into $\\text{PbSO}_4(s)$, and the density of $\\text{H}_2\\text{SO}_4$ electrolyte decreases.\n3. For a reversible cell operating under reversible conditions, the electrical work done equals $-\\Delta G = nFE_{\\text{cell}}$.\n4. In a salt bridge, the electrolyte (such as $\\text{KCl}$ or $\\text{NH}_4\\text{NO}_3$) must have vastly different ionic mobilities for its cation and anion to maximize liquid junction potential.\nHow many of the above statements are CORRECT?", "q_hi": "विद्युत-रासायनिक सेलों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. एक मानक लेक्लांशे शुष्क सेल में, जिंक पात्र एनोड के रूप में कार्य करता है और $\\text{MnO}_2$ तथा कार्बन चूर्ण से घिरी ग्रेफाइट छड़ कैथोड के रूप में कार्य करती है।\n2. सीसा संचायक बैटरी के विसर्जन (discharging) के दौरान, एनोड ($\\text{Pb}$) और कैथोड ($\\text{PbO}_2$) दोनों $\\text{PbSO}_4(s)$ में परिवर्तित हो जाते हैं, तथा $\\text{H}_2\\text{SO}_4$ विद्युत-अपघट्य का घनत्व घट जाता है।\n3. उत्क्रमणीय परिस्थितियों में कार्यरत उत्क्रमणीय सेल के लिए, किया गया विद्युत कार्य $-\\Delta G = nFE_{\\text{cell}}$ के बराबर होता है।\n4. लवण सेतु में, द्रव संधि विभव (liquid junction potential) को अधिकतम करने के लिए विद्युत-अपघट्य (जैसे $\\text{KCl}$ या $\\text{NH}_4\\text{NO}_3$) के धनायन और ऋणायन की आयनिक गतिशीलता अत्यंत भिन्न होनी चाहिए।\nउपर्युक्त कथनों में से कितने सही (CORRECT) हैं?", "opts_en": ["Only two", "Only three", "Only one", "All four"], "opts_hi": ["केवल दो", "केवल तीन", "केवल एक", "सभी चार"], "ans": 1, "exp_en": "1, 2, and 3 are correct. Statement 4 is INCORRECT: salt bridge ions must have nearly equal ionic mobilities to minimize liquid junction potential.", "exp_hi": "कथन 1, 2 और 3 सही हैं; कथन 4 गलत है।", "id": 44}, {"subj": "Chemistry", "type": "match", "topic_en": "Atomic Structure & Scientists", "topic_hi": "परमाणु संरचना एवं वैज्ञानिक", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Discovery of Neutron", "B. Determination of Charge-to-Mass Ratio ($e/m$) of Electron", "C. Oil-Drop Experiment for Elementary Charge ($e$)", "D. Elliptical Orbits Explaining Fine Structure of Hydrogen"], "list1_hi": ["A. न्यूट्रॉन की खोज", "B. इलेक्ट्रॉन के आवेश-द्रव्यमान अनुपात ($e/m$) का निर्धारण", "C. मूल आवेश ($e$) के लिए तेल-बूँद प्रयोग", "D. हाइड्रोजन की सूक्ष्म संरचना समझाने वाली दीर्घवृत्ताकार कक्षाएँ"], "list2_en": ["1. R. A. Millikan", "2. James Chadwick", "3. Arnold Sommerfeld", "4. J. J. Thomson"], "list2_hi": ["1. आर. ए. मिलिकन", "2. जेम्स चैडविक", "3. अर्नोल्ड सोमरफील्ड", "4. जे. जे. थॉमसन"], "opts_en": ["A-3, B-2, C-4, D-1", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3", "A-1, B-4, C-2, D-3"], "opts_hi": ["A-3, B-2, C-4, D-1", "A-2, B-1, C-3, D-4", "A-2, B-4, C-1, D-3", "A-1, B-4, C-2, D-3"], "ans": 2, "exp_en": "A-2, B-4, C-1, D-3.", "exp_hi": "A-2, B-4, C-1, D-3।", "id": 45}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "IUPAC Nomenclature", "topic_hi": "IUPAC नामकरण", "q_en": "What is the correct IUPAC name of the compound $\\text{CH}_3\\text{-}\\text{CH(OH)}\\text{-}\\text{CH}_2\\text{-}\\text{CO}\\text{-}\\text{CH}_2\\text{-}\\text{COOH}$?", "q_hi": "यौगिक $\\text{CH}_3\\text{-}\\text{CH(OH)}\\text{-}\\text{CH}_2\\text{-}\\text{CO}\\text{-}\\text{CH}_2\\text{-}\\text{COOH}$ का सही IUPAC नाम क्या है?", "opts_en": ["3-Keto-5-hydroxyhexanoic acid", "5-Hydroxyhexan-3-one-1-oic acid", "5-Hydroxy-3-oxohexanoic acid", "2-Hydroxy-4-oxohexanoic acid"], "opts_hi": ["3-कीटो-5-हाइड्रॉक्सीहेक्सेनोइक अम्ल", "5-हाइड्रॉक्सीहेक्सेन-3-ओन-1-ओइक अम्ल", "5-हाइड्रॉक्सी-3-ऑक्सोहेक्सेनोइक अम्ल", "2-हाइड्रॉक्सी-4-ऑक्सोहेक्सेनोइक अम्ल"], "ans": 2, "exp_en": "Numbering from $-\\text{COOH}$ (C-1) gives 5-Hydroxy-3-oxohexanoic acid.", "exp_hi": "5-हाइड्रॉक्सी-3-ऑक्सोहेक्सेनोइक अम्ल।", "id": 46}, {"subj": "Physics", "type": "oneliner", "topic_en": "Gravitation & Orbital Mechanics", "topic_hi": "गुरुत्वाकर्षण एवं उपग्रहीय गति", "q_en": "A particle is projected vertically upwards from the surface of the Earth (radius $R$) with a kinetic energy equal to half of the minimum kinetic energy required to escape Earth's gravitational field. Neglecting air resistance, to what maximum height above the Earth's surface will it rise?", "q_hi": "एक कण को पृथ्वी की सतह (त्रिज्या $R$) से ऊर्ध्वाधर ऊपर की ओर पृथ्वी के गुरुत्वीय क्षेत्र से पलायन करने के लिए आवश्यक न्यूनतम गतिज ऊर्जा की आधी गतिज ऊर्जा के साथ प्रक्षेपित किया जाता है। वायु प्रतिरोध को नगण्य मानते हुए, यह पृथ्वी की सतह से कितनी अधिकतम ऊँचाई तक ऊपर उठेगा?", "opts_en": ["$R/2$", "$R/3$", "$R$", "$2R$"], "opts_hi": ["$R/2$", "$R/3$", "$R$", "$2R$"], "ans": 2, "exp_en": "Escape kinetic energy $K_e = \\frac{GMm}{R}$. Given $K_i = \\frac{GMm}{2R}$. By energy conservation: $-\\frac{GMm}{R} + \\frac{GMm}{2R} = -\\frac{GMm}{R+h} \\implies h = R$.", "exp_hi": "पलायन गतिज ऊर्जा $K_e = \\frac{GMm}{R}$। $K_i = \\frac{GMm}{2R}$। ऊर्जा संरक्षण से: $-\\frac{GMm}{R} + \\frac{GMm}{2R} = -\\frac{GMm}{R+h} \\implies h = R$।", "id": 47}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Electrochemistry & Nernst Equation", "topic_hi": "विद्युत रसायन एवं नर्न्स्ट समीकरण", "q_en": "For a galvanic cell reaction $\\text{Zn}(s) + \\text{Cu}^{2+}(aq, 0.01\\text{ M}) \\to \\text{Zn}^{2+}(aq, 1.0\\text{ M}) + \\text{Cu}(s)$ at $298\\text{ K}$, if $E^\\circ_{\\text{cell}} = 1.10\\text{ V}$, what is the actual cell potential $E_{\\text{cell}}$? (Take $\\frac{2.303RT}{F} = 0.059\\text{ V}$)", "q_hi": "$298\\text{ K}$ पर गैल्वेनिक सेल अभिक्रिया $\\text{Zn}(s) + \\text{Cu}^{2+}(aq, 0.01\\text{ M}) \\to \\text{Zn}^{2+}(aq, 1.0\\text{ M}) + \\text{Cu}(s)$ के लिए, यदि $E^\\circ_{\\text{cell}} = 1.10\\text{ V}$ है, तो वास्तविक सेल विभव $E_{\\text{cell}}$ क्या होगा? ($\\frac{2.303RT}{F} = 0.059\\text{ V}$ लें)", "opts_en": ["$0.982\\text{ V}$", "$1.159\\text{ V}$", "$1.0705\\text{ V}$", "$1.041\\text{ V}$"], "opts_hi": ["$0.982\\text{ V}$", "$1.159\\text{ V}$", "$1.0705\\text{ V}$", "$1.041\\text{ V}$"], "ans": 3, "exp_en": "$E_{\\text{cell}} = 1.10 - \\frac{0.059}{2} \\log(1.0/0.01) = 1.10 - 0.059 = 1.041\\text{ V}$.", "exp_hi": "$E_{\\text{cell}} = 1.10 - \\frac{0.059}{2} \\log(100) = 1.041\\text{ V}$।", "id": 48}, {"subj": "Chemistry", "type": "match", "topic_en": "Organic Reaction Mechanisms", "topic_hi": "कार्बनिक अभिक्रियाओं की क्रियाविधि", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. $S_N2$ nucleophilic substitution", "B. $E2$ bimolecular elimination", "C. Electrophilic addition of $\\text{Br}_2$ to $(E)$-but-2-ene", "D. $S_Ni$ (Internal nucleophilic substitution using $\\text{SOCl}_2$)"], "list1_hi": ["A. $S_N2$ नाभिकस्नेही प्रतिस्थापन", "B. $E2$ द्वि-अणुक विलोपन", "C. $(E)$-ब्यूट-2-ईन में $\\text{Br}_2$ का इलेक्ट्रॉनस्नेही योग", "D. $S_Ni$ ($\\text{SOCl}_2$ द्वारा आंतरिक नाभिकस्नेही प्रतिस्थापन)"], "list2_en": ["1. Concerted anti-periplanar elimination", "2. Retention of configuration via chlorosulfite ion pair", "3. Stereospecific anti-addition forming a meso-dibromide", "4. Concerted backside attack with $100\\%$ Walden inversion"], "list2_hi": ["1. एकपदीय प्रति-समतलीय (anti-periplanar) विलोपन", "2. क्लोरोसल्फाइट आयन युग्म द्वारा विन्यास का धारण", "3. मेसो-डाइब्रोमाइड बनाने वाला त्रिविम-विशिष्ट प्रति-योग", "4. $100\\%$ वाल्डेन प्रतिलोमन के साथ एकपदीय पश्च आक्रमण"], "opts_en": ["A-4, B-1, C-3, D-2", "A-4, B-2, C-3, D-1", "A-3, B-2, C-4, D-1", "A-2, B-1, C-3, D-4"], "opts_hi": ["A-4, B-1, C-3, D-2", "A-4, B-2, C-3, D-1", "A-3, B-2, C-4, D-1", "A-2, B-1, C-3, D-4"], "ans": 0, "exp_en": "A-4, B-1, C-3, D-2.", "exp_hi": "A-4, B-1, C-3, D-2।", "id": 49}, {"subj": "Chemistry", "type": "stmt5", "topic_en": "Isomerism (Structural & Stereoisomerism)", "topic_hi": "समावयवता (संरचनात्मक एवं त्रिविम)", "q_en": "Examine the following five statements on isomerism in organic compounds:\n1. Diethyl ether ($\\text{C}_2\\text{H}_5\\text{OC}_2\\text{H}_5$) and methyl propyl ether ($\\text{CH}_3\\text{OC}_3\\text{H}_7$) are metamers.\n2. Keto-enol tautomerism is a rapid dynamic equilibrium involving the migration of an $\\alpha$-hydrogen atom and a $\\pi$-bond.\n3. Geometrical ($cis$-$trans$) isomerism is exhibited by but-2-ene but NOT by propene or 2-methylpropene.\n4. Enantiomers possess identical melting points, boiling points, and refractive indices, but rotate plane-polarized light in opposite directions by equal angles.\n5. Diastereomers are stereoisomers that are non-superimposable mirror images of each other.\nWhich of the above statements are INCORRECT?", "q_hi": "कार्बनिक यौगिकों में समावयवता पर निम्नलिखित पाँच कथनों का परीक्षण कीजिए:\n1. डाइएथिल ईथर ($\\text{C}_2\\text{H}_5\\text{OC}_2\\text{H}_5$) और मेथिल प्रोपिल ईथर ($\\text{CH}_3\\text{OC}_3\\text{H}_7$) मध्यावयवी (metamers) हैं।\n2. कीटो-इनॉल चलावयवता एक तीव्र गतिक साम्य है जिसमें $\\alpha$-हाइड्रोजन परमाणु और $\\pi$-आबंध का स्थानांतरण शामिल होता है।\n3. ज्यामितीय ($cis$-$trans$) समावयवता ब्यूट-2-ईन द्वारा प्रदर्शित होती है, परंतु प्रोपीन या 2-मेथिलप्रोपीन द्वारा नहीं।\n4. प्रतिबिंब रूपी (Enantiomers) के गलनांक, क्वथनांक और अपवर्तनांक समान होते हैं, परंतु वे समतल-ध्रुवित प्रकाश को विपरीत दिशाओं में समान कोणों से घुमाते हैं।\n5. विवरिम समावयवी (Diastereomers) ऐसे त्रिविम समावयवी हैं जो एक-दूसरे के अध्यारोपित न होने वाले दर्पण प्रतिबिंब होते हैं।\nउपर्युक्त में से कौन-से कथन गलत (INCORRECT) हैं?", "opts_en": ["3 and 5 only", "5 only", "2 and 4 only", "1 and 5 only"], "opts_hi": ["केवल 3 और 5", "केवल 5", "केवल 2 और 4", "केवल 1 और 5"], "ans": 1, "exp_en": "Statement 5 is INCORRECT: diastereomers are NOT mirror images.", "exp_hi": "कथन 5 गलत है क्योंकि विवरिम समावयवी दर्पण प्रतिबिंब नहीं होते।", "id": 50}, {"subj": "Physics", "type": "stmt5", "topic_en": "Semiconductors, Diodes & Oscillations", "topic_hi": "अर्धचालक, डायोड एवं दोलन", "q_en": "Examine the following five statements on solid-state electronics and wave motion:\n1. In an intrinsic semiconductor at $0\\text{ K}$, the valence band is completely filled and the conduction band is completely empty, making it behave as an ideal insulator.\n2. A Zener diode is heavily doped and operates in the reverse breakdown region to function as a voltage regulator.\n3. When two sound waves of slightly different frequencies $f_1$ and $f_2$ interfere, the beat frequency heard is $|f_1 - f_2|$, provided $|f_1 - f_2| \\le 10\\text{ Hz}$.\n4. In a stationary (standing) wave, all particles between two consecutive nodes vibrate in the same phase with varying amplitudes.\n5. Adding pentavalent impurity atoms like Indium or Gallium to pure Silicon produces an n-type semiconductor.\nWhich of the above statements are CORRECT?", "q_hi": "ठोस-अवस्था इलेक्ट्रॉनिकी और तरंग गति पर निम्नलिखित पाँच कथनों का परीक्षण कीजिए:\n1. $0\\text{ K}$ पर एक नैज अर्धचालक में संयोजी बैंड पूर्णतः भरा होता है और चालन बैंड पूर्णतः रिक्त होता है, जिससे यह एक आदर्श कुचालक की भाँति व्यवहार करता है।\n2. जेनर डायोड अत्यधिक अपमिश्रित (heavily doped) होता है और वोल्टता नियामक के रूप में कार्य करने के लिए पश्च भंजन क्षेत्र में प्रचालित होता है।\n3. जब थोड़ी भिन्न आवृत्तियों $f_1$ और $f_2$ की दो ध्वनि तरंगें व्यतिकरण करती हैं, तो सुनाई देने वाली विस्पंद आवृत्ति $|f_1 - f_2|$ होती है, बशर्ते $|f_1 - f_2| \\le 10\\text{ Hz}$ हो।\n4. एक अप्रगामी तरंग में, दो क्रमागत निस्पंदों (nodes) के बीच के सभी कण भिन्न-भिन्न आयामों के साथ समान कला में कंपन करते हैं।\n5. शुद्ध सिलिकॉन में इंडियम या गैलियम जैसे पंचसंयोजी अपद्रव्य परमाणु मिलाने से n-प्रकार का अर्धचालक बनता है।\nउपर्युक्त में से कौन-से कथन सही (CORRECT) हैं?", "opts_en": ["1, 2 and 5 only", "2, 3, 4 and 5 only", "1, 2, 3 and 4 only", "1, 3 and 4 only"], "opts_hi": ["केवल 1, 2 और 5", "केवल 2, 3, 4 और 5", "केवल 1, 2, 3 और 4", "केवल 1, 3 और 4"], "ans": 2, "exp_en": "1, 2, 3, and 4 are correct. Statement 5 is INCORRECT: Indium and Gallium are trivalent (p-type).", "exp_hi": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि इंडियम और गैलियम त्रिसंयोजी तत्व हैं।", "id": 51}, {"subj": "Chemistry", "type": "match", "topic_en": "Electrochemical Cells & Cell Reactions", "topic_hi": "विद्युत-रासायनिक सेल एवं अभिक्रियाएँ", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Mercury cell (button cell)", "B. Hydrogen-Oxygen fuel cell", "C. Standard Hydrogen Electrode (SHE)", "D. Galvanized iron (sacrificial protection)"], "list1_hi": ["A. मर्करी सेल (बटन सेल)", "B. हाइड्रोजन-ऑक्सीजन ईंधन सेल", "C. मानक हाइड्रोजन इलेक्ट्रोड (SHE)", "D. गैल्वनीकृत लोहा (उत्सर्जी रक्षण)"], "list2_en": ["1. $E^\\circ = 0.00\\text{ V}$ at all temperatures", "2. Constant voltage ($1.35\\text{ V}$) due to no ion change in overall reaction", "3. Zinc acts as sacrificial anode ($E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} < E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}}$)", "4. Direct conversion of chemical energy of $\\text{H}_2/\\text{O}_2$ into electricity with $\\text{H}_2\\text{O}$ byproduct"], "list2_hi": ["1. सभी तापों पर $E^\\circ = 0.00\\text{ V}$", "2. समग्र अभिक्रिया में आयन परिवर्तन न होने से स्थिर वोल्टता ($1.35\\text{ V}$)", "3. जिंक उत्सर्जी एनोड के रूप में कार्य करता है", "4. $\\text{H}_2\\text{O}$ सह-उत्पाद के साथ रासायनिक ऊर्जा का सीधे विद्युत में रूपांतरण"], "opts_en": ["A-3, B-4, C-1, D-2", "A-2, B-4, C-1, D-3", "A-4, B-3, C-2, D-1", "A-2, B-3, C-1, D-4"], "opts_hi": ["A-3, B-4, C-1, D-2", "A-2, B-4, C-1, D-3", "A-4, B-3, C-2, D-1", "A-2, B-3, C-1, D-4"], "ans": 1, "exp_en": "A-2, B-4, C-1, D-3.", "exp_hi": "A-2, B-4, C-1, D-3।", "id": 52}, {"subj": "Chemistry", "type": "stmt5", "topic_en": "Alkenes, Alkynes & Addition Mechanisms", "topic_hi": "एल्कीन, एल्काइन एवं योगात्मक क्रियाविधि", "q_en": "Consider the following five statements on unsaturated hydrocarbons:\n1. Addition of $\\text{HBr}$ to propene in the presence of organic peroxides (Kharasch effect) proceeds via a free-radical chain mechanism to give 1-bromopropane.\n2. Peroxide anti-Markovnikov addition works equally efficiently with $\\text{HCl}$ and $\\text{HI}$ as it does with $\\text{HBr}$.\n3. Terminal alkynes such as ethyne and propyne possess acidic $sp$-hybridized $\\text{C-H}$ protons and form precipitates with ammoniacal $\\text{AgNO}_3$ (Tollens' reagent).\n4. Lindlar's catalyst ($\\text{Pd}/\\text{CaCO}_3$ poisoned with lead acetate/quinoline) reduces internal alkynes stereoselectively to $(Z)$-alkenes ($cis$-alkenes).\n5. Ozonolysis of but-2-ene followed by reductive workup with $\\text{Zn}/\\text{H}_2\\text{O}$ yields two moles of ethanal.\nHow many of the above statements are CORRECT?", "q_hi": "असंतृप्त हाइड्रोकार्बनों पर निम्नलिखित पाँच कथनों पर विचार कीजिए:\n1. कार्बनिक परॉक्साइडों की उपस्थिति में प्रोपीन में $\\text{HBr}$ का योग (खराश प्रभाव) मुक्त-मूलक श्रृंखला क्रियाविधि द्वारा 1-ब्रोमोप्रोपेन देता है।\n2. परॉक्साइड प्रति-मार्कोनीकॉफ योग $\\text{HBr}$ की भाँति ही $\\text{HCl}$ और $\\text{HI}$ के साथ भी समान रूप से प्रभावी ढंग से कार्य करता है।\n3. एथाइन और प्रोपाइन जैसे अंतस्थ (terminal) एल्काइनों में अम्लीय $sp$-संकरित $\\text{C-H}$ प्रोटॉन होते हैं और ये अमोनियामय $\\text{AgNO}_3$ (टॉलेन अभिकर्मक) के साथ अवक्षेप बनाते हैं।\n4. लिंडलर उत्प्रेरक (लेड एसीटेट/क्विनोलिन से विषित $\\text{Pd}/\\text{CaCO}_3$) आंतरिक एल्काइनों को त्रिविम-वरणात्मक रूप से $(Z)$-एल्कीनों ($cis$-एल्कीन) में अपचयित करता है।\n5. ब्यूट-2-ईन के ओजोनी-अपघटन के पश्चात $\\text{Zn}/\\text{H}_2\\text{O}$ के साथ अपचायक जल-अपघटन करने पर एथेनल के दो मोल प्राप्त होते हैं।\nउपर्युक्त कथनों में से कितने सही (CORRECT) हैं?", "opts_en": ["Three", "Two", "All five", "Four"], "opts_hi": ["तीन", "दो", "सभी पाँच", "चार"], "ans": 3, "exp_en": "1, 3, 4, and 5 are correct. Statement 2 is INCORRECT: peroxide effect occurs ONLY with $\\text{HBr}$.", "exp_hi": "कथन 1, 3, 4 और 5 सही हैं; कथन 2 गलत है।", "id": 53}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Benzene: Structure & Aromaticity", "topic_hi": "बेंजीन: संरचना एवं एरोमैटिकता", "q_en": "Based on experimental heats of hydrogenation of cyclohexene ($-120\\text{ kJ/mol}$) and benzene ($-208\\text{ kJ/mol}$), what is the empirical resonance (delocalization) energy of benzene?", "q_hi": "साइक्लोहेक्सीन ($-120\\text{ kJ/mol}$) तथा बेंजीन ($-208\\text{ kJ/mol}$) की प्रायोगिक हाइड्रोजनीकरण ऊष्माओं के आधार पर, बेंजीन की प्रायोगिक अनुनाद (विस्थानीकरण) ऊर्जा कितनी है?", "opts_en": ["$88\\text{ kJ/mol}$", "$360\\text{ kJ/mol}$", "$208\\text{ kJ/mol}$", "$152\\text{ kJ/mol}$"], "opts_hi": ["$88\\text{ kJ/mol}$", "$360\\text{ kJ/mol}$", "$208\\text{ kJ/mol}$", "$152\\text{ kJ/mol}$"], "ans": 3, "exp_en": "$3(120) - 208 = 360 - 208 = 152\\text{ kJ/mol}$.", "exp_hi": "$360 - 208 = 152\\text{ kJ/mol}$।", "id": 54}, {"subj": "Chemistry", "type": "match", "topic_en": "Oxides & Chemical Nature", "topic_hi": "ऑक्साइड एवं रासायनिक प्रकृति", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. $\\text{Al}_2\\text{O}_3$ and $\\text{ZnO}$", "B. $\\text{N}_2\\text{O}$, $\\text{NO}$, and $\\text{CO}$", "C. $\\text{Cl}_2\\text{O}_7$ and $\\text{SO}_3$", "D. $\\text{Na}_2\\text{O}$ and $\\text{BaO}$"], "list1_hi": ["A. $\\text{Al}_2\\text{O}_3$ तथा $\\text{ZnO}$", "B. $\\text{N}_2\\text{O}$, $\\text{NO}$, तथा $\\text{CO}$", "C. $\\text{Cl}_2\\text{O}_7$ तथा $\\text{SO}_3$", "D. $\\text{Na}_2\\text{O}$ तथा $\\text{BaO}$"], "list2_en": ["1. Strongly acidic oxides", "2. Strongly basic oxides", "3. Amphoteric oxides", "4. Neutral oxides"], "list2_hi": ["1. प्रबल अम्लीय ऑक्साइड", "2. प्रबल क्षारीय ऑक्साइड", "3. उभयधर्मी ऑक्साइड", "4. उदासीन ऑक्साइड"], "opts_en": ["A-3, B-4, C-1, D-2", "A-4, B-2, C-3, D-1", "A-3, B-4, C-2, D-1", "A-2, B-4, C-1, D-3"], "opts_hi": ["A-3, B-4, C-1, D-2", "A-4, B-2, C-3, D-1", "A-3, B-4, C-2, D-1", "A-2, B-4, C-1, D-3"], "ans": 0, "exp_en": "A-3, B-4, C-1, D-2.", "exp_hi": "A-3, B-4, C-1, D-2।", "id": 55}, {"subj": "Physics", "type": "oneliner", "topic_en": "Thermodynamics & Specific Heats", "topic_hi": "ऊष्मागतिकी एवं विशिष्ट ऊष्मा", "q_en": "One mole of an ideal monoatomic gas undergoes a thermodynamic process governed by the relation $P V^3 = \\text{constant}$. What is the molar heat capacity ($C$) of the gas during this process?", "q_hi": "एक मोल आदर्श एकपरमाणुक गैस एक ऊष्मागतिक प्रक्रम से गुजरती है जो संबंध $P V^3 = \\text{नियतांक}$ का पालन करता है। इस प्रक्रम के दौरान गैस की मोलर ऊष्मा धारिता ($C$) क्या होगी?", "opts_en": ["$\\frac{5}{2}R$", "$2R$", "$R$", "$\\frac{3}{2}R$"], "opts_hi": ["$\\frac{5}{2}R$", "$2R$", "$R$", "$\\frac{3}{2}R$"], "ans": 2, "exp_en": "For $PV^n = \\text{const}$, $C = C_V + \\frac{R}{1 - n} = \\frac{3}{2}R + \\frac{R}{1 - 3} = R$.", "exp_hi": "$PV^n = \\text{नियतांक}$ के लिए $C = C_V + \\frac{R}{1 - n} = \\frac{3}{2}R - \\frac{1}{2}R = R$।", "id": 56}, {"subj": "Physics", "type": "oneliner", "topic_en": "Heat & Thermal Expansion", "topic_hi": "ऊष्मा एवं तापीय प्रसार", "q_en": "A pendulum clock with a brass wire keeps exact time at $20^\\circ\\text{C}$. If the linear coefficient of thermal expansion of brass is $\\alpha = 2 \\times 10^{-5}\\text{ K}^{-1}$, how many seconds will the clock lose per day (86,400 s) when the room temperature rises to $40^\\circ\\text{C}$?", "q_hi": "पीतल के तार वाला एक लोलक घड़ी $20^\\circ\\text{C}$ पर सही समय देती है। यदि पीतल का रेखीय प्रसार गुणांक $\\alpha = 2 \\times 10^{-5}\\text{ K}^{-1}$ है, तो कमरे का तापमान $40^\\circ\\text{C}$ होने पर घड़ी प्रतिदिन (86,400 सेकंड) कितने सेकंड सुस्त हो जाएगी?", "opts_en": ["$8.64\\text{ s}$", "$17.28\\text{ s}$", "$4.32\\text{ s}$", "$34.56\\text{ s}$"], "opts_hi": ["$8.64\\text{ s}$", "$17.28\\text{ s}$", "$4.32\\text{ s}$", "$34.56\\text{ s}$"], "ans": 1, "exp_en": "Time lost per day $\\Delta t = \\frac{1}{2} \\alpha \\Delta T \\times 86400 = \\frac{1}{2} \\times (2 \\times 10^{-5}) \\times 20 \\times 86400 = 17.28\\text{ s}$.", "exp_hi": "प्रतिदिन समय की हानि $\\Delta t = \\frac{1}{2} \\alpha \\Delta T \\times 86400 = 17.28\\text{ s}$।", "id": 57}, {"subj": "Physics", "type": "stmt4", "topic_en": "Thermodynamics & Kinetic Theory", "topic_hi": "ऊष्मागतिकी एवं अणुगति सिद्धांत", "q_en": "Examine the following four statements on kinetic theory and radiation:\n1. According to Wien's displacement law, the product of the wavelength corresponding to maximum spectral emissive power ($\\lambda_m$) and absolute temperature ($T$) is a universal constant.\n2. The ratio of specific heats $\\gamma = C_P/C_V$ for a rigid triatomic non-linear gas molecule at moderate temperatures is $4/3$.\n3. In a free adiabatic expansion of an ideal gas into a vacuum, the temperature of the gas decreases sharply.\n4. According to Kirchhoff's law of radiation, good absorbers are good emitters at the same temperature and wavelength.\nWhich of the statements given above are CORRECT?", "q_hi": "अणुगति सिद्धांत और विकिरण पर निम्नलिखित चार कथनों का परीक्षण कीजिए:\n1. वीन के विस्थापन नियम के अनुसार, अधिकतम स्पेक्ट्रमी उत्सर्जन क्षमता के संगत तरंगदैर्ध्य ($\\lambda_m$) और परम ताप ($T$) का गुणनफल एक सार्वत्रिक नियतांक होता है।\n2. मध्यम तापमान पर एक दृढ़ त्रिपरमाणुक अरेखीय गैस अणु के लिए विशिष्ट ऊष्माओं का अनुपात $\\gamma = C_P/C_V$ का मान $4/3$ होता है।\n3. निर्वात में किसी आदर्श गैस के मुक्त रुद्धोष्म प्रसार में गैस का तापमान तेजी से घटता है।\n4. किरचॉफ के विकिरण नियम के अनुसार, समान ताप और तरंगदैर्ध्य पर अच्छे अवशोषक ही अच्छे उत्सर्जक होते हैं।\nऊपर दिए गए कथनों में से कौन-से सही (CORRECT) हैं?", "opts_en": ["2 and 3 only", "1 and 4 only", "1, 2, 3 and 4", "1, 2 and 4 only"], "opts_hi": ["केवल 2 और 3", "केवल 1 और 4", "1, 2, 3 और 4", "केवल 1, 2 और 4"], "ans": 3, "exp_en": "1, 2, and 4 are correct. Statement 3 is INCORRECT: in free expansion of an ideal gas into vacuum, $Q=0$ and $W=0 \\implies \\Delta U = 0$, so temperature remains constant.", "exp_hi": "कथन 1, 2 और 4 सही हैं। कथन 3 गलत है क्योंकि निर्वात में आदर्श गैस के मुक्त प्रसार में $Q=0, W=0 \\implies \\Delta U = 0$, जिससे ताप नियत रहता है।", "id": 58}, {"subj": "Physics", "type": "stmt5", "topic_en": "Magnetic Materials & Electromagnetism", "topic_hi": "चुम्बकीय पदार्थ एवं विद्युत-चुम्बकत्व", "q_en": "Consider the following five statements on magnetic properties of matter:\n1. Diamagnetic substances have a small negative magnetic susceptibility ($\\chi < 0$) that is independent of temperature.\n2. According to Curie's law, the magnetic susceptibility of a paramagnetic material is inversely proportional to its absolute temperature.\n3. Above the Curie temperature ($T_C$), a ferromagnetic substance transitions into a diamagnetic state.\n4. The area of the hysteresis ($B$-$H$) loop represents the energy dissipated per unit volume per cycle of magnetization.\n5. Soft iron is preferred for transformer cores because it possesses high permeability, high retentivity, and high coercivity.\nWhich of the statements given above are CORRECT?", "q_hi": "पदार्थ के चुम्बकीय गुणों पर निम्नलिखित पाँच कथनों पर विचार कीजिए:\n1. प्रतिचुम्बकीय पदार्थों की चुम्बकीय प्रवृत्ति ($\\chi < 0$) अल्प ऋणात्मक होती है जो तापमान से स्वतंत्र होती है।\n2. क्यूरी के नियम के अनुसार, किसी अनुचुम्बकीय पदार्थ की चुम्बकीय प्रवृत्ति उसके परम ताप के व्युत्क्रमानुपाती होती है।\n3. क्यूरी ताप ($T_C$) से ऊपर, एक लौहचुम्बकीय पदार्थ प्रतिचुम्बकीय अवस्था में परिवर्तित हो जाता है।\n4. शैथिल्य ($B$-$H$) लूप का क्षेत्रफल प्रति चक्र प्रति एकांक आयतन क्षय हुई ऊर्जा को दर्शाता है।\n5. ट्रांसफार्मर क्रोड के लिए नर्म लोहे को वरीयता दी जाती है क्योंकि इसमें उच्च पारगम्यता, उच्च धारणशीलता (retentivity), और उच्च निग्राहिता (coercivity) होती है।\nऊपर दिए गए कथनों में से कौन-से सही (CORRECT) हैं?", "opts_en": ["1, 2 and 4 only", "1 and 4 only", "2, 3 and 4 only", "1, 2, 4 and 5 only"], "opts_hi": ["केवल 1, 2 और 4", "केवल 1 और 4", "केवल 2, 3 और 4", "केवल 1, 2, 4 और 5"], "ans": 0, "exp_en": "1, 2, and 4 are correct. Statement 3 is INCORRECT (becomes paramagnetic above $T_C$) and Statement 5 is INCORRECT (soft iron has LOW coercivity).", "exp_hi": "कथन 1, 2 और 4 सही हैं। कथन 3 (अनुचुम्बकीय बनता है) और कथन 5 (निम्न निग्राहिता होती है) गलत हैं।", "id": 59}, {"subj": "Physics", "type": "match", "topic_en": "Atomic & Nuclear Physics Constants/Laws", "topic_hi": "परमाणु एवं नाभिकीय भौतिकी नियम", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Moseley's Law for characteristic X-rays", "B. Bragg's Law for X-ray diffraction", "C. Rutherford Scattering Differential Cross-Section", "D. Bohr Quantization Condition"], "list1_hi": ["A. अभिलाक्षणिक X-किरणों के लिए मोजले का नियम", "B. X-किरण विवर्तन के लिए ब्रैग का नियम", "C. रदरफोर्ड प्रकीर्णन अवकल परिक्षेत्र", "D. बोर का क्वांटमीकरण प्रतिबंध"], "list2_en": ["1. $2d\\sin\\theta = n\\lambda$", "2. $L = \\frac{nh}{2\\pi}$", "3. $\\sqrt{\\nu} = a(Z - b)$", "4. $N(\\theta) \\propto \\frac{1}{\\sin^4(\\theta/2)}$"], "list2_hi": ["1. $2d\\sin\\theta = n\\lambda$", "2. $L = \\frac{nh}{2\\pi}$", "3. $\\sqrt{\\nu} = a(Z - b)$", "4. $N(\\theta) \\propto \\frac{1}{\\sin^4(\\theta/2)}$"], "opts_en": ["A-1, B-4, C-2, D-3", "A-4, B-3, C-1, D-2", "A-1, B-2, C-3, D-4", "A-3, B-1, C-4, D-2"], "opts_hi": ["A-1, B-4, C-2, D-3", "A-4, B-3, C-1, D-2", "A-1, B-2, C-3, D-4", "A-3, B-1, C-4, D-2"], "ans": 3, "exp_en": "A-3, B-1, C-4, D-2.", "exp_hi": "A-3, B-1, C-4, D-2।", "id": 60}, {"subj": "Physics", "type": "match", "topic_en": "Interference & Thin Films", "topic_hi": "व्यतिकरण एवं पतली फिल्में", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Newton's Rings: Radius of $n^{\\text{th}}$ dark ring (reflected)", "B. Michelson Interferometer: Fringe shift for slab thickness $t$", "C. Fresnel Biprism: Fringe width $\\beta$", "D. Thin Film Constructive Interference (reflected, normal incidence)"], "list1_hi": ["A. न्यूटन वलय: $n$-वीं अदीप्त वलय की त्रिज्या (परावर्तित)", "B. माइकलसन व्यतिकरणमापी: $t$ मोटाई पट्टिका के लिए फ्रिंज विस्थापन", "C. फ्रेनेल द्विप्रिज्म: फ्रिंज चौड़ाई $\\beta$", "D. पतली फिल्म संपोषी व्यतिकरण (परावर्तित, अभिलंब आपतन)"], "list2_en": ["1. $\\frac{\\lambda D}{2(\\mu - 1)A \\alpha}$", "2. $2\\mu t = (2n - 1)\\frac{\\lambda}{2}$", "3. $r_n = \\sqrt{n\\lambda R}$", "4. $N = \\frac{2(\\mu - 1)t}{\\lambda}$"], "list2_hi": ["1. $\\frac{\\lambda D}{2(\\mu - 1)A \\alpha}$", "2. $2\\mu t = (2n - 1)\\frac{\\lambda}{2}$", "3. $r_n = \\sqrt{n\\lambda R}$", "4. $N = \\frac{2(\\mu - 1)t}{\\lambda}$"], "opts_en": ["A-1, B-2, C-3, D-4", "A-4, B-3, C-1, D-2", "A-3, B-4, C-1, D-2", "A-2, B-4, C-1, D-3"], "opts_hi": ["A-1, B-2, C-3, D-4", "A-4, B-3, C-1, D-2", "A-3, B-4, C-1, D-2", "A-2, B-4, C-1, D-3"], "ans": 2, "exp_en": "A-3, B-4, C-1, D-2.", "exp_hi": "A-3, B-4, C-1, D-2।", "id": 61}, {"subj": "Physics", "type": "match", "topic_en": "Electrostatics & Capacitors", "topic_hi": "स्थिरवैद्युतिकी एवं संधारित्र", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Electric field just outside a charged conductor", "B. Capacitance of an isolated spherical conductor of radius $R$", "C. Electric field inside a uniformly charged non-conducting sphere ($r < R$)", "D. Electrostatic pressure on surface of a charged conductor"], "list1_hi": ["A. आवेशित चालक के ठीक बाहर विद्युत क्षेत्र", "B. $R$ त्रिज्या के विलगित गोलीय चालक की धारिता", "C. एकसमान आवेशित अचालक गोले के भीतर विद्युत क्षेत्र ($r < R$)", "D. आवेशित चालक की सतह पर स्थिरवैद्युत दाब"], "list2_en": ["1. $4\\pi\\varepsilon_0 R$", "2. $\\frac{\\sigma^2}{2\\varepsilon_0}$", "3. $\\frac{\\sigma}{\\varepsilon_0}$", "4. $\\frac{\\rho r}{3\\varepsilon_0}$"], "list2_hi": ["1. $4\\pi\\varepsilon_0 R$", "2. $\\frac{\\sigma^2}{2\\varepsilon_0}$", "3. $\\frac{\\sigma}{\\varepsilon_0}$", "4. $\\frac{\\rho r}{3\\varepsilon_0}$"], "opts_en": ["A-1, B-4, C-2, D-3", "A-4, B-1, C-2, D-3", "A-3, B-1, C-4, D-2", "A-2, B-4, C-1, D-3"], "opts_hi": ["A-1, B-4, C-2, D-3", "A-4, B-1, C-2, D-3", "A-3, B-1, C-4, D-2", "A-2, B-4, C-1, D-3"], "ans": 2, "exp_en": "A-3, B-1, C-4, D-2.", "exp_hi": "A-3, B-1, C-4, D-2।", "id": 62}, {"subj": "Physics", "type": "stmt4", "topic_en": "Optics: Polarization & Diffraction", "topic_hi": "प्रकाशिकी: ध्रुवण एवं विवर्तन", "q_en": "Evaluate the following statements regarding wave optics:\n1. When unpolarized light is incident on a transparent dielectric medium at Brewster's angle $i_p$, the reflected and refracted rays are mutually perpendicular.\n2. In a Nicol prism, the extraordinary ray suffers total internal reflection at the Canada balsam layer while the ordinary ray is transmitted.\n3. In Fraunhofer single-slit diffraction, the width of the central maximum is twice the width of any secondary maximum.\n4. Longitudinal waves such as sound waves in air cannot exhibit polarization.\nHow many of the above statements are CORRECT?", "q_hi": "तरंग प्रकाशिकी के संदर्भ में निम्नलिखित कथनों का मूल्यांकन कीजिए:\n1. जब अध्रुवित प्रकाश किसी पारदर्शी परावैद्युत माध्यम पर ब्रूस्टर कोण $i_p$ पर आपतित होता है, तो परावर्तित और अपवर्तित किरणें परस्पर लंबवत होती हैं।\n2. निकोल प्रिज्म में, असाधारण किरण (extraordinary ray) कनाडा बाल्सम परत पर पूर्ण आंतरिक परावर्तित हो जाती है जबकि साधारण किरण (ordinary ray) पारगमित हो जाती है।\n3. फ्रॉनहोफर एकल-स्लिट विवर्तन में, केंद्रीय उच्चिष्ठ की चौड़ाई किसी भी द्वितीयक उच्चिष्ठ की चौड़ाई की दोगुनी होती है।\n4. वायु में ध्वनि तरंगों जैसी अनुदैर्ध्य तरंगें ध्रुवण प्रदर्शित नहीं कर सकतीं।\nउपर्युक्त कथनों में से कितने सही (CORRECT) हैं?", "opts_en": ["Only one", "All four", "Only three", "Only two"], "opts_hi": ["केवल एक", "सभी चार", "केवल तीन", "केवल दो"], "ans": 2, "exp_en": "1, 3, and 4 are correct. Statement 2 is INCORRECT: in a Nicol prism, the ORDINARY ray undergoes total internal reflection while the EXTRAORDINARY ray is transmitted. Thus ONLY THREE are correct.", "exp_hi": "कथन 1, 3 और 4 सही हैं। कथन 2 गलत है क्योंकि निकोल प्रिज्म में साधारण किरण का पूर्ण आंतरिक परावर्तन होता है और असाधारण किरण बाहर निकलती है।", "id": 63}, {"subj": "Chemistry", "type": "match", "topic_en": "Alkyl Halides & Aryl Halides Reactions", "topic_hi": "एल्किल एवं एरिल हैलाइडों की अभिक्रियाएँ", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Wurtz-Fittig reaction", "B. Sandmeyer reaction", "C. Reimer-Tiemann reaction", "D. Carbylamine (Isocyanide) test"], "list1_hi": ["A. वुर्ट्ज़-फिटिग अभिक्रिया", "B. सैंडमायर अभिक्रिया", "C. राइमर-टीमान अभिक्रिया", "D. कार्बिलएमीन (आइसोसायनाइड) परीक्षण"], "list2_en": ["1. $\\text{ArN}_2^+\\text{Cl}^- + \\text{CuCl}/\\text{HCl} \\to \\text{ArCl}$", "2. $\\text{RNH}_2 + \\text{CHCl}_3 + 3\\text{KOH} \\to \\text{RNC}$", "3. $\\text{ArX} + \\text{RX} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{Ar-R}$", "4. $\\text{C}_6\\text{H}_5\\text{OH} + \\text{CHCl}_3 + \\text{NaOH} \\to \\text{Salicylaldehyde}$"], "list2_hi": ["1. $\\text{ArN}_2^+\\text{Cl}^- + \\text{CuCl}/\\text{HCl} \\to \\text{ArCl}$", "2. $\\text{RNH}_2 + \\text{CHCl}_3 + 3\\text{KOH} \\to \\text{RNC}$", "3. $\\text{ArX} + \\text{RX} + 2\\text{Na} \\xrightarrow{\\text{शुष्क ईथर}} \\text{Ar-R}$", "4. $\\text{C}_6\\text{H}_5\\text{OH} + \\text{CHCl}_3 + \\text{NaOH} \\to \\text{सैलिसिलैल्डिहाइड}$"], "opts_en": ["A-2, B-1, C-4, D-3", "A-4, B-2, C-3, D-1", "A-3, B-4, C-2, D-1", "A-3, B-1, C-4, D-2"], "opts_hi": ["A-2, B-1, C-4, D-3", "A-4, B-2, C-3, D-1", "A-3, B-4, C-2, D-1", "A-3, B-1, C-4, D-2"], "ans": 3, "exp_en": "A-3, B-1, C-4, D-2.", "exp_hi": "A-3, B-1, C-4, D-2।", "id": 64}, {"subj": "Physics", "type": "oneliner", "topic_en": "Electromagnetic Induction & AC", "topic_hi": "विद्युत-चुम्बकीय प्रेरण एवं प्रत्यावर्ती धारा", "q_en": "In a series $LCR$ circuit connected to an AC source of variable frequency, the quality factor ($Q$-factor) is $50$ and the resonant angular frequency is $\\omega_0 = 10^4\\text{ rad/s}$. What is the bandwidth ($\\Delta\\omega$) between the half-power frequencies?", "q_hi": "परिवर्ती आवृत्ति के प्रत्यावर्ती धारा स्रोत से जुड़े एक श्रेणी $LCR$ परिपथ में, विशेषता गुणांक ($Q$-गुणांक) $50$ है तथा अनुनादी कोणीय आवृत्ति $\\omega_0 = 10^4\\text{ rad/s}$ है। अर्ध-शक्ति आवृत्तियों के बीच बैंड-चौड़ाई ($\\Delta\\omega$) क्या होगी?", "opts_en": ["$50\\text{ rad/s}$", "$200\\text{ rad/s}$", "$100\\text{ rad/s}$", "$500\\text{ rad/s}$"], "opts_hi": ["$50\\text{ rad/s}$", "$200\\text{ rad/s}$", "$100\\text{ rad/s}$", "$500\\text{ rad/s}$"], "ans": 1, "exp_en": "$Q = \\frac{\\omega_0}{\\Delta\\omega} \\implies \\Delta\\omega = \\frac{10^4}{50} = 200\\text{ rad/s}$.", "exp_hi": "$\\Delta\\omega = \\frac{\\omega_0}{Q} = \\frac{10^4}{50} = 200\\text{ rad/s}$।", "id": 65}, {"subj": "Chemistry", "type": "match", "topic_en": "Radioactivity & Medical/Dating Applications", "topic_hi": "रेडियोसक्रियता एवं अनुप्रयोग", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Cobalt-60 ($^{60}\\text{Co}$)", "B. Iodine-131 ($^{131}\\text{I}$)", "C. Carbon-14 ($^{14}\\text{C}$)", "D. Uranium-238 ($^{238}\\text{U}$)"], "list1_hi": ["A. कोबाल्ट-60 ($^{60}\\text{Co}$)", "B. आयोडीन-131 ($^{131}\\text{I}$)", "C. कार्बन-14 ($^{14}\\text{C}$)", "D. यूरेनियम-238 ($^{238}\\text{U}$)"], "list2_en": ["1. Radiocarbon dating of archaeological wood/fossils", "2. Geological dating of ancient rocks/Earth", "3. Treatment of thyroid disorders/cancer", "4. Gamma-ray radiotherapy of malignant tumors"], "list2_hi": ["1. पुरातात्विक लकड़ी/जीवाश्मों का रेडियोकार्बन काल-निर्धारण", "2. प्राचीन चट्टानों/पृथ्वी का भूवैज्ञानिक काल-निर्धारण", "3. थायरॉइड विकारों/कैंसर का उपचार", "4. घातक ट्यूमर की गामा-किरण रेडियोथेरेपी"], "opts_en": ["A-1, B-3, C-2, D-4", "A-4, B-3, C-1, D-2", "A-4, B-1, C-3, D-2", "A-4, B-3, C-2, D-1"], "opts_hi": ["A-1, B-3, C-2, D-4", "A-4, B-3, C-1, D-2", "A-4, B-1, C-3, D-2", "A-4, B-3, C-2, D-1"], "ans": 1, "exp_en": "A-4, B-3, C-1, D-2.", "exp_hi": "A-4, B-3, C-1, D-2।", "id": 66}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Periodic Classification & Properties", "topic_hi": "तत्वों का आवर्ती वर्गीकरण एवं गुण", "q_en": "Which of the following orders correctly represents the increasing negative electron gain enthalpy (electron affinity) of the halogens?", "q_hi": "निम्नलिखित में से कौन-सा क्रम हैलोजनों की बढ़ती ऋणात्मक इलेक्ट्रॉन लब्धि एन्थैल्पी (इलेक्ट्रॉन बंधुता) को सही ढंग से दर्शाता है?", "opts_en": ["$\\text{F} < \\text{Cl} < \\text{Br} < \\text{I}$", "$\\text{I} < \\text{Br} < \\text{F} < \\text{Cl}$", "$\\text{Br} < \\text{I} < \\text{F} < \\text{Cl}$", "$\\text{I} < \\text{Br} < \\text{Cl} < \\text{F}$"], "opts_hi": ["$\\text{F} < \\text{Cl} < \\text{Br} < \\text{I}$", "$\\text{I} < \\text{Br} < \\text{F} < \\text{Cl}$", "$\\text{Br} < \\text{I} < \\text{F} < \\text{Cl}$", "$\\text{I} < \\text{Br} < \\text{Cl} < \\text{F}$"], "ans": 1, "exp_en": "Due to small size of $2p$ orbital in F, Cl has the highest negative electron gain enthalpy: $\\text{I} < \\text{Br} < \\text{F} < \\text{Cl}$.", "exp_hi": "$\\text{I} < \\text{Br} < \\text{F} < \\text{Cl}$।", "id": 67}, {"subj": "Chemistry", "type": "stmt5", "topic_en": "Periodic Trends & Diagonal Relationship", "topic_hi": "आवर्ती प्रवृत्तियाँ एवं विकर्ण संबंध", "q_en": "Analyze the following five statements regarding the Modern Periodic Table:\n1. Lithium and Magnesium exhibit a diagonal relationship primarily because they have nearly identical electronegativities and polarizing powers (charge/radius$^2$ ratio).\n2. Across Period 2 from Li to Ne, the first ionization enthalpy increases monotonically without any exceptions.\n3. Among isoelectronic species $\\text{N}^{3-}, \\text{O}^{2-}, \\text{F}^-, \\text{Na}^+, \\text{Mg}^{2+}$, the ionic radius is largest for $\\text{N}^{3-}$ and smallest for $\\text{Mg}^{2+}$.\n4. Most lanthanide elements exhibit a common stable oxidation state of $+3$, and lanthanide contraction causes the $4d$ and $5d$ transition series to have nearly identical atomic radii.\n5. Metallic character increases down a group and decreases from left to right across a period.\nHow many of the above statements are INCORRECT?", "q_hi": "आधुनिक आवर्त सारणी के संदर्भ में निम्नलिखित पाँच कथनों का विश्लेषण कीजिए:\n1. लीथियम और मैग्नीशियम मुख्य रूप से लगभग समान विद्युत-ऋणात्मकता और ध्रुवण क्षमता (आवेश/त्रिज्या$^2$ अनुपात) के कारण विकर्ण संबंध प्रदर्शित करते हैं।\n2. आवर्त 2 में Li से Ne तक जाने पर प्रथम आयनन एन्थैल्पी बिना किसी अपवाद के एकदिष्ट (monotonically) रूप से बढ़ती है।\n3. समइलेक्ट्रॉनिक स्पीशीज $\\text{N}^{3-}, \\text{O}^{2-}, \\text{F}^-, \\text{Na}^+, \\text{Mg}^{2+}$ में, आयनिक त्रिज्या $\\text{N}^{3-}$ के लिए सर्वाधिक तथा $\\text{Mg}^{2+}$ के लिए न्यूनतम होती है।\n4. अधिकांश लैंथेनाइड तत्व $+3$ की सामान्य स्थायी ऑक्सीकरण अवस्था प्रदर्शित करते हैं, और लैंथेनाइड संकुचन के कारण $4d$ तथा $5d$ संक्रमण श्रेणियों की परमाणु त्रिज्याएँ लगभग समान हो जाती हैं।\n5. वर्ग में नीचे जाने पर धात्विक लक्षण बढ़ता है और आवर्त में बाएँ से दाएँ जाने पर घटता है।\nउपर्युक्त कथनों में से कितने गलत (INCORRECT) हैं?", "opts_en": ["Only three", "Only one", "Only two", "None"], "opts_hi": ["केवल तीन", "केवल एक", "केवल दो", "कोई नहीं"], "ans": 1, "exp_en": "Statement 2 is INCORRECT ($\\text{Be} > \\text{B}$ and $\\text{N} > \\text{O}$ anomalies). Only one statement is incorrect.", "exp_hi": "कथन 2 गलत है ($\\text{Be} > \\text{B}$ तथा $\\text{N} > \\text{O}$ अपवाद)।", "id": 68}, {"subj": "Physics", "type": "oneliner", "topic_en": "Photoelectric & Compton Effect", "topic_hi": "प्रकाश वैद्युत एवं कॉम्पटन प्रभाव", "q_en": "In a Compton scattering experiment, an incident X-ray photon of wavelength $0.0242\\text{ \\AA}$ is scattered at an angle of $120^\\circ$. Taking Compton wavelength $\\lambda_c = \\frac{h}{m_e c} = 0.0242\\text{ \\AA}$, what is the fractional energy loss of the incident photon?", "q_hi": "एक कॉम्पटन प्रकीर्णन प्रयोग में, $0.0242\\text{ \\AA}$ तरंगदैर्ध्य का एक आपतित X-किरण फोटॉन $120^\\circ$ के कोण पर प्रकीर्णित होता है। कॉम्पटन तरंगदैर्ध्य $\\lambda_c = \\frac{h}{m_e c} = 0.0242\\text{ \\AA}$ लेते हुए, आपतित फोटॉन की भिन्नात्मक ऊर्जा हानि क्या होगी?", "opts_en": ["$2/5$", "$1/2$", "$3/5$", "$2/3$"], "opts_hi": ["$2/5$", "$1/2$", "$3/5$", "$2/3$"], "ans": 2, "exp_en": "$\\Delta\\lambda = \\lambda_c(1 - \\cos 120^\\circ) = 1.5\\lambda_c = 1.5\\lambda \\implies \\lambda' = 2.5\\lambda$. Fractional energy loss $= 1 - \\frac{\\lambda}{\\lambda'} = 1 - \\frac{1}{2.5} = \\frac{3}{5}$.", "exp_hi": "$\\Delta\\lambda = 1.5\\lambda \\implies \\lambda' = 2.5\\lambda$। भिन्नात्मक ऊर्जा हानि $= 1 - \\frac{1}{2.5} = \\frac{3}{5}$।", "id": 69}, {"subj": "Physics", "type": "oneliner", "topic_en": "Rotational Dynamics", "topic_hi": "घूर्णन गतिकी", "q_en": "A uniform solid cylinder and a uniform thin-walled hollow cylinder of identical mass $M$ and radius $R$ are released simultaneously from rest at the top of a rough inclined plane of height $H$, rolling without slipping. What is the ratio of the time taken by the solid cylinder to that taken by the hollow cylinder to reach the bottom?", "q_hi": "समान द्रव्यमान $M$ और त्रिज्या $R$ वाले एक एकसमान ठोस बेलन तथा एक एकसमान पतली दीवार वाले खोखले बेलन को $H$ ऊँचाई के एक खुरदुरे नत समतल के शीर्ष से एक साथ विरामावस्था से छोड़ा जाता है, जहाँ वे बिना फिसले लुढ़कते हैं। तली तक पहुँचने में ठोस बेलन तथा खोखले बेलन द्वारा लिए गए समय का अनुपात क्या है?", "opts_en": ["$\\sqrt{2} : \\sqrt{3}$", "$\\sqrt{3} : 2$", "$2 : 3$", "$3 : 4$"], "opts_hi": ["$\\sqrt{2} : \\sqrt{3}$", "$\\sqrt{3} : 2$", "$2 : 3$", "$3 : 4$"], "ans": 1, "exp_en": "Rolling time $t \\propto \\sqrt{1 + I/(MR^2)}$. Solid cylinder: $I/(MR^2) = 1/2$; hollow cylinder: $1$. Thus $\\frac{t_1}{t_2} = \\sqrt{\\frac{3/2}{2}} = \\frac{\\sqrt{3}}{2}$.", "exp_hi": "लुढ़कने का समय $t \\propto \\sqrt{1 + I/(MR^2)}$। ठोस बेलन के लिए $1/2$ और खोखले बेलन के लिए $1$, अतः $\\frac{t_1}{t_2} = \\sqrt{\\frac{3/2}{2}} = \\frac{\\sqrt{3}}{2}$।", "id": 70}, {"subj": "Physics", "type": "oneliner", "topic_en": "Semiconductors & P-N Junction", "topic_hi": "अर्धचालक एवं पी-एन संधि", "q_en": "In a common-emitter (CE) n-p-n transistor amplifier, the base current changes by $25\\,\\mu\\text{A}$ causing a collector current change of $1.5\\text{ mA}$. If the input dynamic resistance is $1.2\\text{ k}\\Omega$ and the collector load resistance is $4.8\\text{ k}\\Omega$, what is the voltage gain ($A_v$) of the amplifier?", "q_hi": "एक उभयनिष्ठ-उत्सर्जक (CE) n-p-n ट्रांजिस्टर प्रवर्धक में, आधार धारा में $25\\,\\mu\\text{A}$ का परिवर्तन संग्राहक धारा में $1.5\\text{ mA}$ का परिवर्तन उत्पन्न करता है। यदि निवेशी गतिक प्रतिरोध $1.2\\text{ k}\\Omega$ तथा संग्राहक लोड प्रतिरोध $4.8\\text{ k}\\Omega$ है, तो प्रवर्धक का वोल्टता लाभ ($A_v$) कितना होगा?", "opts_en": ["$60$", "$120$", "$240$", "$300$"], "opts_hi": ["$60$", "$120$", "$240$", "$300$"], "ans": 2, "exp_en": "$\\beta_{ac} = \\frac{1.5 \\times 10^{-3}}{25 \\times 10^{-6}} = 60$. $A_v = \\beta_{ac} \\frac{R_L}{R_{\\text{in}}} = 60 \\times \\frac{4.8}{1.2} = 240$.", "exp_hi": "$\\beta_{ac} = 60$ तथा $A_v = 60 \\times \\frac{4.8}{1.2} = 240$।", "id": 71}, {"subj": "Physics", "type": "oneliner", "topic_en": "Radiation & Stefan's Law", "topic_hi": "विकिरण एवं स्टीफन का नियम", "q_en": "A spherical blackbody of radius $12\\text{ cm}$ radiates $450\\text{ W}$ power at $500\\text{ K}$. If the radius were halved and the temperature doubled, what would be the radiated power?", "q_hi": "$12\\text{ cm}$ त्रिज्या की एक गोलाकार कृष्णिका $500\\text{ K}$ पर $450\\text{ W}$ शक्ति विकिरित करती है। यदि त्रिज्या को आधा कर दिया जाए तथा तापमान को दोगुना कर दिया जाए, तो विकिरित शक्ति कितनी होगी?", "opts_en": ["$1800\\text{ W}$", "$900\\text{ W}$", "$450\\text{ W}$", "$3600\\text{ W}$"], "opts_hi": ["$1800\\text{ W}$", "$900\\text{ W}$", "$450\\text{ W}$", "$3600\\text{ W}$"], "ans": 0, "exp_en": "By Stefan-Boltzmann law, $P \\propto r^2 T^4$. When $r' = r/2$ and $T' = 2T$, $\\frac{P'}{P} = (1/2)^2 \\times 2^4 = 4 \\implies P' = 4 \\times 450 = 1800\\text{ W}$.", "exp_hi": "स्टीफन-बोल्ट्ज़मैन नियम से $P \\propto r^2 T^4$। $r' = r/2$ और $T' = 2T$ रखने पर $P' = 4 \\times 450 = 1800\\text{ W}$।", "id": 72}, {"subj": "Chemistry", "type": "stmt5", "topic_en": "Ketones & Carboxylic Acids", "topic_hi": "कीटोन एवं कार्बोक्सिलिक अम्ल", "q_en": "Evaluate the following five statements regarding ketones and carboxylic acids:\n1. Aldol condensation requires at least one $\\alpha$-hydrogen atom in the carbonyl compound and yields a $\\beta$-hydroxy aldehyde or $\\beta$-hydroxy ketone.\n2. Clemmensen reduction uses amalgamated zinc ($\\text{Zn-Hg}$) and concentrated $\\text{HCl}$ to reduce carbonyl groups ($>\\text{C=O}$) to methylene groups ($-\\text{CH}_2-$).\n3. Carboxylic acids exist as cyclic hydrogen-bonded dimers in the vapor phase and in aprotic solvents like benzene.\n4. Hell-Volhard-Zelinsky (HVZ) reaction selectively halogenates carboxylic acids containing $\\alpha$-hydrogens at the $\\beta$-position in the presence of red phosphorus.\n5. Formic acid ($\\text{HCOOH}$) reduces Tollens' reagent and Fehling's solution unlike other aliphatic carboxylic acids.\nWhich of the above statements are CORRECT?", "q_hi": "कीटोन और कार्बोक्सिलिक अम्लों के संदर्भ में निम्नलिखित पाँच कथनों का मूल्यांकन कीजिए:\n1. ऐल्डोल संघनन के लिए कार्बोनिल यौगिक में कम से कम एक $\\alpha$-हाइड्रोजन परमाणु आवश्यक है और यह $\\beta$-हाइड्रॉक्सी ऐल्डिहाइड या $\\beta$-हाइड्रॉक्सी कीटोन देता है।\n2. क्लीमेंसन अपचयन कार्बोनिल समूहों ($>\\text{C=O}$) को मेथिलीन समूहों ($-\\text{CH}_2-$) में अपचयित करने के लिए अमलगमित जिंक ($\\text{Zn-Hg}$) और सांद्र $\\text{HCl}$ का उपयोग करता है।\n3. वाष्प प्रावस्था और बेंजीन जैसे अप्रोटिक विलायकों में कार्बोक्सिलिक अम्ल चक्रीय हाइड्रोजन-आबंधित द्विलक (dimers) के रूप में विद्यमान रहते हैं।\n4. हेल-वोलार्ड-जेलिंस्की (HVZ) अभिक्रिया लाल फॉस्फोरस की उपस्थिति में $\\alpha$-हाइड्रोजन युक्त कार्बोक्सिलिक अम्लों का वर्णात्मक रूप से $\\beta$-स्थिति पर हैलोजनीकरण करती है।\n5. अन्य एलिफैटिक कार्बोक्सिलिक अम्लों के विपरीत फॉर्मिक अम्ल ($\\text{HCOOH}$) टॉलेन अभिकर्मक और फेहलिंग विलयन को अपचयित करता है।\nउपर्युक्त में से कौन-से कथन सही (CORRECT) हैं?", "opts_en": ["1, 2, 4 and 5 only", "1, 2, 3 and 5 only", "1, 3 and 5 only", "2, 3 and 4 only"], "opts_hi": ["केवल 1, 2, 4 और 5", "केवल 1, 2, 3 और 5", "केवल 1, 3 और 5", "केवल 2, 3 और 4"], "ans": 1, "exp_en": "Statement 4 is INCORRECT: HVZ halogenates at the $\\alpha$-position.", "exp_hi": "कथन 4 गलत है क्योंकि HVZ अभिक्रिया $\\alpha$-स्थिति पर हैलोजनीकरण करती है।", "id": 73}, {"subj": "Physics", "type": "oneliner", "topic_en": "Elasticity & Fluid Mechanics", "topic_hi": "प्रत्यास्थता एवं तरल यांत्रिकी", "q_en": "A capillary tube of radius $r$ is dipped vertically in water (surface tension $T$, density $\\rho$, contact angle $0^\\circ$) and water rises to a height $h$. If the tube is now pushed down so that the height of the tube above the water surface is $h/2$, what will be the radius of curvature of the water meniscus at the top of the tube?", "q_hi": "$r$ त्रिज्या की एक केशनली को जल (पृष्ठ तनाव $T$, घनत्व $\\rho$, स्पर्श कोण $0^\\circ$) में ऊर्ध्वाधर डुबोने पर जल $h$ ऊँचाई तक चढ़ता है। यदि नली को नीचे की ओर इस प्रकार दबाया जाए कि जल की सतह के ऊपर नली की ऊँचाई केवल $h/2$ रह जाए, तो नली के शीर्ष पर जल के नवचंद्रक (meniscus) की वक्रता त्रिज्या क्या होगी?", "opts_en": ["$4r$", "$r/2$", "$r$", "$2r$"], "opts_hi": ["$4r$", "$r/2$", "$r$", "$2r$"], "ans": 3, "exp_en": "In capillary rise of insufficient length, $h \\cdot R = \\text{constant} = \\frac{2T}{\\rho g}$. Initially $R_1 = r$, so $h r = (h/2) R_2 \\implies R_2 = 2r$.", "exp_hi": "अपर्याप्त लंबाई की केशनली में $h \\cdot R = \\text{नियतांक}$। प्रारंभ में $R_1 = r$, अतः $h r = (h/2) R_2 \\implies R_2 = 2r$।", "id": 74}, {"subj": "Physics", "type": "oneliner", "topic_en": "Modern Physics: Atomic Spectra & X-rays", "topic_hi": "आधुनिक भौतिकी: परमाणु स्पेक्ट्रम एवं X-किरणें", "q_en": "According to Bohr's model, if the wavelength of the first line of the Lyman series in a hydrogen atom is $\\lambda_1$, what is the wavelength of the first line of the Balmer series in $\\text{He}^+$ ion?", "q_hi": "बोर मॉडल के अनुसार, यदि हाइड्रोजन परमाणु में लाइमन श्रेणी की प्रथम रेखा की तरंगदैर्ध्य $\\lambda_1$ है, तो $\\text{He}^+$ आयन में बामर श्रेणी की प्रथम रेखा की तरंगदैर्ध्य क्या होगी?", "opts_en": ["$\\frac{5}{27}\\lambda_1$", "$\\frac{27}{5}\\lambda_1$", "$\\frac{9}{5}\\lambda_1$", "$\\frac{27}{20}\\lambda_1$"], "opts_hi": ["$\\frac{5}{27}\\lambda_1$", "$\\frac{27}{5}\\lambda_1$", "$\\frac{9}{5}\\lambda_1$", "$\\frac{27}{20}\\lambda_1$"], "ans": 3, "exp_en": "H Lyman 1st line: $1/\\lambda_1 = 3R/4$. $\\text{He}^+$ Balmer 1st line ($3\\to 2, Z=2$): $1/\\lambda_2 = 4R(5/36) = 5R/9 \\implies \\lambda_2/\\lambda_1 = 27/20$.", "exp_hi": "H लाइमन प्रथम रेखा: $1/\\lambda_1 = 3R/4$; $\\text{He}^+$ बामर प्रथम रेखा: $1/\\lambda_2 = 5R/9 \\implies \\lambda_2 = \\frac{27}{20}\\lambda_1$।", "id": 75}, {"subj": "Physics", "type": "oneliner", "topic_en": "Magnetism & Magnetic Effects of Current", "topic_hi": "चुम्बकत्व एवं धारा का चुम्बकीय प्रभाव", "q_en": "A proton, a deuteron, and an $\\alpha$-particle are accelerated through the same potential difference and then enter a region of uniform transverse magnetic field. What is the ratio of the radii of their circular trajectories ($r_p : r_d : r_\\alpha$)?", "q_hi": "एक प्रोटॉन, एक ड्यूट्रॉन, तथा एक $\\alpha$-कण को समान विभवांतर से त्वरित करके एक एकसमान अनुप्रस्थ चुम्बकीय क्षेत्र में प्रवेश कराया जाता है। उनके वृत्ताकार पथों की त्रिज्याओं का अनुपात ($r_p : r_d : r_\\alpha$) क्या होगा?", "opts_en": ["$\\sqrt{2} : 2 : 1$", "$1 : 2 : 1$", "$1 : \\sqrt{2} : \\sqrt{2}$", "$1 : \\sqrt{2} : 1$"], "opts_hi": ["$\\sqrt{2} : 2 : 1$", "$1 : 2 : 1$", "$1 : \\sqrt{2} : \\sqrt{2}$", "$1 : \\sqrt{2} : 1$"], "ans": 2, "exp_en": "$r = \\frac{1}{B}\\sqrt{\\frac{2mV}{q}} \\propto \\sqrt{\\frac{m}{q}} \\implies \\sqrt{1/1} : \\sqrt{2/1} : \\sqrt{4/2} = 1 : \\sqrt{2} : \\sqrt{2}$.", "exp_hi": "$r \\propto \\sqrt{\\frac{m}{q}} \\implies \\sqrt{1/1} : \\sqrt{2/1} : \\sqrt{4/2} = 1 : \\sqrt{2} : \\sqrt{2}$।", "id": 76}, {"subj": "Physics", "type": "stmt5", "topic_en": "Heat Transfer, Calorimetry & Hygrometry", "topic_hi": "ऊष्मा संचरण, कैलोरीमिति एवं आर्द्रतामिति", "q_en": "Evaluate the following five statements on thermal physics:\n1. Newton's law of cooling is strictly valid only when the temperature difference between the body and its surroundings is small and heat loss is dominated by convection.\n2. At the dew point, the relative humidity of air becomes $100\\%$ and the actual vapor pressure equals the saturated vapor pressure at that temperature.\n3. Anisotropic crystals exhibit identical coefficients of linear thermal expansion along all three crystallographic axes.\n4. When two slabs of equal thickness and thermal conductivities $K_1$ and $K_2$ are connected in series, their equivalent thermal conductivity is the harmonic mean $\\frac{2K_1K_2}{K_1 + K_2}$.\n5. The water equivalent of a calorimeter of mass $m$ and specific heat $s$ is numerically equal to $m \\cdot s$ in CGS units.\nWhich of the above statements are INCORRECT?", "q_hi": "ऊष्मीय भौतिकी पर निम्नलिखित पाँच कथनों का मूल्यांकन कीजिए:\n1. न्यूटन का शीतलन नियम केवल तभी कठोरता से मान्य होता है जब वस्तु और परिवेश के बीच तापांतर कम हो और ऊष्मा हानि संवहन द्वारा प्रधान हो।\n2. ओसांक (dew point) पर, वायु की सापेक्ष आर्द्रता $100\\%$ हो जाती है और वास्तविक वाष्प दाब उस ताप पर संतृप्त वाष्प दाब के बराबर हो जाता है।\n3. विषमदैशिक (anisotropic) क्रिस्टल तीनों क्रिस्टलोग्राफिक अक्षों के अनुदिश समान रेखीय तापीय प्रसार गुणांक प्रदर्शित करते हैं।\n4. जब समान मोटाई तथा $K_1$ और $K_2$ ऊष्मीय चालकता वाली दो पट्टिकाओं को श्रेणीक्रम में जोड़ा जाता है, तो उनकी तुल्य ऊष्मीय चालकता हरात्मक माध्य $\\frac{2K_1K_2}{K_1 + K_2}$ होती है।\n5. $m$ द्रव्यमान और $s$ विशिष्ट ऊष्मा वाले कैलोरीमीटर का जल तुल्यांक CGS मात्रकों में संख्यात्मक रूप से $m \\cdot s$ के बराबर होता है।\nउपर्युक्त में से कौन-से कथन गलत (INCORRECT) हैं?", "opts_en": ["2 and 4 only", "1 and 3 only", "3 only", "3 and 5 only"], "opts_hi": ["केवल 2 और 4", "केवल 1 और 3", "केवल 3", "केवल 3 और 5"], "ans": 2, "exp_en": "Statement 3 is INCORRECT: anisotropic crystals have different linear expansion coefficients along different axes ($\\gamma = \\alpha_x + \\alpha_y + \\alpha_z$).", "exp_hi": "कथन 3 गलत है क्योंकि विषमदैशिक क्रिस्टलों में तीनों अक्षों के अनुदिश रेखीय प्रसार गुणांक भिन्न होते हैं।", "id": 77}, {"subj": "Chemistry", "type": "match", "topic_en": "Ketones & Carboxylic Acid Named Reactions", "topic_hi": "कीटोन एवं कार्बोक्सिलिक अम्ल की नाम अभिक्रियाएँ", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Rosenmund reduction", "B. Stephen reaction", "C. Perkin condensation", "D. Hoffmann bromamide degradation"], "list1_hi": ["A. रोज़ेनमुंड अपचयन", "B. स्टीफन अभिक्रिया", "C. पर्किन संघनन", "D. हॉफमान ब्रोमामाइड निम्नीकरण"], "list2_en": ["1. $\\text{R-CN} + \\text{SnCl}_2/\\text{HCl} \\xrightarrow{\\text{H}_3\\text{O}^+} \\text{R-CHO}$", "2. $\\text{R-CONH}_2 + \\text{Br}_2 + 4\\text{NaOH} \\to \\text{R-NH}_2$", "3. $\\text{R-COCl} + \\text{H}_2 \\xrightarrow{\\text{Pd}/\\text{BaSO}_4} \\text{R-CHO}$", "4. $\\text{C}_6\\text{H}_5\\text{CHO} + (\\text{CH}_3\\text{CO})_2\\text{O} \\xrightarrow{\\text{CH}_3\\text{COONa}} \\text{Cinnamic acid}$"], "list2_hi": ["1. $\\text{R-CN} + \\text{SnCl}_2/\\text{HCl} \\xrightarrow{\\text{H}_3\\text{O}^+} \\text{R-CHO}$", "2. $\\text{R-CONH}_2 + \\text{Br}_2 + 4\\text{NaOH} \\to \\text{R-NH}_2$", "3. $\\text{R-COCl} + \\text{H}_2 \\xrightarrow{\\text{Pd}/\\text{BaSO}_4} \\text{R-CHO}$", "4. $\\text{C}_6\\text{H}_5\\text{CHO} + (\\text{CH}_3\\text{CO})_2\\text{O} \\xrightarrow{\\text{CH}_3\\text{COONa}} \\text{सिनेमिक अम्ल}$"], "opts_en": ["A-3, B-1, C-4, D-2", "A-2, B-3, C-1, D-4", "A-2, B-1, C-4, D-3", "A-2, B-1, C-3, D-4"], "opts_hi": ["A-3, B-1, C-4, D-2", "A-2, B-3, C-1, D-4", "A-2, B-1, C-4, D-3", "A-2, B-1, C-3, D-4"], "ans": 0, "exp_en": "A-3, B-1, C-4, D-2.", "exp_hi": "A-3, B-1, C-4, D-2।", "id": 78}, {"subj": "Physics", "type": "oneliner", "topic_en": "Simple Harmonic Motion", "topic_hi": "सरल आवर्त गति", "q_en": "A simple pendulum of length $L$ is suspended from the roof of a trolley moving horizontally on a frictionless track with constant acceleration $a = g/\\sqrt{3}$. What is the time period of small oscillations of this pendulum about its equilibrium position?", "q_hi": "$L$ लंबाई का एक सरल लोलक एक घर्षणरहित पथ पर नियत त्वरण $a = g/\\sqrt{3}$ से क्षैतिज रूप से गतिमान ट्रॉली की छत से लटका हुआ है। अपनी साम्यावस्था के परितः इस लोलक के लघु दोलनों का आवर्तकाल क्या होगा?", "opts_en": ["$2\\pi\\sqrt{\\frac{L}{2g}}$", "$2\\pi\\sqrt{\\frac{\\sqrt{3}L}{2g}}$", "$2\\pi\\sqrt{\\frac{3L}{4g}}$", "$2\\pi\\sqrt{\\frac{2L}{\\sqrt{3}g}}$"], "opts_hi": ["$2\\pi\\sqrt{\\frac{L}{2g}}$", "$2\\pi\\sqrt{\\frac{\\sqrt{3}L}{2g}}$", "$2\\pi\\sqrt{\\frac{3L}{4g}}$", "$2\\pi\\sqrt{\\frac{2L}{\\sqrt{3}g}}$"], "ans": 1, "exp_en": "Effective gravity $g_{\\text{eff}} = \\sqrt{g^2 + a^2} = \\sqrt{g^2 + g^2/3} = \\frac{2g}{\\sqrt{3}}$. Thus $T = 2\\pi\\sqrt{\\frac{L}{g_{\\text{eff}}}} = 2\\pi\\sqrt{\\frac{\\sqrt{3}L}{2g}}$.", "exp_hi": "प्रभावी गुरुत्वीय त्वरण $g_{\\text{eff}} = \\sqrt{g^2 + a^2} = \\frac{2g}{\\sqrt{3}}$। अतः $T = 2\\pi\\sqrt{\\frac{\\sqrt{3}L}{2g}}$।", "id": 79}, {"subj": "Physics", "type": "stmt4", "topic_en": "Vector Atom Model & Quantum Numbers", "topic_hi": "परमाणु का वेक्टर मॉडल एवं क्वांटम संख्याएँ", "q_en": "Consider the following statements regarding the Vector Atom Model and optical spectra:\n1. In $L$-$S$ (Russell-Saunders) coupling, the total orbital angular momentum $\\mathbf{L}$ and total spin angular momentum $\\mathbf{S}$ combine to give total angular momentum $\\mathbf{J}$ with quantum number $J$ ranging from $|L - S|$ to $L + S$.\n2. For a single valence electron in a $^2P_{3/2}$ state, the Landé $g$-factor is equal to $4/3$.\n3. The anomalous Zeeman effect occurs when the net spin $S$ of the atomic state is zero.\n4. Selection rules for electric dipole transitions in $L$-$S$ coupling require $\\Delta L = \\pm 1$ and $\\Delta J = 0, \\pm 1$ (with $J=0 \\to J=0$ forbidden).\nHow many of the above statements are INCORRECT?", "q_hi": "परमाणु के वेक्टर मॉडल और प्रकाशिक स्पेक्ट्रम के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. $L$-$S$ (रसेल-सॉन्डर्स) युग्मन में, कुल कक्षीय कोणीय संवेग $\\mathbf{L}$ और कुल चक्रण कोणीय संवेग $\\mathbf{S}$ मिलकर कुल कोणीय संवेग $\\mathbf{J}$ बनाते हैं, जहाँ $J$ का मान $|L - S|$ से $L + S$ तक होता है।\n2. $^2P_{3/2}$ अवस्था में एकल संयोजी इलेक्ट्रॉन के लिए लैंडे (Landé) $g$-गुणांक का मान $4/3$ होता है।\n3. असंगत जीमान प्रभाव (Anomalous Zeeman effect) तब उत्पन्न होता है जब परमाण्विक अवस्था का कुल चक्रण $S$ शून्य होता है।\n4. $L$-$S$ युग्मन में विद्युत द्विध्रुव संक्रमणों के लिए वरण नियम $\\Delta L = \\pm 1$ तथा $\\Delta J = 0, \\pm 1$ ($J=0 \\to J=0$ वर्जित) आवश्यक है।\nउपर्युक्त कथनों में से कितने गलत (INCORRECT) हैं?", "opts_en": ["Only three", "None", "Only one", "Only two"], "opts_hi": ["केवल तीन", "कोई नहीं", "केवल एक", "केवल दो"], "ans": 2, "exp_en": "Statements 1, 2, and 4 are correct. Statement 3 is INCORRECT: Normal Zeeman effect occurs when $S=0$; Anomalous Zeeman effect occurs when $S \\neq 0$. Thus ONLY ONE statement is incorrect.", "exp_hi": "कथन 1, 2 और 4 सही हैं। कथन 3 गलत है क्योंकि $S = 0$ होने पर सामान्य जीमान प्रभाव होता है, जबकि $S \\neq 0$ होने पर असंगत जीमान प्रभाव होता है।", "id": 80}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Carboxylic Acids & Derivatives", "topic_hi": "कार्बोक्सिलिक अम्ल एवं व्युत्पन्न", "q_en": "Arrange the following carboxylic acid derivatives in the decreasing order of their reactivity towards nucleophilic acyl substitution: (I) $\\text{CH}_3\\text{COCl}$, (II) $(\\text{CH}_3\\text{CO})_2\\text{O}$, (III) $\\text{CH}_3\\text{COOC}_2\\text{H}_5$, (IV) $\\text{CH}_3\\text{CONH}_2$.", "q_hi": "निम्नलिखित कार्बोक्सिलिक अम्ल व्युत्पन्नों को नाभिकस्नेही एसिल प्रतिस्थापन के प्रति उनकी अभिक्रियाशीलता के घटते क्रम में व्यवस्थित कीजिए: (I) $\\text{CH}_3\\text{COCl}$, (II) $(\\text{CH}_3\\text{CO})_2\\text{O}$, (III) $\\text{CH}_3\\text{COOC}_2\\text{H}_5$, (IV) $\\text{CH}_3\\text{CONH}_2$।", "opts_en": ["$\\text{II} > \\text{I} > \\text{III} > \\text{IV}$", "$\\text{IV} > \\text{III} > \\text{II} > \\text{I}$", "$\\text{I} > \\text{III} > \\text{II} > \\text{IV}$", "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$"], "opts_hi": ["$\\text{II} > \\text{I} > \\text{III} > \\text{IV}$", "$\\text{IV} > \\text{III} > \\text{II} > \\text{I}$", "$\\text{I} > \\text{III} > \\text{II} > \\text{IV}$", "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$"], "ans": 3, "exp_en": "Acid chloride $>$ Anhydride $>$ Ester $>$ Amide.", "exp_hi": "अम्ल क्लोराइड $>$ एनहाइड्राइड $>$ एस्टर $>$ एमाइड।", "id": 81}, {"subj": "Chemistry", "type": "match", "topic_en": "Electrophiles & Nucleophiles", "topic_hi": "इलेक्ट्रॉनस्नेही एवं नाभिकस्नेही अभिकर्मक", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. $\\text{BF}_3$ and $\\text{AlCl}_3$", "B. $\\text{SO}_3$ and $\\text{CO}_2$", "C. $\\text{CN}^-$ and $\\text{NO}_2^-$", "D. $\\text{NH}_3$ and $\\text{R-OH}$"], "list1_hi": ["A. $\\text{BF}_3$ तथा $\\text{AlCl}_3$", "B. $\\text{SO}_3$ तथा $\\text{CO}_2$", "C. $\\text{CN}^-$ तथा $\\text{NO}_2^-$", "D. $\\text{NH}_3$ तथा $\\text{R-OH}$"], "list2_en": ["1. Neutral nucleophiles", "2. Ambident nucleophiles", "3. Incomplete-octet Lewis acid electrophiles", "4. Neutral electrophiles with polar multiple bonds"], "list2_hi": ["1. उदासीन नाभिकस्नेही", "2. उभयदंती (Ambident) नाभिकस्नेही", "3. अपूर्ण अष्टक वाले लुईस अम्ल इलेक्ट्रॉनस्नेही", "4. ध्रुवीय बहु-आबंध युक्त उदासीन इलेक्ट्रॉनस्नेही"], "opts_en": ["A-3, B-4, C-2, D-1", "A-3, B-2, C-4, D-1", "A-3, B-4, C-1, D-2", "A-2, B-4, C-1, D-3"], "opts_hi": ["A-3, B-4, C-2, D-1", "A-3, B-2, C-4, D-1", "A-3, B-4, C-1, D-2", "A-2, B-4, C-1, D-3"], "ans": 0, "exp_en": "A-3, B-4, C-2, D-1.", "exp_hi": "A-3, B-4, C-2, D-1।", "id": 82}, {"subj": "Physics", "type": "oneliner", "topic_en": "Kinematics & Relative Motion", "topic_hi": "गतिकी एवं सापेक्षिक गति", "q_en": "A projectile is launched from the base of an inclined plane of inclination $\\beta = 30^\\circ$ up the incline with speed $u$ at an angle $\\alpha$ with the horizontal. What is the ratio of the maximum range up the incline to the maximum range down the incline for the same launch speed $u$?", "q_hi": "एक प्रक्षेप्य को $\\beta = 30^\\circ$ आनति वाले नत समतल के आधार से समतल के ऊपर की ओर $u$ चाल से क्षैतिज के साथ $\\alpha$ कोण पर प्रक्षेपित किया जाता है। समान प्रक्षेपण चाल $u$ के लिए नत समतल पर ऊपर की ओर अधिकतम परास तथा नीचे की ओर अधिकतम परास का अनुपात क्या होगा?", "opts_en": ["$1 : \\sqrt{3}$", "$2 : 3$", "$1 : 3$", "$1 : 2$"], "opts_hi": ["$1 : \\sqrt{3}$", "$2 : 3$", "$1 : 3$", "$1 : 2$"], "ans": 2, "exp_en": "Maximum range on an inclined plane of angle $\\beta$: $R_{\\text{up}} = \\frac{u^2}{g(1 + \\sin\\beta)}$ and $R_{\\text{down}} = \\frac{u^2}{g(1 - \\sin\\beta)}$. For $\\beta = 30^\\circ$, $\\frac{R_{\\text{up}}}{R_{\\text{down}}} = \\frac{1 - 0.5}{1 + 0.5} = 1 : 3$.", "exp_hi": "$\\beta$ कोण के नत समतल पर अधिकतम परास: $R_{\\text{up}} = \\frac{u^2}{g(1 + \\sin\\beta)}$ तथा $R_{\\text{down}} = \\frac{u^2}{g(1 - \\sin\\beta)}$। $\\beta = 30^\\circ$ के लिए अनुपात $= \\frac{1 - 0.5}{1 + 0.5} = 1 : 3$।", "id": 83}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Redox & Balancing Stoichiometry", "topic_hi": "ऑक्सीकरण-अपचयन एवं रससमीकरणमिति", "q_en": "In the balanced redox reaction in acidic medium: $a\\,\\text{MnO}_4^- + b\\,\\text{C}_2\\text{O}_4^{2-} + c\\,\\text{H}^+ \\to d\\,\\text{Mn}^{2+} + e\\,\\text{CO}_2 + f\\,\\text{H}_2\\text{O}$, what are the smallest whole-number values of $(a, b, c)$?", "q_hi": "अम्लीय माध्यम में संतुलित रेडॉक्स अभिक्रिया $a\\,\\text{MnO}_4^- + b\\,\\text{C}_2\\text{O}_4^{2-} + c\\,\\text{H}^+ \\to d\\,\\text{Mn}^{2+} + e\\,\\text{CO}_2 + f\\,\\text{H}_2\\text{O}$ में, $(a, b, c)$ के न्यूनतम पूर्णांक मान क्या हैं?", "opts_en": ["$(1, 5, 8)$", "$(2, 3, 16)$", "$(2, 5, 8)$", "$(2, 5, 16)$"], "opts_hi": ["$(1, 5, 8)$", "$(2, 3, 16)$", "$(2, 5, 8)$", "$(2, 5, 16)$"], "ans": 3, "exp_en": "$2\\,\\text{MnO}_4^- + 5\\,\\text{C}_2\\text{O}_4^{2-} + 16\\,\\text{H}^+ \\to 2\\,\\text{Mn}^{2+} + 10\\,\\text{CO}_2 + 8\\,\\text{H}_2\\text{O}$.", "exp_hi": "संतुलित समीकरण के अनुसार $(a, b, c) = (2, 5, 16)$।", "id": 84}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Radioactivity & Decay Kinetics", "topic_hi": "रेडियोसक्रियता एवं क्षय बलगतिकी", "q_en": "A radioactive nuclide $^{232}_{90}\\text{Th}$ undergoes a decay series to finally form stable $^{208}_{82}\\text{Pb}$. How many $\\alpha$-particles and $\\beta^-$-particles are emitted during this complete disintegration?", "q_hi": "एक रेडियोसक्रिय न्यूक्लाइड $^{232}_{90}\\text{Th}$ क्षय श्रेणी से गुजरकर अंततः स्थायी $^{208}_{82}\\text{Pb}$ बनाता है। इस पूर्ण विघटन के दौरान कितने $\\alpha$-कण तथा $\\beta^-$-कण उत्सर्जित होते हैं?", "opts_en": ["$6\\,\\alpha$ and $4\\,\\beta^-$", "$8\\,\\alpha$ and $4\\,\\beta^-$", "$6\\,\\alpha$ and $2\\,\\beta^-$", "$4\\,\\alpha$ and $6\\,\\beta^-$"], "opts_hi": ["$6\\,\\alpha$ तथा $4\\,\\beta^-$", "$8\\,\\alpha$ तथा $4\\,\\beta^-$", "$6\\,\\alpha$ तथा $2\\,\\beta^-$", "$4\\,\\alpha$ तथा $6\\,\\beta^-$"], "ans": 0, "exp_en": "$\\alpha = (232 - 208)/4 = 6$; $\\beta^- = 82 - (90 - 12) = 4$.", "exp_hi": "$\\alpha = 6$ तथा $\\beta^- = 82 - 78 = 4$।", "id": 85}, {"subj": "Physics", "type": "match", "topic_en": "Units & Dimensional Formulas", "topic_hi": "मात्रक एवं विमीय सूत्र", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Magnetic Permeability ($\\mu_0$)", "B. Coefficient of Viscosity ($\\eta$)", "C. Stefan-Boltzmann Constant ($\\sigma$)", "D. Thermal Conductivity ($K$)"], "list1_hi": ["A. चुम्बकीय पारगम्यता ($\\mu_0$)", "B. श्यानता गुणांक ($\\eta$)", "C. स्टीफन-बोल्ट्ज़मैन नियतांक ($\\sigma$)", "D. ऊष्मीय चालकता ($K$)"], "list2_en": ["1. $[M^1 L^0 T^{-3} K^{-4}]$", "2. $[M^1 L^1 T^{-2} A^{-2}]$", "3. $[M^1 L^1 T^{-3} K^{-1}]$", "4. $[M^1 L^{-1} T^{-1}]$"], "list2_hi": ["1. $[M^1 L^0 T^{-3} K^{-4}]$", "2. $[M^1 L^1 T^{-2} A^{-2}]$", "3. $[M^1 L^1 T^{-3} K^{-1}]$", "4. $[M^1 L^{-1} T^{-1}]$"], "opts_en": ["A-1, B-3, C-2, D-4", "A-4, B-2, C-1, D-3", "A-3, B-4, C-2, D-1", "A-2, B-4, C-1, D-3"], "opts_hi": ["A-1, B-3, C-2, D-4", "A-4, B-2, C-1, D-3", "A-3, B-4, C-2, D-1", "A-2, B-4, C-1, D-3"], "ans": 3, "exp_en": "A-2 ($\\mu_0$: $[MLT^{-2}A^{-2}]$), B-4 ($\\eta$: $[ML^{-1}T^{-1}]$), C-1 ($\\sigma$: $[MT^{-3}K^{-4}]$), D-3 ($K$: $[MLT^{-3}K^{-1}]$).", "exp_hi": "A-2, B-4, C-1, D-3।", "id": 86}, {"subj": "Chemistry", "type": "oneliner", "topic_en": "Alkyl Halides & Named Reactions", "topic_hi": "एल्किल हैलाइड एवं नाम अभिक्रियाएँ", "q_en": "Which reagent combination converts an alkyl chloride ($\\text{R-Cl}$) directly into an alkyl fluoride ($\\text{R-F}$) via the Swarts reaction?", "q_hi": "कौन-सा अभिकर्मक संयोजन स्वार्ट्स अभिक्रिया (Swarts reaction) द्वारा एल्किल क्लोराइड ($\\text{R-Cl}$) को सीधे एल्किल फ्लोराइड ($\\text{R-F}$) में परिवर्तित करता है?", "opts_en": ["$\\text{NaI}$ in dry acetone", "$\\text{KF}$ in anhydrous ethanol", "$\\text{HF}$ in presence of $\\text{AlCl}_3$", "$\\text{AgF}$ or $\\text{Hg}_2\\text{F}_2$ or $\\text{SbF}_3$"], "opts_hi": ["शुष्क एसीटोन में $\\text{NaI}$", "निर्जल एथेनॉल में $\\text{KF}$", "$\\text{AlCl}_3$ की उपस्थिति में $\\text{HF}$", "$\\text{AgF}$ अथवा $\\text{Hg}_2\\text{F}_2$ अथवा $\\text{SbF}_3$"], "ans": 3, "exp_en": "Swarts reaction uses metallic fluorides like $\\text{AgF}, \\text{Hg}_2\\text{F}_2, \\text{SbF}_3$.", "exp_hi": "स्वार्ट्स अभिक्रिया में $\\text{AgF}, \\text{Hg}_2\\text{F}_2$ या $\\text{SbF}_3$ का उपयोग होता है।", "id": 87}, {"subj": "Chemistry", "type": "match", "topic_en": "Benzene Preparation & Reactions", "topic_hi": "बेंजीन का निर्माण एवं अभिक्रियाएँ", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. Cyclic polymerization of ethyne ($873\\text{ K}$, red hot Fe tube)", "B. Decarboxylation of sodium benzoate with soda-lime", "C. Reduction of phenol with zinc dust", "D. Exhaustive chlorination of benzene in presence of UV light"], "list1_hi": ["A. एथाइन का चक्रीय बहुलकीकरण ($873\\text{ K}$, रक्त तप्त Fe नली)", "B. सोडा-लाइम के साथ सोडियम बेंजोएट का विकार्बोक्सिलीकरण", "C. जिंक चूर्ण के साथ फिनॉल का अपचयन", "D. UV प्रकाश की उपस्थिति में बेंजीन का पूर्ण क्लोरीनीकरण"], "list2_en": ["1. Yields Benzene + $\\text{ZnO}$", "2. Yields Gammaxene / Lindane ($\\text{C}_6\\text{H}_6\\text{Cl}_6$)", "3. Yields Benzene ($3\\,\\text{C}_2\\text{H}_2 \\to \\text{C}_6\\text{H}_6$)", "4. Yields Benzene + $\\text{Na}_2\\text{CO}_3$"], "list2_hi": ["1. बेंजीन + $\\text{ZnO}$ देता है", "2. गैमेक्सीन / लिंडेन ($\\text{C}_6\\text{H}_6\\text{Cl}_6$) देता है", "3. बेंजीन ($3\\,\\text{C}_2\\text{H}_2 \\to \\text{C}_6\\text{H}_6$) देता है", "4. बेंजीन + $\\text{Na}_2\\text{CO}_3$ देता है"], "opts_en": ["A-4, B-1, C-3, D-2", "A-3, B-4, C-1, D-2", "A-1, B-4, C-2, D-3", "A-1, B-4, C-3, D-2"], "opts_hi": ["A-4, B-1, C-3, D-2", "A-3, B-4, C-1, D-2", "A-1, B-4, C-2, D-3", "A-1, B-4, C-3, D-2"], "ans": 1, "exp_en": "A-3, B-4, C-1, D-2.", "exp_hi": "A-3, B-4, C-1, D-2।", "id": 88}, {"subj": "Chemistry", "type": "match", "topic_en": "VSEPR Shapes & Hybridization", "topic_hi": "VSEPR आकृतियाँ एवं संकरण", "q_en": "Match List-I with List-II and select the correct answer using the codes given below:", "q_hi": "सूची-I को सूची-II से सुमेलित कीजिए और नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:", "list1_en": ["A. $\\text{ClF}_3$", "B. $\\text{SF}_4$", "C. $\\text{XeF}_2$", "D. $\\text{IF}_7$"], "list1_hi": ["A. $\\text{ClF}_3$", "B. $\\text{SF}_4$", "C. $\\text{XeF}_2$", "D. $\\text{IF}_7$"], "list2_en": ["1. See-saw ($sp^3d$, 1 LP)", "2. Pentagonal bipyramidal ($sp^3d^3$, 0 LP)", "3. Bent T-shaped ($sp^3d$, 2 LP)", "4. Linear ($sp^3d$, 3 LP)"], "list2_hi": ["1. ढेकुली / सी-सॉ ($sp^3d$, 1 LP)", "2. पंचकोणीय द्विपिरैमिडीय ($sp^3d^3$, 0 LP)", "3. मुड़ी हुई T-आकृति ($sp^3d$, 2 LP)", "4. रेखीय ($sp^3d$, 3 LP)"], "opts_en": ["A-1, B-3, C-2, D-4", "A-4, B-3, C-1, D-2", "A-3, B-1, C-4, D-2", "A-2, B-1, C-3, D-4"], "opts_hi": ["A-1, B-3, C-2, D-4", "A-4, B-3, C-1, D-2", "A-3, B-1, C-4, D-2", "A-2, B-1, C-3, D-4"], "ans": 2, "exp_en": "A-3, B-1, C-4, D-2.", "exp_hi": "A-3, B-1, C-4, D-2।", "id": 89}, {"subj": "Chemistry", "type": "stmt5", "topic_en": "Atomic Models, Quantum Rules & Isotopes", "topic_hi": "परमाणु मॉडल, क्वांटम नियम एवं समस्थानिक", "q_en": "Consider the following five statements on atomic structure:\n1. According to Hund's rule of maximum multiplicity, degenerate orbitals are first singly occupied with parallel spins before pairing begins.\n2. Pauli's exclusion principle restricts the maximum capacity of any subshell with azimuthal quantum number $l$ to $2(2l + 1)$ electrons.\n3. For the $4s$ and $3d$ subshells, the $(n + l)$ rule predicts lower energy for $4s$ ($4 + 0 = 4$) than for $3d$ ($3 + 2 = 5$).\n4. $^{40}_{18}\\text{Ar}$ and $^{40}_{20}\\text{Ca}$ are examples of isotones.\n5. In Rutherford's $\\alpha$-ray scattering experiment, the impact parameter ($b$) for a head-on collision ($\\theta = 180^\\circ$) is zero.\nWhich of the statements given above are CORRECT?", "q_hi": "परमाणु संरचना पर निम्नलिखित पाँच कथनों पर विचार कीजिए:\n1. हुण्ड के अधिकतम बहुलता के नियम के अनुसार, समभ्रंश (degenerate) कक्षकों में युग्मन प्रारंभ होने से पहले समांतर चक्रण के साथ एक-एक इलेक्ट्रॉन भरा जाता है।\n2. पाउली का अपवर्जन सिद्धांत दिगंशी क्वांटम संख्या $l$ वाले किसी भी उपकोश की अधिकतम क्षमता को $2(2l + 1)$ इलेक्ट्रॉनों तक सीमित करता है।\n3. $4s$ और $3d$ उपकोशों के लिए, $(n + l)$ नियम $3d$ ($3 + 2 = 5$) की तुलना में $4s$ ($4 + 0 = 4$) के लिए कम ऊर्जा की भविष्यवाणी करता है।\n4. $^{40}_{18}\\text{Ar}$ और $^{40}_{20}\\text{Ca}$ समन्यूट्रॉनिक (isotones) के उदाहरण हैं।\n5. रदरफोर्ड के $\\alpha$-किरण प्रकीर्णन प्रयोग में, सम्मुख टक्कर ($\\theta = 180^\\circ$) के लिए संघट्ट प्राचल (impact parameter, $b$) शून्य होता है।\nऊपर दिए गए कथनों में से कौन-से सही (CORRECT) हैं?", "opts_en": ["1, 3, 4 and 5 only", "2, 3 and 4 only", "1, 2, 4 and 5 only", "1, 2, 3 and 5 only"], "opts_hi": ["केवल 1, 3, 4 और 5", "केवल 2, 3 और 4", "केवल 1, 2, 4 और 5", "केवल 1, 2, 3 और 5"], "ans": 3, "exp_en": "1, 2, 3, and 5 are correct. Statement 4 is INCORRECT: they are isobars ($A=40$).", "exp_hi": "कथन 1, 2, 3 और 5 सही हैं; कथन 4 गलत है क्योंकि वे समभारिक हैं।", "id": 90}];
+
+let candidateName = "";
+let currentLang = "both";
+let currentIdx = 0;
+let userAnswers = new Array(QUESTIONS.length).fill(null);
+let visited = new Array(QUESTIONS.length).fill(false);
+let markedForReview = new Array(QUESTIONS.length).fill(false);
+let timeRemaining = 90 * 60; // 90 minutes in seconds
+let timerInterval = null;
+let isSubmitted = false;
+
+function typesetMath() {
+  if (window.MathJax && window.MathJax.typesetPromise) {
+    window.MathJax.typesetPromise().catch((err) => console.log(err));
+  }
+}
+
+function startTest() {
+  const nameVal = document.getElementById("candidateNameInput").value.trim();
+  if (!nameVal) {
+    alert("Please enter your name before starting the test / कृपया परीक्षा शुरू करने से पहले अपना नाम दर्ज करें।");
+    document.getElementById("candidateNameInput").focus();
+    return;
+  }
+  candidateName = nameVal;
+  currentLang = document.getElementById("startLangSelect").value;
+  updateLangButtons();
+
+  document.getElementById("dispCandidate").textContent = "Candidate: " + candidateName;
+  document.getElementById("startScreen").classList.add("hidden");
+  document.getElementById("quizScreen").classList.remove("hidden");
+
+  buildPalette();
+  loadQuestion(0);
+  startTimer();
+}
+
+function setLang(lang) {
+  currentLang = lang;
+  updateLangButtons();
+  if (!isSubmitted) {
+    loadQuestion(currentIdx);
+  }
+}
+
+function updateLangButtons() {
+  document.getElementById("btnLangBoth").classList.toggle("active", currentLang === "both");
+  document.getElementById("btnLangEn").classList.toggle("active", currentLang === "en");
+  document.getElementById("btnLangHi").classList.toggle("active", currentLang === "hi");
+}
+
+function startTimer() {
+  updateTimerUI();
+  timerInterval = setInterval(() => {
+    timeRemaining--;
+    if (timeRemaining <= 0) {
+      timeRemaining = 0;
+      updateTimerUI();
+      clearInterval(timerInterval);
+      alert("Time is up! Your test is being submitted automatically.");
+      submitTest();
+    } else {
+      updateTimerUI();
+    }
+  }, 1000);
+}
+
+function updateTimerUI() {
+  const mins = Math.floor(timeRemaining / 60);
+  const secs = timeRemaining % 60;
+  document.getElementById("timerDisplay").textContent =
+    String(mins).padStart(2, "0") + ":" + String(secs).padStart(2, "0");
+}
+
+function buildPalette() {
+  const grid = document.getElementById("paletteGrid");
+  grid.innerHTML = "";
+  for (let i = 0; i < QUESTIONS.length; i++) {
+    const btn = document.createElement("button");
+    btn.className = "pal-btn";
+    btn.id = "pal-" + i;
+    btn.textContent = i + 1;
+    btn.onclick = () => loadQuestion(i);
+    grid.appendChild(btn);
+  }
+  updatePalette();
+}
+
+function updatePalette() {
+  let ansCount = 0, notAnsCount = 0, markedCount = 0, notVisCount = 0;
+  for (let i = 0; i < QUESTIONS.length; i++) {
+    const btn = document.getElementById("pal-" + i);
+    btn.className = "pal-btn";
+    if (i === currentIdx) btn.classList.add("current");
+
+    const hasAns = userAnswers[i] !== null;
+    const isMarked = markedForReview[i];
+
+    if (isMarked && hasAns) {
+      btn.classList.add("marked-ans");
+      markedCount++;
+      ansCount++;
+    } else if (isMarked) {
+      btn.classList.add("marked");
+      markedCount++;
+    } else if (hasAns) {
+      btn.classList.add("answered");
+      ansCount++;
+    } else if (visited[i]) {
+      btn.classList.add("not-answered");
+      notAnsCount++;
+    } else {
+      notVisCount++;
+    }
+  }
+  document.getElementById("cntAns").textContent = ansCount;
+  document.getElementById("cntNotAns").textContent = notAnsCount;
+  document.getElementById("cntMarked").textContent = markedCount;
+  document.getElementById("cntNotVis").textContent = notVisCount;
+}
+
+function getTypeLabel(type) {
+  if (type === "oneliner") return "One-Liner";
+  if (type === "stmt4") return "4-Statement Based";
+  if (type === "stmt5") return "5-Statement Based";
+  if (type === "match") return "Match the Following";
+  return type;
+}
+
+function renderMatchTable(q) {
+  let rows = "";
+  for (let r = 0; r < 4; r++) {
+    let c1 = "", c2 = "";
+    if (currentLang === "en") {
+      c1 = q.list1_en[r];
+      c2 = q.list2_en[r];
+    } else if (currentLang === "hi") {
+      c1 = q.list1_hi[r];
+      c2 = q.list2_hi[r];
+    } else {
+      c1 = `<div>${q.list1_en[r]}</div><div style="color:#475569; font-size:0.88rem; margin-top:3px;">${q.list1_hi[r]}</div>`;
+      c2 = `<div>${q.list2_en[r]}</div><div style="color:#475569; font-size:0.88rem; margin-top:3px;">${q.list2_hi[r]}</div>`;
+    }
+    rows += `<tr><td>${c1}</td><td>${c2}</td></tr>`;
+  }
+  const h1 = currentLang === "hi" ? "सूची-I (List-I)" : (currentLang === "en" ? "List-I" : "List-I / सूची-I");
+  const h2 = currentLang === "hi" ? "सूची-II (List-II)" : (currentLang === "en" ? "List-II" : "List-II / सूची-II");
+  return `
+    <div class="ja-match-wrap">
+      <table class="ja-match-table">
+        <thead><tr><th>${h1}</th><th>${h2}</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>
+  `;
+}
+
+function loadQuestion(idx) {
+  currentIdx = idx;
+  visited[idx] = true;
+  const q = QUESTIONS[idx];
+
+  document.getElementById("qNumberTitle").textContent = `Question ${idx + 1} of ${QUESTIONS.length}`;
+  const topicText = currentLang === "hi" ? q.topic_hi : q.topic_en;
+  document.getElementById("qTags").innerHTML = `
+    <span class="tag tag-subj">${q.subj}</span>
+    <span class="tag tag-type">${getTypeLabel(q.type)}</span>
+    <span class="tag tag-topic">${topicText}</span>
+    <span class="tag tag-marks">+3 / -1</span>
+  `;
+
+  let qHtml = "";
+  if (currentLang === "en") {
+    qHtml = `<div class="ja-q-text">${q.q_en}</div>`;
+  } else if (currentLang === "hi") {
+    qHtml = `<div class="ja-q-text">${q.q_hi}</div>`;
+  } else {
+    qHtml = `<div class="ja-q-text">${q.q_en}<div class="ja-q-hi-sub">${q.q_hi}</div></div>`;
+  }
+
+  if (q.type === "match") {
+    qHtml += renderMatchTable(q);
+  }
+  document.getElementById("qBodyContainer").innerHTML = qHtml;
+
+  const optsContainer = document.getElementById("qOptionsContainer");
+  optsContainer.innerHTML = "";
+  const optLabels = ["A", "B", "C", "D"];
+
+  for (let o = 0; o < 4; o++) {
+    const div = document.createElement("div");
+    div.className = "ja-opt" + (userAnswers[idx] === o ? " selected" : "");
+    div.onclick = () => selectOption(o);
+
+    let optContent = "";
+    if (currentLang === "en") {
+      optContent = q.opts_en[o];
+    } else if (currentLang === "hi") {
+      optContent = q.opts_hi[o];
+    } else {
+      if (q.opts_en[o] === q.opts_hi[o]) {
+        optContent = q.opts_en[o];
+      } else {
+        optContent = `<div>${q.opts_en[o]}</div><div style="color:#475569; font-size:0.9rem; margin-top:2px;">${q.opts_hi[o]}</div>`;
+      }
+    }
+
+    div.innerHTML = `
+      <div class="ja-opt-key">${optLabels[o]}</div>
+      <div class="ja-opt-body">${optContent}</div>
+    `;
+    optsContainer.appendChild(div);
+  }
+
+  updatePalette();
+  typesetMath();
+}
+
+function selectOption(optIdx) {
+  userAnswers[currentIdx] = optIdx;
+  loadQuestion(currentIdx);
+}
+
+function clearResponse() {
+  userAnswers[currentIdx] = null;
+  markedForReview[currentIdx] = false;
+  loadQuestion(currentIdx);
+}
+
+function toggleMarkReview() {
+  markedForReview[currentIdx] = !markedForReview[currentIdx];
+  if (currentIdx < QUESTIONS.length - 1) {
+    loadQuestion(currentIdx + 1);
+  } else {
+    updatePalette();
+  }
+}
+
+function saveAndNext() {
+  if (currentIdx < QUESTIONS.length - 1) {
+    loadQuestion(currentIdx + 1);
+  } else {
+    updatePalette();
+  }
+}
+
+function prevQuestion() {
+  if (currentIdx > 0) {
+    loadQuestion(currentIdx - 1);
+  }
+}
+
+function confirmSubmit() {
+  const answered = userAnswers.filter(a => a !== null).length;
+  const unans = QUESTIONS.length - answered;
+  const ok = confirm(`Are you sure you want to submit the test?\nAnswered: ${answered} | Unattempted: ${unans}`);
+  if (ok) {
+    submitTest();
+  }
+}
+
+// Piecewise Linear Expected Percentile Formula:
+// Score <= 0   -> 0.00
+// Score = 139  -> 50.00  (Linear from 0 to 139: (score / 139) * 50)
+// Score >= 261 -> 100.00 (Linear from 139 to 261: 50 + ((score - 139) / 122) * 50)
+function calculateExpectedPercentile(score) {
+  if (score <= 0) return "0.00";
+  if (score >= 261) return "100.00";
+  let pct = 0;
+  if (score <= 139) {
+    pct = (score / 139.0) * 50.0;
+  } else {
+    pct = 50.0 + ((score - 139.0) / (261.0 - 139.0)) * 50.0;
+  }
+  return pct.toFixed(2);
+}
+
+function submitTest() {
+  if (isSubmitted) return;
+  isSubmitted = true;
+  clearInterval(timerInterval);
+
+  let correct = 0, wrong = 0, unattempted = 0;
+  let phys = { total: 0, corr: 0, wrong: 0, unatt: 0 };
+  let chem = { total: 0, corr: 0, wrong: 0, unatt: 0 };
+
+  QUESTIONS.forEach((q, idx) => {
+    const ua = userAnswers[idx];
+    const bucket = (q.subj === "Physics") ? phys : chem;
+    bucket.total++;
+
+    if (ua === null) {
+      unattempted++;
+      bucket.unatt++;
+    } else if (ua === q.ans) {
+      correct++;
+      bucket.corr++;
+    } else {
+      wrong++;
+      bucket.wrong++;
+    }
+  });
+
+  const netScore = (correct * 3) - (wrong * 1);
+  const maxScore = QUESTIONS.length * 3; // 270
+  const percentile = calculateExpectedPercentile(netScore);
+  const attempted = correct + wrong;
+  const accuracy = attempted > 0 ? ((correct / attempted) * 100).toFixed(2) : "0.00";
+
+  const timeTakenSec = (90 * 60) - timeRemaining;
+  const tMin = Math.floor(timeTakenSec / 60);
+  const tSec = timeTakenSec % 60;
+  const dateStr = new Date().toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" });
+
+  document.getElementById("resMetaLine").innerHTML =
+    `<strong>Candidate:</strong> ${candidateName} &nbsp;|&nbsp; <strong>Date:</strong> ${dateStr} &nbsp;|&nbsp; <strong>Time Taken:</strong> ${tMin}m ${tSec}s &nbsp;|&nbsp; <strong>Brand:</strong> JobAlerT (@JobAlerT678)`;
+
+  document.getElementById("resTotalScore").textContent = `${netScore} / ${maxScore}`;
+  document.getElementById("resPercentile").textContent = `${percentile}%`;
+  document.getElementById("resAccuracy").textContent = `${accuracy}%`;
+  document.getElementById("resCorrect").textContent = correct;
+  document.getElementById("resWrong").textContent = wrong;
+  document.getElementById("resUnattempted").textContent = unattempted;
+
+  const physScore = phys.corr * 3 - phys.wrong;
+  const chemScore = chem.corr * 3 - chem.wrong;
+
+  document.getElementById("subjectBreakdownBody").innerHTML = `
+    <tr>
+      <td style="text-align:left; font-weight:700;">Physics (भौतिक विज्ञान)</td>
+      <td>${phys.total}</td>
+      <td style="color:var(--success); font-weight:700;">${phys.corr}</td>
+      <td style="color:var(--danger); font-weight:700;">${phys.wrong}</td>
+      <td>${phys.unatt}</td>
+      <td style="font-weight:800;">${physScore} / ${phys.total * 3}</td>
+    </tr>
+    <tr>
+      <td style="text-align:left; font-weight:700;">Chemistry (रसायन विज्ञान)</td>
+      <td>${chem.total}</td>
+      <td style="color:var(--success); font-weight:700;">${chem.corr}</td>
+      <td style="color:var(--danger); font-weight:700;">${chem.wrong}</td>
+      <td>${chem.unatt}</td>
+      <td style="font-weight:800;">${chemScore} / ${chem.total * 3}</td>
+    </tr>
+    <tr style="background:#eff6ff; font-weight:800;">
+      <td style="text-align:left;">Grand Total</td>
+      <td>90</td>
+      <td style="color:var(--success);">${correct}</td>
+      <td style="color:var(--danger);">${wrong}</td>
+      <td>${unattempted}</td>
+      <td>${netScore} / 270</td>
+    </tr>
+  `;
+
+  renderSolutions("all");
+
+  document.getElementById("quizScreen").classList.add("hidden");
+  document.getElementById("resultScreen").classList.remove("hidden");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+  typesetMath();
+}
+
+function filterSolutions(mode) {
+  renderSolutions(mode);
+  typesetMath();
+}
+
+function renderSolutions(filterMode) {
+  const container = document.getElementById("solutionsContainer");
+  container.innerHTML = "";
+  const optLabels = ["A", "B", "C", "D"];
+
+  QUESTIONS.forEach((q, idx) => {
+    const ua = userAnswers[idx];
+    const isCorr = (ua !== null && ua === q.ans);
+    const isWrong = (ua !== null && ua !== q.ans);
+    const isUnatt = (ua === null);
+
+    if (filterMode === "wrong" && !isWrong) return;
+    if (filterMode === "unattempted" && !isUnatt) return;
+
+    let cardClass = isCorr ? "correct-card" : (isWrong ? "wrong-card" : "unattempted-card");
+    let statusBadge = isCorr
+      ? `<span class="tag" style="background:#dcfce7; color:#166534;">Correct (+3)</span>`
+      : (isWrong
+          ? `<span class="tag" style="background:#fee2e2; color:#991b1b;">Incorrect (-1)</span>`
+          : `<span class="tag" style="background:#f1f5f9; color:#475569;">Unattempted (0)</span>`);
+
+    let matchHtml = "";
+    if (q.type === "match") {
+      let rows = "";
+      for (let r = 0; r < 4; r++) {
+        rows += `<tr><td>${q.list1_en[r]}<br><span style="color:#475569;font-size:0.86rem;">${q.list1_hi[r]}</span></td><td>${q.list2_en[r]}<br><span style="color:#475569;font-size:0.86rem;">${q.list2_hi[r]}</span></td></tr>`;
+      }
+      matchHtml = `<div class="ja-match-wrap"><table class="ja-match-table"><thead><tr><th>List-I / सूची-I</th><th>List-II / सूची-II</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    }
+
+    let optsHtml = "";
+    for (let o = 0; o < 4; o++) {
+      let cls = "rev-opt";
+      let tag = "";
+      if (o === q.ans) {
+        cls += " is-correct";
+        tag = " ✓ [Correct Answer]";
+      } else if (o === ua && ua !== q.ans) {
+        cls += " is-wrong";
+        tag = " ✗ [Your Choice]";
+      }
+      const txt = (q.opts_en[o] === q.opts_hi[o]) ? q.opts_en[o] : `${q.opts_en[o]} | ${q.opts_hi[o]}`;
+      optsHtml += `<div class="${cls}"><strong>(${optLabels[o]})</strong> ${txt} <span>${tag}</span></div>`;
+    }
+
+    const item = document.createElement("div");
+    item.className = "ja-review-item " + cardClass;
+    item.innerHTML = `
+      <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <strong>Q${idx + 1}. [${q.subj} • ${getTypeLabel(q.type)} • ${q.topic_en}]</strong>
+        ${statusBadge}
+      </div>
+      <div style="white-space:pre-line; margin-bottom:8px;">${q.q_en}</div>
+      <div style="white-space:pre-line; color:#334155; font-size:0.95rem; margin-bottom:10px;">${q.q_hi}</div>
+      ${matchHtml}
+      ${optsHtml}
+      <div class="ja-exp-box">
+        <strong>Explanation / व्याख्या:</strong><br>
+        <div>${q.exp_en}</div>
+        <div style="margin-top:4px; color:#334155;">${q.exp_hi}</div>
+      </div>
+    `;
+    container.appendChild(item);
+  });
+}
+</script>
+</body>
+</html>
